@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-11-29T07:56:24Z",
+  "last_updated": "2026-11-29T07:56:50Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -196,6 +196,24 @@
       "action_required": false,
       "source": "rules_fallback",
       "indexed_at": "2026-11-29T07:56:24Z"
+    },
+    "ff19310ba2ebecb7": {
+      "id": "ff19310ba2ebecb7",
+      "title": "LOCAL POSTING OF GROUP B OFFICIALS.",
+      "url": "https://metnet.imd.gov.in/docs/orders_st/1199122026-11-25Adobe%20Scan%2025%20Nov%202026%20(1).pdf",
+      "date": "25-11-2026",
+      "section": "Transfer",
+      "is_vip": true,
+      "vip_reasons": [
+        "posting"
+      ],
+      "target_cadre": "General / All",
+      "category": "Transfer",
+      "summary_en": "Official notice (Transfer): LOCAL POSTING OF GROUP B OFFICIALS.",
+      "summary_hi": "विभागीय सूचना (Transfer): LOCAL POSTING OF GROUP B OFFICIALS.",
+      "action_required": false,
+      "source": "rules_fallback",
+      "indexed_at": "2026-11-29T07:56:50Z"
     }
   }
 }
