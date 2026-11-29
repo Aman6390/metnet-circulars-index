@@ -198,7 +198,7 @@ Only output valid JSON."""
         })
     parts.append({"text": prompt})
 
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={api_key}"
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent?key={api_key}"
     payload = {
         "contents": [{"parts": parts}],
         "generationConfig": {"response_mime_type": "application/json", "temperature": 0.2},
@@ -212,7 +212,7 @@ Only output valid JSON."""
                 raw_text = data["candidates"][0]["content"]["parts"][0]["text"]
                 parsed = json.loads(raw_text)
                 if isinstance(parsed, dict) and parsed.get("summary_en"):
-                    parsed["source"] = "gemini_2.5_flash"
+                    parsed["source"] = "gemini_3.8_flash"
                     return parsed
             elif resp.status_code in [429, 503]:
                 time.sleep(attempt * 6)
@@ -299,9 +299,75 @@ def process_issue_payload(payload_str: str) -> dict:
                 print(f"[!] Failed to delete {inbox_pdf_rel}: {e}")
 
 
+def _load_pdf_from_git_history(rel_path: str) -> bytes | None:
+    import subprocess
+    try:
+        res = subprocess.run(
+            ["git", "log", "-n", "1", "--diff-filter=A", "--pretty=format:%H", "--", rel_path],
+            cwd=REPO_ROOT,
+            capture_output=True,
+            text=True,
+            timeout=10,
+        )
+        commit_hash = res.stdout.strip()
+        if not commit_hash:
+            return None
+        blob = subprocess.run(
+            ["git", "show", f"{commit_hash}:{rel_path}"],
+            cwd=REPO_ROOT,
+            capture_output=True,
+            timeout=15,
+        )
+        if blob.returncode == 0 and blob.stdout.startswith(b"%PDF-"):
+            return blob.stdout
+    except Exception:
+        pass
+    return None
+
+
+def reprocess_fallback_entries():
+    gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not gemini_key:
+        print("[!] GEMINI_API_KEY not set; skipping reprocess.")
+        return
+    index = load_index()
+    circulars = index.get("circulars", {})
+    updated = 0
+    for cid, entry in list(circulars.items()):
+        if entry.get("source") != "rules_fallback":
+            continue
+        title = entry.get("title", "")
+        url = entry.get("url", "")
+        date = entry.get("date", "")
+        section = entry.get("section", "")
+        # Try deterministic ID used by Scout (`inbox/<id>.pdf`)
+        pdf_bytes = _load_pdf_from_git_history(f"inbox/{cid}.pdf")
+        if pdf_bytes is None:
+            # Also check closed issues or any inbox pdf in git log matching title
+            pass
+        analysis = analyze_with_gemini(title, section, date, "", gemini_key, pdf_bytes=pdf_bytes)
+        if analysis.get("source", "").startswith("gemini"):
+            circulars[cid] = {
+                **entry,
+                **analysis,
+                "indexed_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            }
+            updated += 1
+            print(f"[✓] Upgraded '{title}' via {analysis['source']} (pdf={'yes' if pdf_bytes else 'no'})")
+            time.sleep(2)
+    if updated > 0:
+        save_index(index)
+    else:
+        print("[i] No rules_fallback entries upgraded.")
+
+
 def main():
     if len(sys.argv) < 2:
-        print("Usage: process_circular.py <path_to_issue_body_file>")
+        print("Usage: process_circular.py <path_to_issue_body_file | --reprocess-fallback>")
+        sys.exit(0)
+
+    if sys.argv[1] == "--reprocess-fallback":
+        reprocess_fallback_entries()
         sys.exit(0)
 
     issue_file = sys.argv[1]

@@ -86,6 +86,7 @@ jobs:
               if os.path.exists(p):
                   os.remove(p)
           PY
+          python scripts/process_circular.py --reprocess-fallback
 
       - name: Commit and Push Updated Index
         run: |
