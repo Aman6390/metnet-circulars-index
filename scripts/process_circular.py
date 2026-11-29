@@ -381,9 +381,35 @@ def reprocess_fallback_entries(max_items: int = 5):
         print("[i] No rules_fallback entries upgraded.")
 
 
+def diagnose_gemini():
+    import requests
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not api_key:
+        print("[!] GEMINI_API_KEY not set")
+        return
+    try:
+        r = requests.get(f"https://generativelanguage.googleapis.com/v1beta/models?key={api_key}", timeout=15)
+        print("MODELS_STATUS:", r.status_code, flush=True)
+        if r.status_code == 200:
+            models = [
+                m.get("name")
+                for m in r.json().get("models", [])
+                if "generateContent" in m.get("supportedGenerationMethods", []) and "gemini" in m.get("name", "")
+            ]
+            print("AVAILABLE_MODELS:", models[:20], flush=True)
+        else:
+            print("MODELS_ERR:", r.text[:300], flush=True)
+    except Exception as e:
+        print("MODELS_EXC:", e, flush=True)
+
+
 def main():
     if len(sys.argv) < 2:
-        print("Usage: process_circular.py <path_to_issue_body_file | --reprocess-fallback>")
+        print("Usage: process_circular.py <path_to_issue_body_file | --reprocess-fallback | --diagnose>")
+        sys.exit(0)
+
+    if sys.argv[1] == "--diagnose":
+        diagnose_gemini()
         sys.exit(0)
 
     if sys.argv[1] == "--reprocess-fallback":
