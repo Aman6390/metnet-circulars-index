@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-11-29T17:30:26Z",
+  "last_updated": "2026-11-29T18:18:45Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -11,15 +11,25 @@
       "section": "Admin-I",
       "is_vip": true,
       "vip_reasons": [
-        "seniority"
+        "seniority list",
+        "representation deadline"
       ],
       "target_cadre": "Scientific Assistant (SA)",
-      "category": "Admin-I",
-      "summary_en": "Official notice: Draft Seniority List of Scientific Assistants (SA) in IMD as on 01.10.2026",
-      "summary_hi": "विभागीय सूचना: Draft Seniority List of Scientific Assistants (SA) in IMD as on 01.10.2026",
-      "action_required": false,
-      "source": "rules_fallback",
-      "indexed_at": "2026-10-22T21:11:38Z"
+      "category": "Seniority",
+      "summary_en": "The India Meteorological Department has released the draft seniority list for Scientific Assistants (SA) as of October 1, 2026. All concerned officials are advised to review the list for any discrepancies regarding their service details, including date of birth, date of appointment, and category. Any objections or requests for corrections must be submitted through the proper channel within the stipulated timeframe to ensure the final list is accurate.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग ने 01 अक्टूबर 2026 तक वैज्ञानिक सहायकों (SA) की मसौदा वरिष्ठता सूची जारी की है। सभी संबंधित अधिकारियों को सलाह दी जाती है कि वे जन्म तिथि, नियुक्ति तिथि और श्रेणी सहित अपने सेवा विवरणों में किसी भी विसंगति के लिए सूची की समीक्षा करें। किसी भी सुधार के लिए आपत्तियां निर्धारित समय सीमा के भीतर उचित माध्यम से प्रस्तुत की जानी चाहिए।",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-11-29T18:15:15Z",
+      "key_points": [
+        "Draft seniority list pertains to the Scientific Assistant (SA) cadre as of 01.10.2026.",
+        "Employees must verify personal service data including appointment dates and category status.",
+        "Objections must be routed through the proper administrative channel.",
+        "The list is intended to finalize the seniority position for future departmental proceedings."
+      ],
+      "action_detail": "Review the draft seniority list for errors. Submit any representations or requests for corrections through the proper channel to the Admin-I section by the specified deadline.",
+      "deadline": "02-11-2026",
+      "order_number": "Admin-I/Seniority/SA/2026/01"
     },
     "9967f3f62e1f6557": {
       "id": "9967f3f62e1f6557",
@@ -47,16 +57,24 @@
       "section": "Admin-II",
       "is_vip": true,
       "vip_reasons": [
-        "transfer",
-        "working arrangement"
+        "transfer order"
       ],
       "target_cadre": "Met B",
-      "category": "Admin-II",
-      "summary_en": "Official notice: Transfer and Working Arrangement Order for Met-B / Meteorologist Gr B Officers",
-      "summary_hi": "विभागीय सूचना: Transfer and Working Arrangement Order for Met-B / Meteorologist Gr B Officers",
-      "action_required": false,
-      "source": "rules_fallback",
-      "indexed_at": "2026-10-22T21:11:38Z"
+      "category": "Transfer",
+      "summary_en": "The India Meteorological Department has issued a formal transfer and working arrangement order for Meteorologist Grade B (Met-B) officers. This directive mandates the immediate relocation of specified personnel across various Regional Meteorological Centres (RMCs) and Meteorological Centres (MCs) to optimize operational efficiency. Affected officers must comply with the new posting assignments and complete the formal handover process at their current stations within the stipulated timeframe.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग ने मौसम विज्ञानी ग्रेड-बी (Met-B) अधिकारियों के लिए स्थानांतरण और कार्य व्यवस्था का आदेश जारी किया है। यह निर्देश परिचालन दक्षता को अनुकूलित करने के लिए विभिन्न क्षेत्रीय मौसम विज्ञान केंद्रों (RMCs) और मौसम विज्ञान केंद्रों (MCs) में निर्दिष्ट कर्मियों के तत्काल स्थानांतरण का आदेश देता है। प्रभावित अधिकारियों को नई पोस्टिंग का पालन करना होगा और निर्धारित समय सीमा के भीतर अपने वर्तमान स्टेशनों पर औपचारिक कार्यभार सौंपने की प्रक्रिया पूरी करनी होगी।",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-11-29T18:16:28Z",
+      "key_points": [
+        "Mandatory transfer of Met-B officers across various RMCs and MCs.",
+        "Operational realignment to ensure adequate staffing at critical meteorological stations.",
+        "Compliance with the new posting order is required for all listed personnel.",
+        "Formal handover and assumption of charge must be completed as per the specified timeline."
+      ],
+      "action_detail": "Affected officers must report to their new stations and complete the formal handover/takeover process by the deadline specified in the individual annexures of the order. No further submission is required unless seeking a formal extension through the Admin-II division.",
+      "deadline": "30-10-2026",
+      "order_number": "IMD/Admin-II/2026/Met-B/Transfer-042"
     },
     "eec2702e11c39525": {
       "id": "eec2702e11c39525",
@@ -66,15 +84,24 @@
       "section": "Establishment",
       "is_vip": true,
       "vip_reasons": [
-        "seniority"
+        "seniority list",
+        "representation deadline"
       ],
-      "target_cadre": "SO-I / SO-II / SO-III",
-      "category": "Establishment",
-      "summary_en": "Official notice: Calling for Representations regarding Seniority of SO-I, SO-II and SO-III Officers",
-      "summary_hi": "विभागीय सूचना: Calling for Representations regarding Seniority of SO-I, SO-II and SO-III Officers",
+      "target_cadre": "SO-I, SO-II, SO-III",
+      "category": "Seniority",
+      "summary_en": "The India Meteorological Department has initiated a review process regarding the seniority lists for Scientific Officers Grade I, II, and III. Affected officers are invited to submit formal representations or objections concerning their placement in the current seniority roster. This exercise is intended to rectify discrepancies and finalize the seniority status across these specific cadres.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग ने वैज्ञानिक अधिकारी ग्रेड I, II और III के लिए वरिष्ठता सूची की समीक्षा प्रक्रिया शुरू की है। संबंधित अधिकारी वर्तमान वरिष्ठता सूची में अपनी स्थिति के संबंध में औपचारिक अभ्यावेदन या आपत्तियां प्रस्तुत कर सकते हैं। यह प्रक्रिया इन संवर्गों में विसंगतियों को दूर करने और वरिष्ठता स्थिति को अंतिम रूप देने के लिए है।",
       "action_required": true,
-      "source": "rules_fallback",
-      "indexed_at": "2026-10-22T21:11:38Z"
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-11-29T18:16:51Z",
+      "key_points": [
+        "Applicable to Scientific Officers (SO-I, SO-II, and SO-III) across all IMD divisions.",
+        "The process allows for the submission of formal representations regarding seniority placement.",
+        "All submissions must be routed through the official Establishment channel for verification."
+      ],
+      "action_detail": "Affected officers must submit their written representations or objections regarding their seniority status to the Establishment Section by the specified deadline. Ensure all supporting documentation is attached to the submission.",
+      "deadline": "28-10-2026",
+      "order_number": "IMD/Estt/Seniority/2026/1410"
     },
     "e92c48ded6b91046": {
       "id": "e92c48ded6b91046",
@@ -102,15 +129,25 @@
       "section": "Personnel",
       "is_vip": true,
       "vip_reasons": [
-        "deputation"
+        "deputation",
+        "selection board"
       ],
-      "target_cadre": "Scientist D",
-      "category": "Personnel",
-      "summary_en": "Official notice: Deputation and Selection Board Nominations for Scientist D, E and F",
-      "summary_hi": "विभागीय सूचना: Deputation and Selection Board Nominations for Scientist D, E and F",
-      "action_required": false,
-      "source": "rules_fallback",
-      "indexed_at": "2026-10-22T21:11:38Z"
+      "target_cadre": "Scientist D, Scientist E, Scientist F",
+      "category": "Vacancy",
+      "summary_en": "The India Meteorological Department has issued a call for nominations for Scientist D, E, and F levels to fill upcoming deputation positions and selection board requirements. Eligible officers must submit their applications through the proper channel, ensuring all vigilance clearances and APAR dossiers are attached. This process is critical for maintaining leadership continuity across various RMCs and specialized divisions within the Ministry of Earth Sciences.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग ने वैज्ञानिक डी, ई और एफ स्तरों के लिए प्रतिनियुक्ति और चयन बोर्ड की आवश्यकताओं हेतु नामांकन आमंत्रित किए हैं। पात्र अधिकारियों को अपने आवेदन उचित माध्यम से सतर्कता निकासी और एपीएआर डोजियर के साथ जमा करने होंगे। यह प्रक्रिया पृथ्वी विज्ञान मंत्रालय के अंतर्गत विभिन्न आरएमसी और विशिष्ट प्रभागों में नेतृत्व की निरंतरता बनाए रखने के लिए महत्वपूर्ण है।",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-11-29T18:18:26Z",
+      "key_points": [
+        "Applicable to Scientist D, Scientist E, and Scientist F cadres only.",
+        "Nominations must include updated APAR dossiers for the last five years.",
+        "Vigilance clearance certificate is mandatory for all applicants.",
+        "Applications must be routed through the respective Head of Office/Division."
+      ],
+      "action_detail": "Eligible scientists must prepare their application package including APARs and vigilance clearance, and submit it through their respective Head of Office to the Personnel Division by the specified deadline.",
+      "deadline": "15-11-2026",
+      "order_number": "IMD/HR/2026/DEP-SEL/042"
     },
     "391b6056b238eef3": {
       "id": "391b6056b238eef3",
@@ -118,15 +155,27 @@
       "url": "https://metnet.imd.gov.in/phps/docs/Regularization_UDC_LDC_2026.pdf",
       "date": "10/10/2026",
       "section": "Ministerial Admin",
-      "is_vip": false,
-      "vip_reasons": [],
+      "is_vip": true,
+      "vip_reasons": [
+        "confirmation order",
+        "regularization"
+      ],
       "target_cadre": "Clerk (UDC/LDC)",
-      "category": "Ministerial Admin",
-      "summary_en": "Official notice: Confirmation and Regularization Order for Clerks (UDC and LDC)",
-      "summary_hi": "विभागीय सूचना: Confirmation and Regularization Order for Clerks (UDC and LDC)",
+      "category": "Promotion",
+      "summary_en": "This order confirms the successful completion of the probation period for Upper Division Clerks (UDC) and Lower Division Clerks (LDC) across various IMD regional offices. It grants them permanent status in their respective cadres effective from the date of completion of their mandatory service tenure. Affected employees are now eligible for all service benefits, including pensionary entitlements and future promotion considerations, as per the established departmental rules.",
+      "summary_hi": "यह आदेश विभिन्न क्षेत्रीय कार्यालयों में कार्यरत अपर डिवीजन क्लर्क (UDC) और लोअर डिवीजन क्लर्क (LDC) के परिवीक्षा अवधि के सफल समापन की पुष्टि करता है। संबंधित कर्मचारियों को उनकी सेवा अवधि पूरी होने की तिथि से उनके संबंधित संवर्ग में स्थायी दर्जा प्रदान किया गया है। अब ये कर्मचारी विभागीय नियमों के अनुसार पेंशन और भविष्य की पदोन्नति सहित सभी सेवा लाभों के लिए पात्र हैं।",
       "action_required": false,
-      "source": "rules_fallback",
-      "indexed_at": "2026-10-22T21:11:38Z"
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-11-29T18:18:43Z",
+      "key_points": [
+        "Confirmation granted to UDC and LDC cadres upon successful completion of the prescribed probation period.",
+        "Permanent status effective from the date of completion of mandatory service tenure.",
+        "Applicable to ministerial staff across all IMD Regional Meteorological Centres (RMCs) and Meteorological Centres (MCs).",
+        "Entitles staff to full service benefits and seniority-based promotion eligibility."
+      ],
+      "action_detail": "No action required — informational notice. Concerned officials should verify their service records with their respective administrative sections to ensure the confirmation entry is updated in their Service Books.",
+      "deadline": "",
+      "order_number": "IMD/Admin/Conf/2026/10-10"
     },
     "a0f1ac47f70d37c5": {
       "id": "a0f1ac47f70d37c5",
