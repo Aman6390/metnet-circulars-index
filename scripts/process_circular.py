@@ -3,21 +3,24 @@
 Git AI Circular Processor & Index Enriched Worker
 -------------------------------------------------
 Triggered by GitHub Issues created by Scout phones.
-Validates MetNet schema, runs Gemini 1.5 Flash Vision / Rules,
-updates `circulars_ai_index.json`, and closes the issue ticket.
+Reads temporary PDF from `inbox/` (uploaded by Scout), analyzes it directly
+with Google Gemini 2.5 Flash multimodal PDF Vision, updates
+`circulars_ai_index.json`, deletes the temporary PDF, and closes the issue.
 """
 
-import os
-import sys
-import json
-import re
+import base64
 import hashlib
+import json
+import os
+import re
+import sys
 import time
 from datetime import datetime, timezone
 
+REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 INDEX_FILES = [
-    os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "circulars_ai_index.json"),
-    os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "circulars_ai_index.json"),
+    os.path.join(REPO_ROOT, "circulars_ai_index.json"),
+    os.path.join(REPO_ROOT, "data", "circulars_ai_index.json"),
 ]
 
 HINDI_SCIENTIST_MAP = {
@@ -27,16 +30,17 @@ HINDI_SCIENTIST_MAP = {
     'e': ['e', 'ई'],
     'f': ['f', 'एफ'],
     'g': ['g', 'जी'],
-    'h': ['h', 'एच']
+    'h': ['h', 'एच'],
 }
 
 FALLBACK_VIP_KEYWORDS = [
     "seniority", "promotion", "macp", "modified acp", "wmo vacancy",
     "transfer", "posting", "working arrangement", "lacd", "recruitment",
-    "cadre review", "disciplinary", "deputation", "roster", "training course"
+    "cadre review", "disciplinary", "deputation", "roster", "training course",
 ]
 
-def load_index():
+
+def load_index() -> dict:
     for p in INDEX_FILES:
         if os.path.exists(p):
             try:
@@ -50,10 +54,11 @@ def load_index():
         "version": 1,
         "last_updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "enable_ai_index": True,
-        "circulars": {}
+        "circulars": {},
     }
 
-def save_index(data):
+
+def save_index(data: dict):
     data["last_updated"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     for p in INDEX_FILES:
         os.makedirs(os.path.dirname(p), exist_ok=True)
@@ -61,11 +66,11 @@ def save_index(data):
             json.dump(data, f, indent=2, ensure_ascii=False)
     print(f"[✓] Saved updated index with {len(data.get('circulars', {}))} circulars.")
 
+
 def detect_imd_cadre(title: str) -> str:
     t = title.lower()
     cadres = []
 
-    # 1. Scientists: B to H
     for g in ['b', 'c', 'd', 'e', 'f', 'g', 'h']:
         reg = re.compile(r"(?:sc|scientist)[.\s-]*['\"]?\s*" + g + r"\b['\"]?", re.IGNORECASE)
         hindi_variants = HINDI_SCIENTIST_MAP.get(g, [g])
@@ -73,7 +78,6 @@ def detect_imd_cadre(title: str) -> str:
         if reg.search(t) or hindi_match:
             cadres.append(f'Scientist {g.upper()}')
 
-    # 2. Scientific Officers: SO-I, SO-II, SO-III
     if re.search(r'\b(?:s\.?\s*o\.?|scientific\s+officer)[-.\s]*(?:i|1)\b', t):
         cadres.append('SO-I')
     if re.search(r'\b(?:s\.?\s*o\.?|scientific\s+officer)[-.\s]*(?:ii|2)\b', t):
@@ -81,115 +85,150 @@ def detect_imd_cadre(title: str) -> str:
     if re.search(r'\b(?:s\.?\s*o\.?|scientific\s+officer)[-.\s]*(?:iii|3)\b', t):
         cadres.append('SO-III')
 
-    # 3. Meteorologists: Met A and Met B
     if re.search(r"\b(?:met\.?|meteorologist|am)[-.\s]*(?:gr(?:ade)?\.?[-.\s]*)?['\"]?\s*(?:a|i)\b['\"]?", t):
         cadres.append('Met A')
     if re.search(r"\b(?:met\.?|meteorologist|am)[-.\s]*(?:gr(?:ade)?\.?[-.\s]*)?['\"]?\s*(?:b|ii)\b['\"]?", t):
         cadres.append('Met B')
 
-    # 4. Scientific Assistant (SA)
-    if re.search(r'\b(?:s\.?\s*a\.?|ssa|scientific\s+asstt?\.?|sci\.?\s*asstt?\.?|scientific\s+assistant)\b', t) or 'वैज्ञानिक सहायक' in t:
+    if re.search(r'\b(?:s\.?\s*a\.?|ssa|scientific\s+asstt?\.?|sci\.?\s*asstt?\.?|sc\.?\s*asstt?\.?|scientific\s+assistant)\b', t) or 'वैज्ञानिक सहायक' in t:
         cadres.append('Scientific Assistant (SA)')
 
-    # 5. Clerks (UDC / LDC)
-    if re.search(r'\b(?:clerk|clerks|udc|ldc|clerical)\b', t) or any(x in t for x in ['लिपिक', 'यूडीसी', 'एलडीसी']):
+    if re.search(r'\b(?:clerk|clerks|udc|ldc|upper\s+div\w*\s+clerk|lower\s+div\w*\s+clerk|clerical)\b', t):
         cadres.append('Clerk (UDC/LDC)')
 
-    # 6. MTS
-    if re.search(r'\b(?:mts|attendant|peon)\b', t) or any(x in t for x in ['एमटीएस', 'परिचारक']):
+    if re.search(r'\b(?:mts|multi[- ]tasking|attendant|peon)\b', t):
         cadres.append('MTS / Attendant')
 
-    # 7. Engineering & Technical
-    if re.search(r'\b(?:engineer|telecom|instrumentation|workshop)\b', t):
+    if re.search(r'\b(?:engineer|telecom|instrumentation|draughtsman|workshop)\b', t):
         cadres.append('Engineering / Tech')
 
+    if re.search(r'\b(?:finance|account|accounts|ddo|pao|audit|budget)\b', t):
+        cadres.append('Finance & Accounts')
+
     if not cadres:
+        if re.search(r'\b(?:administrative|section\s+officer|steno\w*|ministerial)\b', t):
+            return 'Administrative'
+        if 'scientist' in t:
+            return 'Scientist'
+        if 'meteorologist' in t:
+            return 'Meteorologist'
         return 'General / All'
 
     return ' / '.join(cadres)
+
 
 def analyze_with_rules(title: str, section: str = "", text: str = "") -> dict:
     combined = f"{title} {text}".lower()
     matched = [kw for kw in FALLBACK_VIP_KEYWORDS if kw in combined]
     is_vip = len(matched) > 0
     cadre = detect_imd_cadre(title)
-    if cadre == 'General / All' and text:
-        cadre = detect_imd_cadre(text[:1000])
-
-    action_words = ["representation", "objection", "option", "apply", "proforma", "willingness", "deadline"]
-    action_required = any(w in combined for w in action_words)
-
-    # Clean category
-    category = "General"
-    if "transfer" in combined or "posting" in combined:
-        category = "Transfer"
-    elif "promotion" in combined or "macp" in combined:
-        category = "Promotion"
-    elif "seniority" in combined:
-        category = "Seniority"
-    elif "training" in combined or "wmo" in combined:
-        category = "Training"
-    elif "exam" in combined or "ldce" in combined:
-        category = "Exam"
+    category = section if section else ("Establishment" if is_vip else "General")
+    action_required = any(
+        kw in combined
+        for kw in ["representation", "objection", "proforma", "apply", "last date", "by 1700", "option"]
+    )
 
     return {
         "is_vip": is_vip,
-        "vip_reasons": matched if is_vip else [],
+        "vip_reasons": matched[:3],
         "target_cadre": cadre,
         "category": category,
-        "summary_en": f"Official {category} order: {title}",
+        "summary_en": f"Official notice ({category}): {title}",
         "summary_hi": f"विभागीय सूचना ({category}): {title}",
         "action_required": action_required,
-        "source": "rules_fallback"
+        "source": "rules_fallback",
     }
 
-def analyze_with_gemini(title: str, section: str, text: str, api_key: str) -> dict:
-    import requests
-    prompt = f"""
-Analyze this official Indian Meteorological Department / Government circular notice.
-Title: "{title}"
-Section: "{section}"
-Extracted Content Snippet:
-"{text[:4000]}"
 
-Extract clean JSON matching this exact structure:
+def analyze_with_gemini(
+    title: str,
+    section: str,
+    date: str,
+    text: str,
+    api_key: str,
+    pdf_bytes: bytes | None = None,
+) -> dict:
+    import requests
+
+    snippet_block = f'\nExtracted Text Snippet:\n"{text[:6000]}"\n' if text else ""
+    prompt = f"""You are an expert HR & administrative analyst for the India Meteorological Department (IMD / MoES).
+Read the attached official circular/order PDF (and metadata below) carefully and produce a crisp, nuanced, human-sounding summary for IMD employees.
+
+Title: "{title}"
+Section/Feed: "{section}"
+Date: "{date}"
+{snippet_block}
+Rules for summary_en and summary_hi:
+- DO NOT repeat the title verbatim or write generic filler like "Official departmental order regarding..." or "Review circular before deadline".
+- Be specific and concrete: mention WHO is affected (exact cadre, specific stations/offices/RMCs/MCs, or number of officials), WHAT exact decision, posting, eligibility, or instruction it communicates, any key ORDER/FILE NUMBER, and any EXACT DEADLINE DATE if present.
+- Write 1-2 natural, informative sentences (max ~35 words) so an employee knows immediately whether this notice applies to them.
+- If the notice is a routine administrative memo with no action, clearly state what it actually announces in plain language.
+
+Extract valid JSON matching this exact structure:
 {{
   "is_vip": true or false,
-  "vip_reasons": ["short reason like 'seniority list' or 'transfer'"],
-  "target_cadre": "Specific employee cadre: 'Clerk (UDC/LDC)', 'Scientific Assistant (SA)', 'Met A', 'Met B', 'SO-I', 'SO-II', 'SO-III', 'Scientist B', 'Scientist C', 'Scientist D', 'Scientist E', 'Scientist F', 'Scientist G', 'Scientist H', 'MTS / Attendant', 'Engineering / Tech', or 'General / All'",
-  "category": "Transfer" or "Promotion" or "Seniority" or "Training" or "Exam" or "General",
-  "summary_en": "One clear, informative sentence in English explaining what employees need to know.",
-  "summary_hi": "One clear sentence in Hindi (Devanagari) summarizing the notice.",
-  "action_required": true or false (true if representations, objections, or applications are due)
+  "vip_reasons": ["short specific tag like 'transfer order', 'seniority list', 'MACP', 'representation deadline'"],
+  "target_cadre": "Specific cadre(s) e.g. 'Clerk (UDC/LDC)', 'Scientific Assistant (SA)', 'Met A', 'Met B', 'SO-I', 'SO-II', 'SO-III', 'Scientist B', 'Scientist C', 'Scientist D', 'Scientist E', 'Scientist F', 'Scientist G', 'Scientist H', 'MTS / Attendant', 'Engineering / Tech', 'Finance & Accounts', 'Administrative', or 'General / All'",
+  "category": "Transfer" or "Promotion" or "MACP" or "Seniority" or "Training" or "Exam" or "Vacancy" or "General",
+  "summary_en": "Nuanced 1-2 sentence English brief with concrete specifics from the PDF.",
+  "summary_hi": "Nuanced 1-2 sentence Hindi (Devanagari) brief with concrete specifics.",
+  "action_required": true or false
 }}
-Only output valid JSON.
-"""
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key={api_key}"
+Only output valid JSON."""
+
+    parts = []
+    # Attach PDF directly (Gemini 2.5 Flash supports inline PDF up to 20MB)
+    if pdf_bytes and len(pdf_bytes) <= 18 * 1024 * 1024:
+        parts.append({
+            "inline_data": {
+                "mime_type": "application/pdf",
+                "data": base64.b64encode(pdf_bytes).decode("ascii"),
+            }
+        })
+    parts.append({"text": prompt})
+
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={api_key}"
     payload = {
-        "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {"response_mime_type": "application/json", "temperature": 0.2}
+        "contents": [{"parts": parts}],
+        "generationConfig": {"response_mime_type": "application/json", "temperature": 0.2},
     }
 
     for attempt in range(1, 4):
         try:
-            resp = requests.post(url, json=payload, headers={"Content-Type": "application/json"}, timeout=30)
+            resp = requests.post(url, json=payload, headers={"Content-Type": "application/json"}, timeout=60)
             if resp.status_code == 200:
                 data = resp.json()
                 raw_text = data["candidates"][0]["content"]["parts"][0]["text"]
                 parsed = json.loads(raw_text)
-                parsed["source"] = "gemini_1.5_flash"
-                return parsed
+                if isinstance(parsed, dict) and parsed.get("summary_en"):
+                    parsed["source"] = "gemini_2.5_flash"
+                    return parsed
             elif resp.status_code in [429, 503]:
-                time.sleep(attempt * 5)
+                time.sleep(attempt * 6)
             else:
+                print(f"[!] Gemini HTTP {resp.status_code}: {resp.text[:250]}")
                 break
-        except Exception:
+        except Exception as e:
+            print(f"[!] Gemini attempt {attempt} error: {e}")
             time.sleep(attempt * 3)
 
     return analyze_with_rules(title, section, text)
 
+
+def _safe_inbox_path(rel_path: str) -> str | None:
+    if not rel_path:
+        return None
+    norm = rel_path.replace("\\", "/").lstrip("/")
+    if not norm.startswith("inbox/") or ".." in norm:
+        return None
+    full_path = os.path.abspath(os.path.join(REPO_ROOT, norm))
+    inbox_root = os.path.abspath(os.path.join(REPO_ROOT, "inbox"))
+    if not full_path.startswith(inbox_root + os.sep):
+        return None
+    return full_path
+
+
 def process_issue_payload(payload_str: str) -> dict:
-    # 1. Extract JSON block from issue body
     match = re.search(r'```json\s*(.*?)\s*```', payload_str, re.DOTALL)
     raw_json = match.group(1) if match else payload_str.strip()
 
@@ -199,41 +238,55 @@ def process_issue_payload(payload_str: str) -> dict:
     date = data.get("date", "").strip()
     section = data.get("section", "").strip()
     extracted_text = data.get("extracted_text", "").strip()
+    inbox_pdf_rel = data.get("inbox_pdf_path", "").strip()
 
     if not title:
         raise ValueError("Missing title in payload")
-    
-    # Validation: Ensure it points to legitimate MetNet or is an official relative doc
+
     is_valid_domain = "metnet.imd.gov.in" in url or url.startswith("/") or url.startswith("http")
     if not is_valid_domain:
         raise ValueError(f"Invalid URL domain: {url}")
 
-    # Generate deterministic ID
-    cid = hashlib.sha256(f"{url}::{title}".encode("utf-8")).hexdigest()[:16]
+    pdf_path = _safe_inbox_path(inbox_pdf_rel)
+    pdf_bytes = None
+    try:
+        if pdf_path and os.path.exists(pdf_path):
+            with open(pdf_path, "rb") as pf:
+                pdf_bytes = pf.read()
+            print(f"[i] Loaded inbox PDF ({len(pdf_bytes)} bytes): {inbox_pdf_rel}")
 
-    # Check if Gemini API key exists
-    gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
-    if gemini_key:
-        analysis = analyze_with_gemini(title, section, extracted_text, gemini_key)
-    else:
-        analysis = analyze_with_rules(title, section, extracted_text)
+        cid = hashlib.sha256(f"{url}::{title}".encode("utf-8")).hexdigest()[:16]
+        gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
 
-    entry = {
-        "id": cid,
-        "title": title,
-        "url": url,
-        "date": date,
-        "section": section,
-        **analysis,
-        "indexed_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    }
+        if gemini_key:
+            analysis = analyze_with_gemini(title, section, date, extracted_text, gemini_key, pdf_bytes=pdf_bytes)
+        else:
+            print("[!] GEMINI_API_KEY not set in secrets; using rules_fallback.")
+            analysis = analyze_with_rules(title, section, extracted_text)
 
-    # Load and save to index
-    index = load_index()
-    index.setdefault("circulars", {})[cid] = entry
-    save_index(index)
+        entry = {
+            "id": cid,
+            "title": title,
+            "url": url,
+            "date": date,
+            "section": section,
+            **analysis,
+            "indexed_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        }
 
-    return entry
+        index = load_index()
+        index.setdefault("circulars", {})[cid] = entry
+        save_index(index)
+        return entry
+    finally:
+        # Always delete temporary inbox PDF so it is never kept in the public repo
+        if pdf_path and os.path.exists(pdf_path):
+            try:
+                os.remove(pdf_path)
+                print(f"[✓] Deleted temporary PDF: {inbox_pdf_rel}")
+            except Exception as e:
+                print(f"[!] Failed to delete {inbox_pdf_rel}: {e}")
+
 
 def main():
     if len(sys.argv) < 2:
@@ -250,11 +303,11 @@ def main():
 
     try:
         entry = process_issue_payload(payload)
-        print(f"SUCCESS: Indexed circular '{entry['title']}' as {entry['target_cadre']}")
+        print(f"SUCCESS: Indexed '{entry['title']}' via {entry.get('source')} -> {entry.get('target_cadre')}")
     except Exception as e:
         print(f"Error processing issue: {e}")
-        # Exit with 0 so the GitHub Action step never fails
         sys.exit(0)
+
 
 if __name__ == "__main__":
     main()

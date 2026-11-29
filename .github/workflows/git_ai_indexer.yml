@@ -5,6 +5,10 @@ on:
     types: [opened]
   workflow_dispatch:
 
+concurrency:
+  group: git-ai-indexer
+  cancel-in-progress: false
+
 permissions:
   contents: write
   issues: write
@@ -38,7 +42,7 @@ jobs:
         env:
           ISSUE_BODY: ${{ github.event.issue.body }}
         run: |
-          echo "$ISSUE_BODY" > issue_body.txt
+          printf '%s' "$ISSUE_BODY" > issue_body.txt
 
       - name: Run Git AI Circular Processor
         if: github.event_name == 'issues'
@@ -47,6 +51,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python scripts/process_circular.py issue_body.txt
+          rm -f issue_body.txt
 
       - name: Close Issue Ticket
         if: github.event_name == 'issues'
@@ -54,18 +59,17 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           ISSUE_NUM: ${{ github.event.issue.number }}
         run: |
-          gh issue close "$ISSUE_NUM" --comment "✓ Successfully analyzed and added to the official central index by Git AI." || true
+          gh issue close "$ISSUE_NUM" --comment "✓ Processed and published to circulars_ai_index.json (temporary inbox PDF cleaned up)." || true
 
       - name: Commit and Push Updated Index
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add circulars_ai_index.json data/circulars_ai_index.json
+          git add -A circulars_ai_index.json data/circulars_ai_index.json inbox/ || git add -A circulars_ai_index.json data/circulars_ai_index.json
           if git diff --staged --quiet; then
             echo "Index unchanged."
           else
-            git commit -m "chore(ai): index new circular via Git AI [skip ci]"
-            # Pull with rebase to prevent race condition push conflicts
+            git commit -m "chore(ai): index new circular via Gemini 2.5 Flash [skip ci]"
             git pull --rebase origin main || true
             git push origin main
           fi
