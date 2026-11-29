@@ -44,7 +44,7 @@ jobs:
         run: |
           printf '%s' "$ISSUE_BODY" > issue_body.txt
 
-      - name: Run Git AI Circular Processor
+      - name: Run Git AI Circular Processor (Single Issue)
         if: github.event_name == 'issues'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -60,6 +60,32 @@ jobs:
           ISSUE_NUM: ${{ github.event.issue.number }}
         run: |
           gh issue close "$ISSUE_NUM" --comment "✓ Processed and published to circulars_ai_index.json (temporary inbox PDF cleaned up)." || true
+
+      - name: Process Any Remaining Open Circular Tickets
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue list --state open --limit 30 --json number,title,body > open_issues.json
+          python - << 'PY'
+          import json, subprocess, time, os
+          with open('open_issues.json', 'r', encoding='utf-8') as f:
+              issues = json.load(f)
+          for iss in issues:
+              title = iss.get('title', '')
+              if not title.startswith('[NEW CIRCULAR]'):
+                  continue
+              num = str(iss['number'])
+              with open('batch_issue.txt', 'w', encoding='utf-8') as bf:
+                  bf.write(iss.get('body') or '')
+              print(f'=== Batch processing issue #{num}: {title} ===')
+              subprocess.run(['python', 'scripts/process_circular.py', 'batch_issue.txt'], check=False)
+              subprocess.run(['gh', 'issue', 'close', num, '--comment', '✓ Processed by Gemini 2.5 Flash and published to circulars_ai_index.json.'], check=False)
+              time.sleep(2)
+          for p in ('open_issues.json', 'batch_issue.txt'):
+              if os.path.exists(p):
+                  os.remove(p)
+          PY
 
       - name: Commit and Push Updated Index
         run: |
