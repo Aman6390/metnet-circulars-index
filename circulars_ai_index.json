@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-10-28T19:39:39Z",
+  "last_updated": "2026-11-29T07:56:24Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -180,6 +180,22 @@
       "action_required": false,
       "source": "rules_fallback",
       "indexed_at": "2026-10-28T19:39:39Z"
+    },
+    "d60efaef050d3a1f": {
+      "id": "d60efaef050d3a1f",
+      "title": "OBSERVANCE OF VIGILANCE AWARENESS WEEK (FROM 26.10.2026 TO 01.11.2026)",
+      "url": "https://metnet.imd.gov.in/docs/circulars/1799322026-10-16VAW2026.pdf",
+      "date": "16-10-2026",
+      "section": "General",
+      "is_vip": false,
+      "vip_reasons": [],
+      "target_cadre": "General / All",
+      "category": "General",
+      "summary_en": "Official notice (General): OBSERVANCE OF VIGILANCE AWARENESS WEEK (FROM 26.10.2026 TO 01.11.2026)",
+      "summary_hi": "विभागीय सूचना (General): OBSERVANCE OF VIGILANCE AWARENESS WEEK (FROM 26.10.2026 TO 01.11.2026)",
+      "action_required": false,
+      "source": "rules_fallback",
+      "indexed_at": "2026-11-29T07:56:24Z"
     }
   }
 }
