@@ -299,19 +299,34 @@ def process_issue_payload(payload_str: str) -> dict:
                 print(f"[!] Failed to delete {inbox_pdf_rel}: {e}")
 
 
-def _load_pdf_from_git_history(rel_path: str) -> bytes | None:
+def _build_inbox_history_map() -> dict[str, str]:
     import subprocess
+    mapping: dict[str, str] = {}
     try:
         res = subprocess.run(
-            ["git", "log", "-n", "1", "--diff-filter=A", "--pretty=format:%H", "--", rel_path],
+            ["git", "log", "--diff-filter=A", "--name-only", "--pretty=format:COMMIT:%H", "--", "inbox/"],
             cwd=REPO_ROOT,
             capture_output=True,
             text=True,
-            timeout=10,
+            timeout=15,
         )
-        commit_hash = res.stdout.strip()
-        if not commit_hash:
-            return None
+        cur_commit = ""
+        for line in res.stdout.splitlines():
+            line = line.strip()
+            if not line:
+                continue
+            if line.startswith("COMMIT:"):
+                cur_commit = line[7:]
+            elif line.startswith("inbox/") and cur_commit and line not in mapping:
+                mapping[line] = cur_commit
+    except Exception:
+        pass
+    return mapping
+
+
+def _load_pdf_from_git_commit(commit_hash: str, rel_path: str) -> bytes | None:
+    import subprocess
+    try:
         blob = subprocess.run(
             ["git", "show", f"{commit_hash}:{rel_path}"],
             cwd=REPO_ROOT,
@@ -325,26 +340,27 @@ def _load_pdf_from_git_history(rel_path: str) -> bytes | None:
     return None
 
 
-def reprocess_fallback_entries():
+def reprocess_fallback_entries(max_items: int = 15):
     gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not gemini_key:
         print("[!] GEMINI_API_KEY not set; skipping reprocess.")
         return
     index = load_index()
     circulars = index.get("circulars", {})
+    history_map = _build_inbox_history_map()
+    print(f"[i] Found {len(history_map)} historical inbox PDFs.")
     updated = 0
     for cid, entry in list(circulars.items()):
         if entry.get("source") != "rules_fallback":
             continue
+        if updated >= max_items:
+            break
         title = entry.get("title", "")
-        url = entry.get("url", "")
         date = entry.get("date", "")
         section = entry.get("section", "")
-        # Try deterministic ID used by Scout (`inbox/<id>.pdf`)
-        pdf_bytes = _load_pdf_from_git_history(f"inbox/{cid}.pdf")
-        if pdf_bytes is None:
-            # Also check closed issues or any inbox pdf in git log matching title
-            pass
+        rel_path = f"inbox/{cid}.pdf"
+        commit_hash = history_map.get(rel_path)
+        pdf_bytes = _load_pdf_from_git_commit(commit_hash, rel_path) if commit_hash else None
         analysis = analyze_with_gemini(title, section, date, "", gemini_key, pdf_bytes=pdf_bytes)
         if analysis.get("source", "").startswith("gemini"):
             circulars[cid] = {
@@ -353,7 +369,7 @@ def reprocess_fallback_entries():
                 "indexed_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             }
             updated += 1
-            print(f"[✓] Upgraded '{title}' via {analysis['source']} (pdf={'yes' if pdf_bytes else 'no'})")
+            print(f"[✓] Upgraded '{title}' via {analysis['source']} (pdf={'yes' if pdf_bytes else 'no'})", flush=True)
             time.sleep(2)
     if updated > 0:
         save_index(index)
