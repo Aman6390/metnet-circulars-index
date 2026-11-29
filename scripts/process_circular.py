@@ -135,6 +135,10 @@ def analyze_with_rules(title: str, section: str = "", text: str = "") -> dict:
         "category": category,
         "summary_en": f"Official notice ({category}): {title}",
         "summary_hi": f"विभागीय सूचना ({category}): {title}",
+        "key_points": [],
+        "action_detail": "",
+        "deadline": "",
+        "order_number": "",
         "action_required": action_required,
         "source": "rules_fallback",
     }
@@ -152,17 +156,20 @@ def analyze_with_gemini(
 
     snippet_block = f'\nExtracted Text Snippet:\n"{text[:6000]}"\n' if text else ""
     prompt = f"""You are an expert HR & administrative analyst for the India Meteorological Department (IMD / MoES).
-Read the attached official circular/order PDF (and metadata below) carefully and produce a crisp, nuanced, human-sounding summary for IMD employees.
+Read the attached official circular/order PDF (and metadata below) thoroughly and extract a detailed, concrete, non-robotic breakdown for IMD employees.
 
 Title: "{title}"
 Section/Feed: "{section}"
 Date: "{date}"
 {snippet_block}
-Rules for summary_en and summary_hi:
+Rules:
 - DO NOT repeat the title verbatim or write generic filler like "Official departmental order regarding..." or "Review circular before deadline".
-- Be specific and concrete: mention WHO is affected (exact cadre, specific stations/offices/RMCs/MCs, or number of officials), WHAT exact decision, posting, eligibility, or instruction it communicates, any key ORDER/FILE NUMBER, and any EXACT DEADLINE DATE if present.
-- Write 1-2 natural, informative sentences (max ~35 words) so an employee knows immediately whether this notice applies to them.
-- If the notice is a routine administrative memo with no action, clearly state what it actually announces in plain language.
+- Extract concrete facts directly from the PDF: WHO is affected (exact cadres, grades, specific offices/RMCs/MCs/stations, or count/names of officials), WHAT exact decision/posting/rule/eligibility it communicates, any ORDER/FILE NUMBER, and any EXACT DEADLINE DATE/TIME & submission channel.
+- `summary_en`: Write a clear, detailed 2-4 sentence executive brief (55-100 words) explaining the substance of the notice so an employee knows everything important without opening the PDF.
+- `key_points`: Provide 3 to 5 crisp, factual bullet points from the PDF (specific stations, dates, eligibility criteria, pay matrix levels, submission steps, or named divisions).
+- `action_detail`: Specific step-by-step action for affected staff (including exact deadline and where/how to submit), or "No action required — informational notice." if none.
+- `deadline`: Exact deadline date if mentioned (e.g., "15-12-2026" or "10-12-2026 by 17:00 hrs"), otherwise "".
+- `order_number`: Official file/order/circular reference number from the PDF if present, otherwise "".
 
 Extract valid JSON matching this exact structure:
 {{
@@ -170,8 +177,12 @@ Extract valid JSON matching this exact structure:
   "vip_reasons": ["short specific tag like 'transfer order', 'seniority list', 'MACP', 'representation deadline'"],
   "target_cadre": "Specific cadre(s) e.g. 'Clerk (UDC/LDC)', 'Scientific Assistant (SA)', 'Met A', 'Met B', 'SO-I', 'SO-II', 'SO-III', 'Scientist B', 'Scientist C', 'Scientist D', 'Scientist E', 'Scientist F', 'Scientist G', 'Scientist H', 'MTS / Attendant', 'Engineering / Tech', 'Finance & Accounts', 'Administrative', or 'General / All'",
   "category": "Transfer" or "Promotion" or "MACP" or "Seniority" or "Training" or "Exam" or "Vacancy" or "General",
-  "summary_en": "Nuanced 1-2 sentence English brief with concrete specifics from the PDF.",
-  "summary_hi": "Nuanced 1-2 sentence Hindi (Devanagari) brief with concrete specifics.",
+  "summary_en": "Detailed 2-4 sentence English brief with concrete specifics from the PDF.",
+  "summary_hi": "Detailed 2-3 sentence Hindi (Devanagari) brief with concrete specifics.",
+  "key_points": ["Specific fact 1 from PDF", "Specific fact 2 from PDF", "Specific fact 3 from PDF"],
+  "action_detail": "Exact action required with deadline & submission channel, or informational note.",
+  "deadline": "Exact deadline string or empty",
+  "order_number": "Official file/order no. or empty",
   "action_required": true or false
 }}
 Only output valid JSON."""
