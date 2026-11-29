@@ -198,7 +198,7 @@ Only output valid JSON."""
         })
     parts.append({"text": prompt})
 
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent?key={api_key}"
+    models_to_try = ["gemini-flash-latest", "gemini-3.1-flash-lite", "gemini-2.5-flash-lite"]
     payload = {
         "contents": [{"parts": parts}],
         "generationConfig": {
@@ -208,24 +208,26 @@ Only output valid JSON."""
         },
     }
 
-    for attempt in range(1, 3):
-        try:
-            resp = requests.post(url, json=payload, headers={"Content-Type": "application/json"}, timeout=35)
-            if resp.status_code == 200:
-                data = resp.json()
-                raw_text = data["candidates"][0]["content"]["parts"][0]["text"]
-                parsed = json.loads(raw_text)
-                if isinstance(parsed, dict) and parsed.get("summary_en"):
-                    parsed["source"] = "gemini_3.8_flash"
-                    return parsed
-            elif resp.status_code in [429, 503]:
-                time.sleep(attempt * 4)
-            else:
-                print(f"[!] Gemini HTTP {resp.status_code}: {resp.text[:250]}", flush=True)
-                break
-        except Exception as e:
-            print(f"[!] Gemini attempt {attempt} error: {e}", flush=True)
-            time.sleep(attempt * 2)
+    for model_name in models_to_try:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={api_key}"
+        for attempt in range(1, 3):
+            try:
+                resp = requests.post(url, json=payload, headers={"Content-Type": "application/json"}, timeout=30)
+                if resp.status_code == 200:
+                    data = resp.json()
+                    raw_text = data["candidates"][0]["content"]["parts"][0]["text"]
+                    parsed = json.loads(raw_text)
+                    if isinstance(parsed, dict) and parsed.get("summary_en"):
+                        parsed["source"] = model_name.replace("-", "_")
+                        return parsed
+                elif resp.status_code in [429, 503]:
+                    time.sleep(attempt * 4)
+                else:
+                    print(f"[!] Gemini ({model_name}) HTTP {resp.status_code}: {resp.text[:200]}", flush=True)
+                    break
+            except Exception as e:
+                print(f"[!] Gemini ({model_name}) attempt {attempt} error: {e}", flush=True)
+                time.sleep(attempt * 2)
 
     return analyze_with_rules(title, section, text)
 
