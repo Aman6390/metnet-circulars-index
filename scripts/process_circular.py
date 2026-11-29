@@ -198,7 +198,7 @@ Only output valid JSON."""
         })
     parts.append({"text": prompt})
 
-    models_to_try = ["gemini-flash-latest", "gemini-3.1-flash-lite", "gemini-2.5-flash-lite"]
+    models_to_try = ["gemini-3.1-flash-lite", "gemini-3-flash-preview"]
     payload = {
         "contents": [{"parts": parts}],
         "generationConfig": {
