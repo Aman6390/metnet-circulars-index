@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-11-29T07:56:50Z",
+  "last_updated": "2026-11-29T07:57:04Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -214,6 +214,22 @@
       "action_required": false,
       "source": "rules_fallback",
       "indexed_at": "2026-11-29T07:56:50Z"
+    },
+    "13f25125c24853f2": {
+      "id": "13f25125c24853f2",
+      "title": "VACANCY CIRCULAR REGARDING THE POST OF DIRECTOR IN CSIR-NCL PUNE",
+      "url": "https://metnet.imd.gov.in/docs/circulars/1199122026-11-02Asm%20Scan20261102_13140620_0249.pdf",
+      "date": "02-11-2026",
+      "section": "Vacancy",
+      "is_vip": false,
+      "vip_reasons": [],
+      "target_cadre": "General / All",
+      "category": "Vacancy",
+      "summary_en": "Official notice (Vacancy): VACANCY CIRCULAR REGARDING THE POST OF DIRECTOR IN CSIR-NCL PUNE",
+      "summary_hi": "विभागीय सूचना (Vacancy): VACANCY CIRCULAR REGARDING THE POST OF DIRECTOR IN CSIR-NCL PUNE",
+      "action_required": false,
+      "source": "rules_fallback",
+      "indexed_at": "2026-11-29T07:57:04Z"
     }
   }
 }
