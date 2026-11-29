@@ -201,12 +201,16 @@ Only output valid JSON."""
     url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent?key={api_key}"
     payload = {
         "contents": [{"parts": parts}],
-        "generationConfig": {"response_mime_type": "application/json", "temperature": 0.2},
+        "generationConfig": {
+            "response_mime_type": "application/json",
+            "temperature": 0.2,
+            "thinkingConfig": {"thinkingBudget": 0},
+        },
     }
 
-    for attempt in range(1, 4):
+    for attempt in range(1, 3):
         try:
-            resp = requests.post(url, json=payload, headers={"Content-Type": "application/json"}, timeout=60)
+            resp = requests.post(url, json=payload, headers={"Content-Type": "application/json"}, timeout=35)
             if resp.status_code == 200:
                 data = resp.json()
                 raw_text = data["candidates"][0]["content"]["parts"][0]["text"]
@@ -215,13 +219,13 @@ Only output valid JSON."""
                     parsed["source"] = "gemini_3.8_flash"
                     return parsed
             elif resp.status_code in [429, 503]:
-                time.sleep(attempt * 6)
+                time.sleep(attempt * 4)
             else:
-                print(f"[!] Gemini HTTP {resp.status_code}: {resp.text[:250]}")
+                print(f"[!] Gemini HTTP {resp.status_code}: {resp.text[:250]}", flush=True)
                 break
         except Exception as e:
-            print(f"[!] Gemini attempt {attempt} error: {e}")
-            time.sleep(attempt * 3)
+            print(f"[!] Gemini attempt {attempt} error: {e}", flush=True)
+            time.sleep(attempt * 2)
 
     return analyze_with_rules(title, section, text)
 
@@ -340,7 +344,7 @@ def _load_pdf_from_git_commit(commit_hash: str, rel_path: str) -> bytes | None:
     return None
 
 
-def reprocess_fallback_entries(max_items: int = 15):
+def reprocess_fallback_entries(max_items: int = 5):
     gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not gemini_key:
         print("[!] GEMINI_API_KEY not set; skipping reprocess.")
