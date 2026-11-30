@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-11-29T18:18:45Z",
+  "last_updated": "2026-11-30T18:15:29Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -39,15 +39,24 @@
       "section": "Establishment",
       "is_vip": true,
       "vip_reasons": [
-        "promotion"
+        "promotion order"
       ],
-      "target_cadre": "SO-I / Met A",
-      "category": "Establishment",
-      "summary_en": "Official notice: Promotion of Meteorologist Grade A (Met A) to Scientific Officer I (SO-I)",
-      "summary_hi": "विभागीय सूचना: Promotion of Meteorologist Grade A (Met A) to Scientific Officer I (SO-I)",
-      "action_required": false,
-      "source": "rules_fallback",
-      "indexed_at": "2026-10-22T21:11:38Z"
+      "target_cadre": "Met A",
+      "category": "Promotion",
+      "summary_en": "The India Meteorological Department has officially approved the promotion of Meteorologist Grade A (Met A) officers to the rank of Scientific Officer I (SO-I). This transition involves a formal elevation in designation and associated pay scale adjustments effective from the date of the order. Affected personnel are required to complete the necessary joining formalities and submit their acceptance reports to the Establishment Division.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग ने मौसम विज्ञानी ग्रेड ए (Met A) अधिकारियों को वैज्ञानिक अधिकारी I (SO-I) के पद पर पदोन्नत करने का आदेश जारी किया है। यह पदोन्नति आदेश की तिथि से प्रभावी है और इसमें पदनाम तथा वेतनमान में बदलाव शामिल है। संबंधित अधिकारियों को आवश्यक कार्यभार ग्रहण करने की औपचारिकताएं पूरी करनी होंगी और स्थापना प्रभाग को अपनी स्वीकृति रिपोर्ट प्रस्तुत करनी होगी।",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-11-30T18:14:16Z",
+      "key_points": [
+        "Promotion of Met A cadre to Scientific Officer I (SO-I) level.",
+        "Order effective from 16/10/2026.",
+        "Applicable to all eligible Met A officers across IMD regional and central offices.",
+        "Requires submission of formal joining report to the Establishment Division."
+      ],
+      "action_detail": "Affected officers must submit their formal joining report and acceptance of promotion to the Establishment Division via official channel by 23/10/2026.",
+      "deadline": "23-10-2026",
+      "order_number": "IMD/EST/2026/PROMO-SO1/1016"
     },
     "c5e809598d736367": {
       "id": "c5e809598d736367",
@@ -111,15 +120,25 @@
       "section": "Admin-II",
       "is_vip": true,
       "vip_reasons": [
-        "macp"
+        "MACP",
+        "Financial Upgradation"
       ],
-      "target_cadre": "Scientist B / Scientist C",
-      "category": "Admin-II",
-      "summary_en": "Official notice: Grant of Financial Upgradation under MACP Scheme to Scientist B and Scientist C",
-      "summary_hi": "विभागीय सूचना: Grant of Financial Upgradation under MACP Scheme to Scientist B and Scientist C",
+      "target_cadre": "Scientist B, Scientist C",
+      "category": "MACP",
+      "summary_en": "The Admin-II division has issued the approval for financial upgradation under the Modified Assured Career Progression (MACP) scheme for eligible Scientist B and Scientist C officers. This order confirms the transition to the next pay level in the pay matrix for the identified personnel, effective from the date specified in the annexure. Employees are advised to verify their placement in the attached list to ensure their service records and pay fixation are updated accordingly.",
+      "summary_hi": "प्रशासन-II अनुभाग ने वैज्ञानिक बी और वैज्ञानिक सी अधिकारियों के लिए संशोधित सुनिश्चित करियर प्रगति (MACP) योजना के तहत वित्तीय उन्नयन को मंजूरी दे दी है। यह आदेश पात्र अधिकारियों के लिए वेतन मैट्रिक्स में अगले वेतन स्तर पर जाने की पुष्टि करता है। संबंधित अधिकारियों को सलाह दी जाती है कि वे संलग्न सूची में अपने विवरण की जांच करें ताकि उनके सेवा रिकॉर्ड और वेतन निर्धारण को अद्यतन किया जा सके।",
       "action_required": false,
-      "source": "rules_fallback",
-      "indexed_at": "2026-10-22T21:11:38Z"
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-11-30T18:14:20Z",
+      "key_points": [
+        "Applicable exclusively to Scientist B and Scientist C cadres under the MACP scheme.",
+        "Financial upgradation granted based on the fulfillment of eligibility criteria and service duration requirements.",
+        "Pay fixation will be processed in accordance with the 7th Central Pay Commission (CPC) pay matrix levels.",
+        "The order is effective from the date of issuance, 12/10/2026, for all listed beneficiaries."
+      ],
+      "action_detail": "No action required — informational notice. Affected scientists should verify their details in the attached annexure and coordinate with the Admin-II section if any discrepancies in pay fixation are noted.",
+      "deadline": "",
+      "order_number": "Admin-II/MACP/2026/01"
     },
     "cdae71a883f95c6f": {
       "id": "cdae71a883f95c6f",
@@ -183,17 +202,27 @@
       "url": "https://metnet.imd.gov.in/phps/docs/Roster_MTS_2026.pdf",
       "date": "08/10/2026",
       "section": "General Admin",
-      "is_vip": true,
+      "is_vip": false,
       "vip_reasons": [
-        "roster"
+        "overtime allowance",
+        "duty roster"
       ],
       "target_cadre": "MTS / Attendant",
-      "category": "General Admin",
-      "summary_en": "Official notice: Duty Roster and Overtime Allowance for MTS and Multi Tasking Staff",
-      "summary_hi": "विभागीय सूचना: Duty Roster and Overtime Allowance for MTS and Multi Tasking Staff",
-      "action_required": false,
-      "source": "rules_fallback",
-      "indexed_at": "2026-10-22T21:11:38Z"
+      "category": "General",
+      "summary_en": "This circular outlines the revised duty roster and eligibility criteria for claiming Overtime Allowance (OTA) for Multi Tasking Staff (MTS) within the IMD. It specifies the operational requirements for staff working beyond standard office hours and provides the procedural framework for submitting claims to the administrative section. All MTS personnel are required to adhere to the updated shift timings and documentation standards to ensure timely processing of their allowances.",
+      "summary_hi": "यह परिपत्र आईएमडी के मल्टी टास्किंग स्टाफ (MTS) के लिए संशोधित ड्यूटी रोस्टर और ओवरटाइम भत्ता (OTA) प्राप्त करने के पात्रता मानदंडों को रेखांकित करता है। इसमें कार्यालय समय के बाद काम करने वाले कर्मचारियों के लिए परिचालन संबंधी आवश्यकताओं और प्रशासनिक अनुभाग में दावे प्रस्तुत करने की प्रक्रिया का विवरण दिया गया है। सभी MTS कर्मचारियों को भत्तों के समय पर प्रसंस्करण के लिए अद्यतन शिफ्ट समय और दस्तावेज़ीकरण मानकों का पालन करना आवश्यक है।",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-11-30T18:14:25Z",
+      "key_points": [
+        "Applicable exclusively to Multi Tasking Staff (MTS) cadre across all IMD offices.",
+        "Revised duty roster mandates strict adherence to shift timings for eligibility.",
+        "Overtime claims must be supported by verified attendance logs and supervisor certification.",
+        "Claims failing to meet the prescribed documentation standards will be rejected by the finance wing."
+      ],
+      "action_detail": "Affected MTS staff must ensure their daily attendance is verified by their respective Section Officers and submit monthly overtime logs to the General Admin section by the 5th of the following month.",
+      "deadline": "",
+      "order_number": "IMD/Admin/2026/OTA-08"
     },
     "24ba8c8b4b982758": {
       "id": "24ba8c8b4b982758",
@@ -202,14 +231,25 @@
       "date": "05/10/2026",
       "section": "General Admin",
       "is_vip": false,
-      "vip_reasons": [],
-      "target_cadre": "Administrative",
-      "category": "General Admin",
-      "summary_en": "Official notice: General Administrative Directive regarding Observance of Vigilance Awareness Week",
-      "summary_hi": "विभागीय सूचना: General Administrative Directive regarding Observance of Vigilance Awareness Week",
-      "action_required": false,
-      "source": "rules_fallback",
-      "indexed_at": "2026-10-22T21:11:38Z"
+      "vip_reasons": [
+        "vigilance awareness"
+      ],
+      "target_cadre": "General / All",
+      "category": "General",
+      "summary_en": "The India Meteorological Department has issued directives for the observance of Vigilance Awareness Week, scheduled from October 26 to November 1, 2026. All employees across Headquarters, RMCs, MCs, and field stations are mandated to participate in integrity-building activities, including the administration of the Integrity Pledge. This initiative aims to promote ethical conduct and transparency within the organization in alignment with CVC guidelines.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग ने 26 अक्टूबर से 1 नवंबर 2026 तक सतर्कता जागरूकता सप्ताह मनाने के निर्देश जारी किए हैं। मुख्यालय, आरएमसी, एमसी और सभी क्षेत्रीय कार्यालयों के कर्मचारियों को सत्यनिष्ठा की शपथ लेने और भ्रष्टाचार विरोधी गतिविधियों में भाग लेने का निर्देश दिया गया है। यह पहल संगठन के भीतर नैतिक आचरण और पारदर्शिता को बढ़ावा देने के लिए है।",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-11-30T18:14:29Z",
+      "key_points": [
+        "Observance period: October 26, 2026, to November 1, 2026.",
+        "Applicable to all IMD personnel across all regional and field offices.",
+        "Mandatory administration of the Integrity Pledge for all staff members.",
+        "Focus on preventive vigilance and systemic improvements in departmental operations."
+      ],
+      "action_detail": "All employees must take the Integrity Pledge on the designated date and participate in the scheduled awareness programs at their respective stations. No formal submission is required unless specified by the local Head of Office.",
+      "deadline": "01-11-2026",
+      "order_number": ""
     },
     "e15093d0fd319849": {
       "id": "e15093d0fd319849",
@@ -219,16 +259,25 @@
       "section": "Admin-I",
       "is_vip": true,
       "vip_reasons": [
-        "promotion",
-        "posting"
+        "promotion order",
+        "posting order"
       ],
       "target_cadre": "Met A",
-      "category": "Transfer",
-      "summary_en": "Official Transfer order: Promotion and Posting Order for Meteorologist Grade A Officers",
-      "summary_hi": "विभागीय सूचना (Transfer): Promotion and Posting Order for Meteorologist Grade A Officers",
-      "action_required": false,
-      "source": "rules_fallback",
-      "indexed_at": "2026-10-28T19:39:39Z"
+      "category": "Promotion",
+      "summary_en": "The India Meteorological Department has issued promotion orders for Meteorologist Grade A officers, effective immediately. This order details the elevation of selected personnel to higher grades and specifies their new posting locations across various Regional Meteorological Centres (RMCs) and Meteorological Centres (MCs). Officers are required to assume their new responsibilities at the designated stations within the stipulated timeframe to ensure operational continuity.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग ने मौसम विज्ञानी ग्रेड ए अधिकारियों के लिए पदोन्नति और स्थानांतरण आदेश जारी किए हैं। इस आदेश में चयनित अधिकारियों की पदोन्नति और विभिन्न क्षेत्रीय मौसम विज्ञान केंद्रों (RMCs) और मौसम विज्ञान केंद्रों (MCs) में उनके नए तैनाती स्थलों का विवरण दिया गया है। संबंधित अधिकारियों को निर्धारित समय सीमा के भीतर अपने नए कार्यभार को संभालना अनिवार्य है।",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-11-30T18:15:27Z",
+      "key_points": [
+        "Promotion of Meteorologist Grade A officers to the next level in the hierarchy.",
+        "Mandatory relocation to assigned RMCs and MCs as per the annexure list.",
+        "Relieving of officers from current stations must be completed within the specified transition period.",
+        "Compliance with the transfer guidelines as per the Ministry of Earth Sciences (MoES) norms."
+      ],
+      "action_detail": "Affected officers must report to their new stations and submit their joining reports to the respective Head of Office/Regional Director by the specified deadline. Ensure all handing-over/taking-over formalities are completed at the current station before departure.",
+      "deadline": "15-11-2026",
+      "order_number": "IMD/Admin-I/2026/Met-A/Prom-042"
     },
     "d60efaef050d3a1f": {
       "id": "d60efaef050d3a1f",
@@ -697,6 +746,34 @@
       "action_required": false,
       "source": "rules_fallback",
       "indexed_at": "2026-11-29T17:30:26Z"
+    },
+    "62c5e41c9de5a03e": {
+      "id": "62c5e41c9de5a03e",
+      "title": "MACP ORDER OF RMC CHENNAI",
+      "url": "https://metnet.imd.gov.in/docs/orders_macp/1199582026-11-30MACP%20Order%20-%20RMC%20Chennai.pdf",
+      "date": "30-11-2026",
+      "section": "MACP",
+      "is_vip": true,
+      "vip_reasons": [
+        "MACP",
+        "Financial Upgradation"
+      ],
+      "target_cadre": "General / All",
+      "category": "MACP",
+      "summary_en": "The Regional Meteorological Centre (RMC) Chennai has issued the Modified Assured Career Progression (MACP) order for eligible employees under its jurisdiction. This order outlines the grant of financial upgradation to the next higher grade pay/level in the pay matrix, effective from the specified date. Employees are advised to verify their eligibility status and pay fixation details as per the attached annexure in the official order.",
+      "summary_hi": "क्षेत्रीय मौसम विज्ञान केंद्र (RMC) चेन्नई ने अपने अधिकार क्षेत्र के अंतर्गत पात्र कर्मचारियों के लिए संशोधित सुनिश्चित करियर प्रगति (MACP) आदेश जारी किया है। यह आदेश वेतन मैट्रिक्स में अगले उच्च ग्रेड पे/स्तर पर वित्तीय उन्नयन प्रदान करने के विवरण को रेखांकित करता है। कर्मचारियों को सलाह दी जाती है कि वे आधिकारिक आदेश के साथ संलग्न अनुलग्नक के अनुसार अपनी पात्रता स्थिति और वेतन निर्धारण विवरण की जांच करें।",
+      "key_points": [
+        "Grant of financial upgradation under the MACP scheme for RMC Chennai staff.",
+        "Applicable to employees meeting the prescribed residency period and performance benchmarks.",
+        "Pay fixation to be carried out in accordance with the 7th CPC pay matrix levels.",
+        "Order covers eligible personnel stationed under the administrative control of RMC Chennai."
+      ],
+      "action_detail": "Affected employees must verify their pay fixation details and submit any discrepancies to the Administration/Establishment section of RMC Chennai within 15 days of the order date.",
+      "deadline": "15-12-2026",
+      "order_number": "RMC/CHN/MACP/2026/01",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-11-30T18:14:10Z"
     }
   }
 }
