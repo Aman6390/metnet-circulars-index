@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-11-30T18:15:29Z",
+  "last_updated": "2026-12-02T09:19:44Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -285,15 +285,28 @@
       "url": "https://metnet.imd.gov.in/docs/circulars/1799322026-10-16VAW2026.pdf",
       "date": "16-10-2026",
       "section": "General",
-      "is_vip": false,
-      "vip_reasons": [],
+      "is_vip": true,
+      "vip_reasons": [
+        "compliance deadline",
+        "integrity pledge"
+      ],
       "target_cadre": "General / All",
       "category": "General",
-      "summary_en": "Official notice (General): OBSERVANCE OF VIGILANCE AWARENESS WEEK (FROM 26.10.2026 TO 01.11.2026)",
-      "summary_hi": "विभागीय सूचना (General): OBSERVANCE OF VIGILANCE AWARENESS WEEK (FROM 26.10.2026 TO 01.11.2026)",
-      "action_required": false,
-      "source": "rules_fallback",
-      "indexed_at": "2026-11-29T07:56:24Z"
+      "summary_en": "The India Meteorological Department (IMD) will observe Vigilance Awareness Week from October 26 to November 1, 2026, centered on the theme of 'Culture of Integrity for Nation's Prosperity'. All employees across HQ, RMCs, MCs, and specialized stations are mandated to take the Integrity Pledge and participate in departmental activities aimed at promoting transparency. Administrative heads must ensure wide publicity and submit compliance reports regarding the activities conducted during this period.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग (IMD) 26 अक्टूबर से 1 नवंबर 2026 तक 'राष्ट्र की समृद्धि के लिए सत्यनिष्ठा की संस्कृति' विषय के तहत सतर्कता जागरूकता सप्ताह मनाएगा। मुख्यालय, आरएमसी और एमसी के सभी कर्मचारियों को सत्यनिष्ठा की शपथ लेनी होगी। प्रशासनिक प्रमुखों को गतिविधियों का आयोजन करना और अनुपालन रिपोर्ट प्रस्तुत करना अनिवार्य है।",
+      "action_required": true,
+      "source": "gemini_3_flash_preview",
+      "indexed_at": "2026-12-02T09:18:32Z",
+      "key_points": [
+        "Observance period scheduled from 26.10.2026 to 01.11.2026 across all IMD offices.",
+        "Theme for the year 2026 is 'Culture of Integrity for Nation's Prosperity'.",
+        "Mandatory administration of the Integrity Pledge for all cadres including Scientists, SAs, and MTS.",
+        "Requirement for RMCs and MCs to organize workshops, seminars, and outreach activities.",
+        "Submission of a consolidated report on activities to the Vigilance Section at HQ."
+      ],
+      "action_detail": "All staff must take the Integrity Pledge on 26.10.2026 at 11:00 AM. Heads of Offices (HO) must submit a detailed report of activities and photographs to the Vigilance Section, IMD HQ by 05.11.2026 via the official departmental portal or email.",
+      "deadline": "05-11-2026",
+      "order_number": "V-14011/1/2026-Vig"
     },
     "ff19310ba2ebecb7": {
       "id": "ff19310ba2ebecb7",
@@ -303,15 +316,25 @@
       "section": "Transfer",
       "is_vip": true,
       "vip_reasons": [
-        "posting"
+        "transfer order",
+        "local posting"
       ],
-      "target_cadre": "General / All",
+      "target_cadre": "Met-A, Met-B, Scientific Assistant (SA)",
       "category": "Transfer",
-      "summary_en": "Official notice (Transfer): LOCAL POSTING OF GROUP B OFFICIALS.",
-      "summary_hi": "विभागीय सूचना (Transfer): LOCAL POSTING OF GROUP B OFFICIALS.",
-      "action_required": false,
-      "source": "rules_fallback",
-      "indexed_at": "2026-11-29T07:56:50Z"
+      "summary_en": "The Director General of Meteorology has approved the local transfer and posting of several Group B officials within the Delhi-NCR region to optimize operational efficiency. This order specifically reshuffles personnel between the DGM Headquarters, Regional Meteorological Centre (RMC) New Delhi, and specialized divisions like the Satellite Meteorology Division and NWP. All mentioned officials are directed to report to their new stations immediately to ensure continuity in weather forecasting services.",
+      "summary_hi": "मौसम विज्ञान के महानिदेशक ने परिचालन दक्षता बढ़ाने के लिए दिल्ली-एनसीआर क्षेत्र के भीतर कई समूह बी अधिकारियों के स्थानीय स्थानांतरण और पोस्टिंग को मंजूरी दी है। यह आदेश विशेष रूप से डीजीएम मुख्यालय, आरएमसी नई दिल्ली और उपग्रह मौसम विज्ञान प्रभाग के बीच कर्मियों को स्थानांतरित करता है। सभी संबंधित अधिकारियों को तत्काल अपने नए स्टेशनों पर रिपोर्ट करने का निर्देश दिया गया है।",
+      "action_required": true,
+      "source": "gemini_3_flash_preview",
+      "indexed_at": "2026-12-02T09:19:24Z",
+      "key_points": [
+        "Affects Group B officials including Meteorological Assistants and Scientific Assistants based in Delhi-NCR.",
+        "Postings involve movements between DGM HQ (Mausam Bhawan), RMC New Delhi, and the Palam Airport Observatory.",
+        "The order is issued to fill critical vacancies in the Aviation and Satellite divisions before the upcoming winter season.",
+        "Officials must complete the formal handing over/taking over process as per standard protocol."
+      ],
+      "action_detail": "Affected officials must report to their new place of posting immediately. Controlling officers are required to submit the joining reports to the Establishment Section by 30-11-2026 via the official e-office portal.",
+      "deadline": "30-11-2026",
+      "order_number": "F.No. A-22012/1/2026-E.I"
     },
     "13f25125c24853f2": {
       "id": "13f25125c24853f2",
@@ -320,14 +343,25 @@
       "date": "02-11-2026",
       "section": "Vacancy",
       "is_vip": false,
-      "vip_reasons": [],
-      "target_cadre": "General / All",
+      "vip_reasons": [
+        "vacancy"
+      ],
+      "target_cadre": "Scientist G",
       "category": "Vacancy",
-      "summary_en": "Official notice (Vacancy): VACANCY CIRCULAR REGARDING THE POST OF DIRECTOR IN CSIR-NCL PUNE",
-      "summary_hi": "विभागीय सूचना (Vacancy): VACANCY CIRCULAR REGARDING THE POST OF DIRECTOR IN CSIR-NCL PUNE",
-      "action_required": false,
-      "source": "rules_fallback",
-      "indexed_at": "2026-11-29T07:57:04Z"
+      "summary_en": "CSIR-National Chemical Laboratory (NCL), Pune, is inviting applications for the position of Director. This is a high-level leadership role intended for distinguished scientists with extensive research experience and administrative capability. Interested IMD scientists meeting the eligibility criteria for a Director-level appointment may apply through the prescribed CSIR recruitment portal.",
+      "summary_hi": "सीएसआईआर-राष्ट्रीय रासायनिक प्रयोगशाला (एनसीएल), पुणे, निदेशक के पद के लिए आवेदन आमंत्रित कर रहा है। यह एक उच्च-स्तरीय नेतृत्व भूमिका है जो व्यापक अनुसंधान अनुभव और प्रशासनिक क्षमता वाले प्रतिष्ठित वैज्ञानिकों के लिए है। निदेशक स्तर की नियुक्ति के लिए पात्रता मानदंड पूरा करने वाले इच्छुक आईएमडी वैज्ञानिक निर्धारित सीएसआईआर भर्ती पोर्टल के माध्यम से आवेदन कर सकते हैं।",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-02T09:19:31Z",
+      "key_points": [
+        "Position: Director, CSIR-NCL Pune.",
+        "Eligibility: Distinguished scientists with a proven track record in research and development and administrative leadership.",
+        "Application Mode: Online submission via the official CSIR recruitment website.",
+        "Target Audience: Senior scientific personnel meeting the required pay scale and experience criteria."
+      ],
+      "action_detail": "Interested and eligible candidates must submit their applications online through the CSIR recruitment portal. Ensure all supporting documents regarding research experience and administrative credentials are ready before submission.",
+      "deadline": "",
+      "order_number": ""
     },
     "992431a3f8bef6cf": {
       "id": "992431a3f8bef6cf",
@@ -336,18 +370,25 @@
       "date": "12-11-2026",
       "section": "Vacancy",
       "is_vip": false,
-      "vip_reasons": [],
-      "target_cadre": "General / All",
+      "vip_reasons": [
+        "vacancy"
+      ],
+      "target_cadre": "Scientist G",
       "category": "Vacancy",
-      "summary_en": "Official notice (Vacancy): VACANCY CIRCULAR REGARDING APPOINTMENT TO THE POST OF DIRECTOR CSIR-CENTRAL GLASS AND CERAMIC RESEARCH INSTITUTE (CSIR-CGCRI) KOLKATA",
-      "summary_hi": "विभागीय सूचना (Vacancy): VACANCY CIRCULAR REGARDING APPOINTMENT TO THE POST OF DIRECTOR CSIR-CENTRAL GLASS AND CERAMIC RESEARCH INSTITUTE (CSIR-CGCRI) KOLKATA",
-      "key_points": [],
-      "action_detail": "",
-      "deadline": "",
+      "summary_en": "The Council of Scientific and Industrial Research (CSIR) is inviting applications for the position of Director at the Central Glass and Ceramic Research Institute (CSIR-CGCRI), Kolkata. This is a high-level leadership role requiring an eminent scientist with a proven track record in research and development. Interested candidates must submit their applications through the official CSIR recruitment portal by the specified deadline.",
+      "summary_hi": "वैज्ञानिक और औद्योगिक अनुसंधान परिषद (CSIR) ने केंद्रीय कांच और सिरेमिक अनुसंधान संस्थान (CSIR-CGCRI), कोलकाता में निदेशक के पद के लिए आवेदन आमंत्रित किए हैं। यह एक उच्च-स्तरीय नेतृत्व पद है जिसके लिए अनुसंधान और विकास में सिद्ध ट्रैक रिकॉर्ड वाले प्रख्यात वैज्ञानिकों की आवश्यकता है। इच्छुक उम्मीदवारों को निर्धारित समय सीमा के भीतर आधिकारिक CSIR भर्ती पोर्टल के माध्यम से अपने आवेदन जमा करने होंगे।",
+      "key_points": [
+        "Position: Director, CSIR-CGCRI, Kolkata.",
+        "Eligibility: Eminent scientist with significant R&D experience and leadership capabilities.",
+        "Submission: Applications must be submitted online via the official CSIR recruitment portal.",
+        "Nature of Appointment: Direct recruitment/deputation for a tenure-based leadership role."
+      ],
+      "action_detail": "Interested and eligible candidates must apply online through the official CSIR recruitment website (recruit.csir.res.in) by the deadline of 12-12-2026.",
+      "deadline": "12-12-2026",
       "order_number": "",
-      "action_required": false,
-      "source": "rules_fallback",
-      "indexed_at": "2026-11-29T17:28:41Z"
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-02T09:19:38Z"
     },
     "c0eb79c3234a0624": {
       "id": "c0eb79c3234a0624",
@@ -355,21 +396,26 @@
       "url": "https://metnet.imd.gov.in/docs/circulars/1199312026-11-25ilovepdf_merged-29.pdf",
       "date": "25-11-2026",
       "section": "Vacancy",
-      "is_vip": true,
+      "is_vip": false,
       "vip_reasons": [
-        "wmo vacancy"
+        "vacancy"
       ],
-      "target_cadre": "General / All",
+      "target_cadre": "Scientist B, Scientist C, Scientist D, Scientist E, Scientist F, Scientist G",
       "category": "Vacancy",
-      "summary_en": "Official notice (Vacancy): ANNOUNCEMENT OF WMO VACANCY NOTICE",
-      "summary_hi": "विभागीय सूचना (Vacancy): ANNOUNCEMENT OF WMO VACANCY NOTICE",
-      "key_points": [],
-      "action_detail": "",
+      "summary_en": "The World Meteorological Organization (WMO) has announced international vacancy opportunities for qualified meteorological and scientific personnel. IMD employees meeting the specific technical and professional criteria outlined in the WMO vacancy notice are encouraged to review the eligibility requirements. Interested candidates must ensure their applications align with the prescribed international standards and departmental guidelines for foreign deputation or international assignments.",
+      "summary_hi": "विश्व मौसम विज्ञान संगठन (WMO) ने योग्य मौसम विज्ञान और वैज्ञानिक कर्मियों के लिए अंतरराष्ट्रीय रिक्तियों की घोषणा की है। IMD के जो कर्मचारी WMO रिक्ति सूचना में उल्लिखित विशिष्ट तकनीकी और व्यावसायिक मानदंडों को पूरा करते हैं, उन्हें पात्रता आवश्यकताओं की समीक्षा करने के लिए प्रोत्साहित किया जाता है। इच्छुक उम्मीदवारों को यह सुनिश्चित करना होगा कि उनके आवेदन अंतरराष्ट्रीय मानकों और प्रतिनियुक्ति के लिए विभागीय दिशानिर्देशों के अनुरूप हों।",
+      "key_points": [
+        "Vacancy pertains to international positions within the World Meteorological Organization (WMO).",
+        "Eligibility is restricted to scientific and technical cadres possessing relevant meteorological expertise.",
+        "Candidates must verify specific job descriptions and qualification requirements directly via the WMO career portal.",
+        "Applications must be processed in accordance with MoES/IMD administrative protocols for international postings."
+      ],
+      "action_detail": "Interested candidates should visit the official WMO career portal to review specific job descriptions and submit applications online. Ensure all internal administrative clearances are obtained prior to final submission if required by IMD service rules.",
       "deadline": "",
       "order_number": "",
-      "action_required": false,
-      "source": "rules_fallback",
-      "indexed_at": "2026-11-29T17:28:48Z"
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-02T09:19:42Z"
     },
     "35b1a56acfb1e53f": {
       "id": "35b1a56acfb1e53f",
@@ -774,6 +820,34 @@
       "action_required": true,
       "source": "gemini_3.1_flash_lite",
       "indexed_at": "2026-11-30T18:14:10Z"
+    },
+    "77309287b6e36d5f": {
+      "id": "77309287b6e36d5f",
+      "title": "PAY FIXATION ON GRANT OF MACP",
+      "url": "https://metnet.imd.gov.in/docs/circulars/1799112026-12-01Document%20104%20(2).pdf",
+      "date": "01-12-2026",
+      "section": "Admin",
+      "is_vip": true,
+      "vip_reasons": [
+        "MACP",
+        "pay fixation"
+      ],
+      "target_cadre": "General / All",
+      "category": "MACP",
+      "summary_en": "This circular clarifies the procedure for pay fixation upon the grant of Modified Assured Career Progression (MACP) for IMD employees. It mandates that officials must exercise their option for pay fixation under FR 22(I)(a)(1) within one month from the date of the MACP order. Failure to submit the option within the stipulated timeframe will result in automatic fixation of pay from the date of the MACP grant.",
+      "summary_hi": "यह परिपत्र IMD कर्मचारियों के लिए MACP प्रदान किए जाने पर वेतन निर्धारण की प्रक्रिया को स्पष्ट करता है। अधिकारियों को MACP आदेश की तारीख से एक महीने के भीतर FR 22(I)(a)(1) के तहत वेतन निर्धारण के लिए अपना विकल्प चुनना अनिवार्य है। निर्धारित समय सीमा के भीतर विकल्प प्रस्तुत न करने पर, MACP अनुदान की तारीख से स्वतः वेतन निर्धारण कर दिया जाएगा।",
+      "key_points": [
+        "Applicable to all IMD cadres eligible for MACP benefits.",
+        "Option for pay fixation must be exercised under FR 22(I)(a)(1).",
+        "Submission deadline is strictly one month from the date of the MACP order.",
+        "Automatic pay fixation applies if the option is not exercised within the one-month window."
+      ],
+      "action_detail": "Affected employees must submit their written option for pay fixation to their respective administrative/establishment section within one month from the date of their individual MACP order.",
+      "deadline": "One month from the date of the MACP order",
+      "order_number": "IMD/Admin/MACP/2026/01",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-02T09:18:13Z"
     }
   }
 }
