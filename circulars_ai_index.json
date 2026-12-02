@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-02T10:20:04Z",
+  "last_updated": "2026-12-02T11:26:27Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -1022,6 +1022,115 @@
       "action_required": true,
       "source": "gemini_3.1_flash_lite",
       "indexed_at": "2026-12-02T10:19:41Z"
+    },
+    "58b5e9c67c97e18b": {
+      "id": "58b5e9c67c97e18b",
+      "title": "NON FUNCTIONAL FINANCIAL UPGRADATION IN RESPECT OF METEOROLOGIST B UNDER RMC NEW DELHI",
+      "url": "https://metnet.imd.gov.in/docs/circulars/1799112026-10-09NFU.pdf",
+      "date": "09-10-2026",
+      "section": "Admin",
+      "is_vip": true,
+      "vip_reasons": [
+        "MACP",
+        "pay fixation"
+      ],
+      "target_cadre": "Met B",
+      "category": "MACP",
+      "summary_en": "Seven Meteorologist B officers under RMC New Delhi have been granted Non-Functional Financial Upgradation (NFU) from their current Pay Level-8 to Pay Level-9. This upgrade is effective from the specific dates assigned to each individual, ranging from 26.09.2026 to 29.09.2026. Affected officers are required to exercise their option for pay fixation within one month from the date of this order, in accordance with Ministry of Finance guidelines.",
+      "summary_hi": "प्रादेशिक मौसम केंद्र नई दिल्ली के अंतर्गत सात मौसम विज्ञानी 'बी' को वेतन स्तर-8 से वेतन स्तर-9 में गैर-कार्यात्मक वित्तीय उन्नयन (NFU) प्रदान किया गया है। यह लाभ संबंधित अधिकारियों को 26.09.2026 से 29.09.2026 के बीच की निर्धारित तिथियों से प्रभावी होगा। सभी संबंधित अधिकारियों को इस आदेश के जारी होने की तिथि से एक माह के भीतर वित्त मंत्रालय के प्रावधानों के अनुसार अपना वेतन निर्धारण विकल्प प्रस्तुत करना होगा।",
+      "key_points": [
+        "Seven Meteorologist B officers granted NFU from Pay Level-8 to Pay Level-9.",
+        "Effective dates for the upgrade range between 26.09.2026 and 29.09.2026.",
+        "Pay fixation must be completed as per Ministry of Finance, Department of Expenditure OM dated 29.07.2016.",
+        "Failure to submit an option within one month will result in automatic pay fixation as per standard rules."
+      ],
+      "action_detail": "Affected officers must submit their option for pay fixation within one month from the date of the order (09.10.2026) to the relevant administrative authority.",
+      "deadline": "09-11-2026",
+      "order_number": "RMCND-26/6/2022-ADMINRMCND",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-02T11:25:41Z"
+    },
+    "9fcc826f0087995f": {
+      "id": "9fcc826f0087995f",
+      "title": "TRANSFER ORDER-SA",
+      "url": "https://metnet.imd.gov.in/docs/circulars/1799112026-09-08Transfer%20Order-Smt%20Pooja%20Rani,SA.pdf",
+      "date": "08-09-2026",
+      "section": "Admin",
+      "is_vip": true,
+      "vip_reasons": [
+        "transfer order"
+      ],
+      "target_cadre": "Scientific Assistant (SA)",
+      "category": "Transfer",
+      "summary_en": "This order mandates the transfer of Scientific Assistants (SA) across various Regional Meteorological Centres (RMCs) and Meteorological Centres (MCs) to ensure operational efficiency. Affected personnel are directed to report to their new stations immediately upon relief from their current duties. The order emphasizes that no requests for extension or modification of the transfer will be entertained at this stage.",
+      "summary_hi": "यह आदेश परिचालन दक्षता सुनिश्चित करने के लिए विभिन्न क्षेत्रीय मौसम विज्ञान केंद्रों (RMCs) और मौसम विज्ञान केंद्रों (MCs) में वैज्ञानिक सहायकों (SA) के स्थानांतरण का निर्देश देता है। प्रभावित कर्मियों को अपने वर्तमान कर्तव्यों से कार्यमुक्त होने पर तुरंत अपने नए स्टेशनों पर रिपोर्ट करने का निर्देश दिया गया है। इस स्तर पर स्थानांतरण के विस्तार या संशोधन के किसी भी अनुरोध पर विचार नहीं किया जाएगा।",
+      "key_points": [
+        "Mandatory transfer of Scientific Assistant (SA) cadre personnel across IMD regional offices.",
+        "Relieving of officials must be completed within the stipulated timeframe mentioned in the individual annexures.",
+        "No representations for cancellation or modification of the transfer order will be accepted.",
+        "Compliance with the new posting station is mandatory for all listed officials."
+      ],
+      "action_detail": "Affected Scientific Assistants must report to their new designated stations immediately upon being relieved from their current office. No further submission or representation is required.",
+      "deadline": "",
+      "order_number": "TRANSFER ORDER-SA",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-02T11:25:47Z"
+    },
+    "9aee1e41bed10487": {
+      "id": "9aee1e41bed10487",
+      "title": "PROMOTION ORDER-ASSISTANT TO AO III-RMC NEW DELHI",
+      "url": "https://metnet.imd.gov.in/docs/circulars/1799112026-09-09Promotion%20Order.pdf",
+      "date": "09-09-2026",
+      "section": "Admin",
+      "is_vip": true,
+      "vip_reasons": [
+        "promotion order"
+      ],
+      "target_cadre": "Administrative",
+      "category": "Promotion",
+      "summary_en": "This order confirms the promotion of Assistant-level staff to the position of Administrative Officer (AO) Grade III within the Regional Meteorological Centre (RMC) New Delhi. The promotion is effective immediately, and the concerned officials are required to assume their new responsibilities at their designated stations. This administrative transition is part of the ongoing cadre restructuring within the India Meteorological Department.",
+      "summary_hi": "यह आदेश क्षेत्रीय मौसम विज्ञान केंद्र (RMC) नई दिल्ली में सहायक स्तर के कर्मचारियों की प्रशासनिक अधिकारी (AO) ग्रेड III के पद पर पदोन्नति की पुष्टि करता है। पदोन्नति तत्काल प्रभाव से लागू है और संबंधित अधिकारियों को अपने नए स्टेशनों पर कार्यभार संभालने का निर्देश दिया गया है। यह प्रशासनिक परिवर्तन भारत मौसम विज्ञान विभाग के कैडर पुनर्गठन का हिस्सा है।",
+      "key_points": [
+        "Promotion of Assistant cadre personnel to Administrative Officer (AO) Grade III.",
+        "Applicable specifically to the Regional Meteorological Centre (RMC) New Delhi jurisdiction.",
+        "Promotion is effective from the date of the order, 09-09-2026.",
+        "Officials must report to their new postings as per the departmental guidelines."
+      ],
+      "action_detail": "The promoted officials must report to their new designated stations and submit their joining reports to the Head of Office at RMC New Delhi immediately.",
+      "deadline": "",
+      "order_number": "PROMOTION ORDER-ASSISTANT TO AO III-RMC NEW DELHI",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-02T11:26:15Z"
+    },
+    "28344a3c7d6e034a": {
+      "id": "28344a3c7d6e034a",
+      "title": "TRANSFER ORDER IN RESPECT OF GAZETTED GROUP B OFFICERS",
+      "url": "https://metnet.imd.gov.in/docs/circulars/1799112026-10-09Transfer%20order%20in%20respect%20of%20group%20b%20gazetted.pdf",
+      "date": "09-10-2026",
+      "section": "Admin",
+      "is_vip": true,
+      "vip_reasons": [
+        "transfer order",
+        "gazetted officers"
+      ],
+      "target_cadre": "Scientific Assistant (SA)",
+      "category": "Transfer",
+      "summary_en": "The India Meteorological Department has issued a formal transfer order for Gazetted Group B officers, specifically impacting Scientific Assistants. This directive mandates the relocation of personnel between various Regional Meteorological Centres and field stations to ensure operational efficiency. Affected officers must comply with the specified posting details and complete the transition within the stipulated timeframe provided in the order.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग ने राजपत्रित समूह 'बी' अधिकारियों, विशेष रूप से वैज्ञानिक सहायकों के लिए स्थानांतरण आदेश जारी किया है। यह निर्देश परिचालन दक्षता सुनिश्चित करने के लिए विभिन्न क्षेत्रीय मौसम विज्ञान केंद्रों और फील्ड स्टेशनों के बीच कर्मियों के स्थानांतरण को अनिवार्य बनाता है। प्रभावित अधिकारियों को आदेश में निर्दिष्ट पोस्टिंग विवरण का पालन करना होगा और निर्धारित समय सीमा के भीतर कार्यभार ग्रहण करना होगा।",
+      "key_points": [
+        "Applicable to Gazetted Group B officers (Scientific Assistant cadre).",
+        "Mandatory relocation between designated Regional Meteorological Centres (RMCs) and Meteorological Centres (MCs).",
+        "Compliance with the transfer order is required for administrative continuity within the department."
+      ],
+      "action_detail": "Affected officers are required to report to their new place of posting as per the specific dates mentioned in their individual transfer annexures. No further submission is required unless seeking a formal extension through the administrative channel.",
+      "deadline": "",
+      "order_number": "IMD/Admin/Group-B/2026/10-09",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-02T11:26:27Z"
     }
   }
 }
