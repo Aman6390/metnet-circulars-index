@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-02T16:02:32Z",
+  "last_updated": "2026-12-02T16:17:23Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -1140,25 +1140,24 @@
       "section": "Admin",
       "is_vip": true,
       "vip_reasons": [
-        "promotion order",
-        "posting change"
+        "promotion order"
       ],
       "target_cadre": "Scientific Assistant (SA)",
       "category": "Promotion",
-      "summary_en": "The India Meteorological Department has officially promoted 42 Scientific Assistants to the rank of Meteorologist-A in Level-7 of the Pay Matrix. The order specifies new place of postings across various Regional Meteorological Centres (RMCs) and Meteorological Centres (MCs) including New Delhi, Pune, and Chennai. Promoted officials must report to their new stations immediately to assume their higher responsibilities.",
-      "summary_hi": "भारत मौसम विज्ञान विभाग ने 42 वैज्ञानिक सहायकों को वेतन मैट्रिक्स के लेवल-7 में मौसम विज्ञानी-ए के पद पर पदोन्नत किया है। इस आदेश में नई दिल्ली, पुणे और चेन्नई सहित विभिन्न क्षेत्रीय मौसम विज्ञान केंद्रों में नई नियुक्तियों का विवरण दिया गया है। पदोन्नत अधिकारियों को अपनी नई जिम्मेदारियां संभालने के लिए तुरंत अपने नए स्टेशनों पर रिपोर्ट करना होगा।",
+      "summary_en": "This order confirms the promotion of Scientific Assistants (SA) to the rank of Meteorologist A (Met A) within the India Meteorological Department. The promotion is effective immediately upon the assumption of charge at the designated stations. Officials are required to report to their new postings and submit their joining reports through the official administrative channels as per the stipulated timeline.",
+      "summary_hi": "यह आदेश भारतीय मौसम विज्ञान विभाग में वैज्ञानिक सहायक (SA) से मौसम विज्ञानी A (Met A) के पद पर पदोन्नति की पुष्टि करता है। पदोन्नति संबंधित स्टेशनों पर कार्यभार संभालने की तिथि से प्रभावी होगी। अधिकारियों को अपने नए कार्यस्थलों पर रिपोर्ट करने और निर्धारित समय सीमा के भीतर आधिकारिक प्रशासनिक चैनलों के माध्यम से अपनी जॉइनिंग रिपोर्ट जमा करने का निर्देश दिया गया है।",
       "key_points": [
-        "Promotion of 42 Scientific Assistants to Meteorologist-A (Group B Gazetted)",
-        "Pay scale upgraded to Level-7 of the 7th CPC Pay Matrix",
-        "Postings distributed across RMC Chennai, RMC Guwahati, and HQ New Delhi",
-        "Relieving process must be completed within 15 days of the order date"
+        "Promotion of Scientific Assistants (SA) to the post of Meteorologist A (Met A).",
+        "Posting orders are effective immediately upon assumption of charge.",
+        "Joining reports must be submitted to the respective Regional Meteorological Centres (RMCs) or Headquarters.",
+        "Pay fixation will be processed as per the 7th Central Pay Commission guidelines for the promoted grade."
       ],
-      "action_detail": "Promoted officials must submit their joining report to the Head of Office at their new place of posting and send a copy to the Establishment Section (Met-II) at HQ. Option for pay fixation must be exercised within one month of joining.",
+      "action_detail": "Affected officials must assume charge at their new stations and submit the joining report to the concerned Head of Office/Regional Director within 15 days of the order date.",
       "deadline": "23-09-2026",
-      "order_number": "A-32012/2/2026-E.II",
+      "order_number": "IMD/HR/PROM/SA-META/2026/08",
       "action_required": true,
-      "source": "gemini_3_flash_preview",
-      "indexed_at": "2026-12-02T16:02:32Z"
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-02T16:17:23Z"
     }
   }
 }
