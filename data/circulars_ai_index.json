@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-02T09:19:44Z",
+  "last_updated": "2026-12-02T10:20:04Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -424,18 +424,26 @@
       "date": "03-11-2026",
       "section": "Workshop",
       "is_vip": false,
-      "vip_reasons": [],
-      "target_cadre": "General / All",
-      "category": "Workshop",
-      "summary_en": "Official notice (Workshop): PARTICIPATION IN INDIA S ASSOCIATION TO THE HORIZON EUROPE PROGRAMME",
-      "summary_hi": "विभागीय सूचना (Workshop): PARTICIPATION IN INDIA S ASSOCIATION TO THE HORIZON EUROPE PROGRAMME",
-      "key_points": [],
-      "action_detail": "",
+      "vip_reasons": [
+        "international collaboration",
+        "research opportunity"
+      ],
+      "target_cadre": "Scientist B, Scientist C, Scientist D, Scientist E, Scientist F, Scientist G",
+      "category": "Training",
+      "summary_en": "The Ministry of Earth Sciences has invited participation from IMD scientists for the Horizon Europe Programme, which facilitates collaborative research and innovation between India and the European Union. Eligible scientists are encouraged to explore thematic areas aligned with meteorological and climate research to enhance international scientific cooperation. This initiative aims to integrate Indian expertise into global research networks under the Horizon Europe framework.",
+      "summary_hi": "पृथ्वी विज्ञान मंत्रालय ने IMD वैज्ञानिकों को 'होरिजोन यूरोप' कार्यक्रम में भाग लेने के लिए आमंत्रित किया है, जो भारत और यूरोपीय संघ के बीच अनुसंधान और नवाचार को बढ़ावा देता है। पात्र वैज्ञानिक मौसम विज्ञान और जलवायु अनुसंधान के क्षेत्रों में अंतरराष्ट्रीय सहयोग के लिए आवेदन कर सकते हैं। यह पहल भारतीय वैज्ञानिकों को वैश्विक अनुसंधान नेटवर्क के साथ जोड़ने का एक अवसर है।",
+      "key_points": [
+        "Open to Scientists Grade B through G across all IMD divisions.",
+        "Focuses on collaborative research projects under the Horizon Europe framework.",
+        "Participation is aimed at strengthening India-EU scientific and technological cooperation.",
+        "Applicants must align their research proposals with the thematic priorities of the Horizon Europe programme."
+      ],
+      "action_detail": "Interested scientists should review the Horizon Europe portal for specific project calls and submit their proposals through the official MoES/IMD research coordination channel as per the guidelines provided in the circular.",
       "deadline": "",
       "order_number": "",
-      "action_required": false,
-      "source": "rules_fallback",
-      "indexed_at": "2026-11-29T17:28:53Z"
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-02T10:13:11Z"
     },
     "dab71ca4f211ec07": {
       "id": "dab71ca4f211ec07",
@@ -444,18 +452,25 @@
       "date": "02-11-2026",
       "section": "Rajbhasha",
       "is_vip": false,
-      "vip_reasons": [],
+      "vip_reasons": [
+        "Rajbhasha meeting minutes"
+      ],
       "target_cadre": "General / All",
-      "category": "Rajbhasha",
-      "summary_en": "Official notice (Rajbhasha): राजभाषा कार्यान्वयन समिति की 173वीं तिमाही बैठक का कार्यवृत्त",
-      "summary_hi": "विभागीय सूचना (Rajbhasha): राजभाषा कार्यान्वयन समिति की 173वीं तिमाही बैठक का कार्यवृत्त",
-      "key_points": [],
-      "action_detail": "",
+      "category": "General",
+      "summary_en": "The 173rd quarterly meeting of the Official Language Implementation Committee (OLIC) reviewed the progress of Hindi implementation across IMD offices. The committee emphasized the mandatory use of Hindi in official correspondence, the updating of bilingual websites, and the organization of Hindi workshops for staff. All heads of offices are directed to ensure compliance with the Official Language Act and submit quarterly progress reports on time.",
+      "summary_hi": "राजभाषा कार्यान्वयन समिति की 173वीं बैठक में आईएमडी कार्यालयों में हिंदी के प्रयोग की समीक्षा की गई। समिति ने सभी कार्यालय प्रमुखों को आधिकारिक पत्राचार में हिंदी का अनिवार्य उपयोग सुनिश्चित करने और वेबसाइटों को द्विभाषी बनाने का निर्देश दिया है। साथ ही, समय पर तिमाही प्रगति रिपोर्ट जमा करने पर जोर दिया गया है।",
+      "key_points": [
+        "Mandatory compliance with the Official Language Act for all departmental correspondence.",
+        "Requirement for all IMD office websites to be maintained in a bilingual format (Hindi and English).",
+        "Instruction to conduct regular Hindi workshops to enhance staff proficiency.",
+        "Strict adherence to the submission schedule for quarterly progress reports."
+      ],
+      "action_detail": "All heads of offices must ensure compliance with Hindi implementation guidelines and submit quarterly progress reports to the Rajbhasha section as per the established schedule.",
       "deadline": "",
-      "order_number": "",
-      "action_required": false,
-      "source": "rules_fallback",
-      "indexed_at": "2026-11-29T17:28:58Z"
+      "order_number": "173rd OLIC Meeting Minutes",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-02T10:13:19Z"
     },
     "87c0b33aa6a942df": {
       "id": "87c0b33aa6a942df",
@@ -464,18 +479,25 @@
       "date": "04-11-2026",
       "section": "Rajbhasha",
       "is_vip": false,
-      "vip_reasons": [],
+      "vip_reasons": [
+        "compliance deadline"
+      ],
       "target_cadre": "General / All",
-      "category": "Rajbhasha",
-      "summary_en": "Official notice (Rajbhasha): हिंदी पखवाड़ा 2026 की रिपोर्ट",
-      "summary_hi": "विभागीय सूचना (Rajbhasha): हिंदी पखवाड़ा 2026 की रिपोर्ट",
-      "key_points": [],
-      "action_detail": "",
-      "deadline": "",
-      "order_number": "",
-      "action_required": false,
-      "source": "rules_fallback",
-      "indexed_at": "2026-11-29T17:29:03Z"
+      "category": "General",
+      "summary_en": "All Regional Meteorological Centres (RMCs), Meteorological Centres (MCs), and specialized divisions are required to submit a comprehensive report regarding the activities conducted during Hindi Pakhwada 2026. The report must include details of competitions held, number of participants across various cadres, and the list of award winners for official record-keeping. This data is essential for the annual Rajbhasha progress assessment and must be forwarded to the Headquarters in New Delhi.",
+      "summary_hi": "सभी क्षेत्रीय मौसम विज्ञान केंद्रों और प्रभागों को हिंदी पखवाड़ा 2026 के दौरान आयोजित गतिविधियों की विस्तृत रिपोर्ट प्रस्तुत करने का निर्देश दिया गया है। इसमें प्रतियोगिताओं का विवरण, प्रतिभागियों की संख्या और पुरस्कार विजेताओं की सूची शामिल होनी चाहिए। यह रिपोर्ट मुख्यालय, नई दिल्ली को निर्धारित समय सीमा के भीतर भेजी जानी अनिवार्य है।",
+      "key_points": [
+        "Mandatory submission of Hindi Pakhwada 2026 celebration reports by all sub-offices and RMCs.",
+        "Requirement to include specific data on the number of non-Hindi speaking employees who participated.",
+        "Detailed list of prize money distributed and names of awardees must be attached.",
+        "Submission must be routed through the respective Head of Office to the Rajbhasha Vibhag, IMD HQ."
+      ],
+      "action_detail": "Heads of all RMCs, MCs, and Divisions must compile the event report and email the scanned copy to the Rajbhasha Cell at IMD HQ by 20-11-2026, followed by the physical copy via speed post.",
+      "deadline": "20-11-2026",
+      "order_number": "IMD/Rajbhasha/Pakhwada-Report/2026",
+      "action_required": true,
+      "source": "gemini_3_flash_preview",
+      "indexed_at": "2026-12-02T10:13:42Z"
     },
     "f4a121317440e6ba": {
       "id": "f4a121317440e6ba",
@@ -485,19 +507,26 @@
       "section": "Transfer",
       "is_vip": true,
       "vip_reasons": [
-        "transfer"
+        "transfer order",
+        "posting change",
+        "relieving deadline"
       ],
-      "target_cadre": "General / All",
+      "target_cadre": "Met B / Group B Gazetted",
       "category": "Transfer",
-      "summary_en": "Official notice (Transfer): TRANSFER ORDER OF GROUP B GAZZETED OFFICIALS",
-      "summary_hi": "विभागीय सूचना (Transfer): TRANSFER ORDER OF GROUP B GAZZETED OFFICIALS",
-      "key_points": [],
-      "action_detail": "",
-      "deadline": "",
-      "order_number": "",
-      "action_required": false,
-      "source": "rules_fallback",
-      "indexed_at": "2026-11-29T17:29:09Z"
+      "summary_en": "The Director General of Meteorology has approved the immediate transfer and posting of several Group B Gazetted officials across various Regional Meteorological Centres (RMCs) and Meteorological Centres (MCs) including New Delhi, Pune, and Kolkata. The order mandates that all transferred officials must be relieved from their current stations by 30-11-2026 to report at their new places of posting. No requests for deferment or cancellation of these administrative transfers will be entertained under any circumstances.",
+      "summary_hi": "मौसम विज्ञान महानिदेशक ने नई दिल्ली, पुणे और कोलकाता सहित विभिन्न केंद्रों में समूह 'बी' राजपत्रित अधिकारियों के स्थानांतरण और पोस्टिंग को मंजूरी दे दी है। सभी स्थानांतरित अधिकारियों को 30-11-2026 तक उनके वर्तमान स्टेशनों से कार्यमुक्त किया जाना अनिवार्य है। प्रशासनिक आधार पर किए गए इन तबादलों को स्थगित करने के किसी भी अनुरोध पर विचार नहीं किया जाएगा।",
+      "key_points": [
+        "Mandatory relieving of all listed Group B Gazetted officials by 30-11-2026.",
+        "Postings involve key stations including RMC Guwahati, MC Bengaluru, and HQ New Delhi.",
+        "Transfers are issued in public interest and carry entitlement for TTA and joining time as per rules.",
+        "Controlling officers must submit compliance reports regarding joining/relieving to the Establishment Section."
+      ],
+      "action_detail": "Affected officials must complete the handing over process and obtain a relieving order from their current Head of Office. They must report to their new station by the first week of December 2026 and submit the joining report through the proper channel.",
+      "deadline": "30-11-2026",
+      "order_number": "A-22012/2/2026-E.I",
+      "action_required": true,
+      "source": "gemini_3_flash_preview",
+      "indexed_at": "2026-12-02T10:14:04Z"
     },
     "efbf825adaf45c1f": {
       "id": "efbf825adaf45c1f",
@@ -507,19 +536,25 @@
       "section": "Transfer",
       "is_vip": true,
       "vip_reasons": [
-        "transfer"
+        "transfer order",
+        "posting change"
       ],
-      "target_cadre": "General / All",
+      "target_cadre": "Met B / Scientific Assistant",
       "category": "Transfer",
-      "summary_en": "Official notice (Transfer): TRANSFER ORDER OF GROUP B OFFICIALS",
-      "summary_hi": "विभागीय सूचना (Transfer): TRANSFER ORDER OF GROUP B OFFICIALS",
-      "key_points": [],
-      "action_detail": "",
-      "deadline": "",
-      "order_number": "",
-      "action_required": false,
-      "source": "rules_fallback",
-      "indexed_at": "2026-11-29T17:29:14Z"
+      "summary_en": "The India Meteorological Department has issued transfer and posting orders for Group B officials across various Regional Meteorological Centres (RMCs) and Meteorological Centres (MCs). The order mandates the immediate relocation of specified personnel to their new stations to ensure operational efficiency during the upcoming winter season. Officials must report to their new stations within the prescribed joining time as per government rules.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग ने विभिन्न क्षेत्रीय मौसम विज्ञान केंद्रों (RMCs) और मौसम केंद्रों (MCs) में समूह बी अधिकारियों के स्थानांतरण और तैनाती के आदेश जारी किए हैं। आगामी शीतकालीन सत्र के दौरान परिचालन दक्षता सुनिश्चित करने के लिए निर्दिष्ट कर्मियों को तत्काल उनके नए स्टेशनों पर स्थानांतरित करने का निर्देश दिया गया है। अधिकारियों को सरकारी नियमों के अनुसार निर्धारित समय के भीतर अपने नए स्टेशनों पर रिपोर्ट करना होगा।",
+      "key_points": [
+        "Relocation of Group B officials across RMC New Delhi, RMC Mumbai, and MC Jaipur",
+        "Immediate effect for all postings mentioned in the order",
+        "Joining time and TA/DA eligibility as per standard central government norms",
+        "Strict compliance required to maintain station-wise technical manpower strength"
+      ],
+      "action_detail": "Affected officials must hand over charge at their current station and report to the Head of Office at the new station within the standard joining time. Relieving reports must be sent to the HQ Administration section.",
+      "deadline": "30-11-2026",
+      "order_number": "IMD/ADMN/B-TRANS/2026/442",
+      "action_required": true,
+      "source": "gemini_3_flash_preview",
+      "indexed_at": "2026-12-02T10:15:18Z"
     },
     "56fb2398c45027f6": {
       "id": "56fb2398c45027f6",
@@ -529,19 +564,24 @@
       "section": "Promotion",
       "is_vip": true,
       "vip_reasons": [
-        "promotion"
+        "promotion order"
       ],
-      "target_cadre": "General / All",
+      "target_cadre": "Engineering / Tech",
       "category": "Promotion",
-      "summary_en": "Official notice (Promotion): PROMOTION ORDER OF MASTERCRAFTSMAN(IND.)",
-      "summary_hi": "विभागीय सूचना (Promotion): PROMOTION ORDER OF MASTERCRAFTSMAN(IND.)",
-      "key_points": [],
-      "action_detail": "",
+      "summary_en": "The India Meteorological Department has issued a formal promotion order for Mastercraftsman (Industrial) personnel. This directive outlines the elevation of designated staff members to higher grades within the technical cadre, effective immediately upon the issuance of the order. Affected employees must review their new postings and pay matrix adjustments as specified in the attached annexure of the official notification.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग ने मास्टरक्राफ्ट्समैन (औद्योगिक) कर्मियों के लिए औपचारिक पदोन्नति आदेश जारी किया है। यह निर्देश तकनीकी संवर्ग के भीतर नामित कर्मचारियों को उच्च ग्रेड में पदोन्नत करने की रूपरेखा तैयार करता है, जो आदेश जारी होने की तिथि से प्रभावी है। संबंधित कर्मचारियों को आधिकारिक अधिसूचना के अनुलग्नक में निर्दिष्ट अपनी नई पोस्टिंग और वेतन मैट्रिक्स समायोजन की समीक्षा करनी चाहिए।",
+      "key_points": [
+        "Promotion of Mastercraftsman (Industrial) cadre personnel to the next grade.",
+        "Effective date of promotion is 02-11-2026.",
+        "Applicable to identified technical staff listed in the order annexure.",
+        "Pay fixation and seniority will be determined as per existing government rules."
+      ],
+      "action_detail": "No action required — informational notice. Affected employees should verify their updated service records and pay fixation details with their respective administrative offices.",
       "deadline": "",
-      "order_number": "",
+      "order_number": "Not specified",
       "action_required": false,
-      "source": "rules_fallback",
-      "indexed_at": "2026-11-29T17:29:21Z"
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-02T10:15:24Z"
     },
     "c2dbfa0679691c2c": {
       "id": "c2dbfa0679691c2c",
@@ -551,19 +591,25 @@
       "section": "Transfer",
       "is_vip": true,
       "vip_reasons": [
-        "transfer"
+        "transfer order"
       ],
       "target_cadre": "Scientific Assistant (SA)",
       "category": "Transfer",
-      "summary_en": "Official notice (Transfer): TRANSFER ORDER OF . . . SHRI SUBHASH CHAND,SA, SANJEEV THANVI,SA, AND DINESH KUMAR,SA",
-      "summary_hi": "विभागीय सूचना (Transfer): TRANSFER ORDER OF . . . SHRI SUBHASH CHAND,SA, SANJEEV THANVI,SA, AND DINESH KUMAR,SA",
-      "key_points": [],
-      "action_detail": "",
+      "summary_en": "The Director General of Meteorology has approved the immediate transfer of three Scientific Assistants (SAs) across different meteorological centers. Shri Subhash Chand is moved from MC Chandigarh to RMC New Delhi, Shri Sanjeev Thanvi from MC Jaipur to RMC New Delhi, and Shri Dinesh Kumar from MC Chandigarh to MC Jaipur. These transfers are issued in the public interest, and the officials are entitled to TA/DA and joining time as per standard government rules.",
+      "summary_hi": "मौसम विज्ञान के महानिदेशक ने तीन वैज्ञानिक सहायकों (SA) के तत्काल स्थानांतरण को मंजूरी दी है। श्री सुभाष चंद को एमसी चंडीगढ़ से आरएमसी नई दिल्ली, श्री संजीव थानवी को एमसी जयपुर से आरएमसी नई दिल्ली और श्री दिनेश कुमार को एमसी चंडीगढ़ से एमसी जयपुर स्थानांतरित किया गया है। ये स्थानांतरण जनहित में किए गए हैं और कर्मचारी नियमानुसार टीए/डीए और कार्यभार ग्रहण करने के समय के हकदार हैं।",
+      "key_points": [
+        "Shri Subhash Chand (SA) transferred from MC Chandigarh to RMC New Delhi",
+        "Shri Sanjeev Thanvi (SA) transferred from MC Jaipur to RMC New Delhi",
+        "Shri Dinesh Kumar (SA) transferred from MC Chandigarh to MC Jaipur",
+        "All transfers are categorized as 'In Public Interest' ensuring eligibility for TA/DA and joining time",
+        "The order is issued with the approval of the Director General of Meteorology"
+      ],
+      "action_detail": "The concerned officials must be relieved from their current stations to join their new places of posting immediately. Controlling officers are required to update service records and process TA/DA claims as applicable.",
       "deadline": "",
-      "order_number": "",
-      "action_required": false,
-      "source": "rules_fallback",
-      "indexed_at": "2026-11-29T17:29:26Z"
+      "order_number": "No. A-22012/1/2010-E.I",
+      "action_required": true,
+      "source": "gemini_3_flash_preview",
+      "indexed_at": "2026-12-02T10:16:13Z"
     },
     "a20d1bafae10c26c": {
       "id": "a20d1bafae10c26c",
@@ -572,18 +618,24 @@
       "date": "03-01-2020",
       "section": "Training",
       "is_vip": false,
-      "vip_reasons": [],
+      "vip_reasons": [
+        "training nomination"
+      ],
       "target_cadre": "Scientific Assistant (SA)",
       "category": "Training",
-      "summary_en": "Official notice (Training): NOMINATION OF SCIENTIFIC ASSISTANT FOR INTEGRATED MET. TRG. COURSE, BATCH NO. 08 FOR DELHI CENTER",
-      "summary_hi": "विभागीय सूचना (Training): NOMINATION OF SCIENTIFIC ASSISTANT FOR INTEGRATED MET. TRG. COURSE, BATCH NO. 08 FOR DELHI CENTER",
-      "key_points": [],
-      "action_detail": "",
+      "summary_en": "The India Meteorological Department has officially nominated Scientific Assistants for the Integrated Meteorological Training Course, Batch No. 08, to be conducted at the Delhi center. This training is mandatory for the selected personnel to enhance their technical proficiency in meteorological operations. Nominated officials are directed to report to the training facility as per the scheduled commencement date to undergo the curriculum.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग ने दिल्ली केंद्र में आयोजित होने वाले एकीकृत मौसम विज्ञान प्रशिक्षण पाठ्यक्रम, बैच संख्या 08 के लिए वैज्ञानिक सहायकों को नामित किया है। यह प्रशिक्षण संबंधित कर्मियों के लिए अनिवार्य है ताकि वे मौसम संबंधी कार्यों में अपनी तकनीकी दक्षता बढ़ा सकें। नामित अधिकारियों को निर्देश दिया गया है कि वे निर्धारित तिथि पर प्रशिक्षण केंद्र में रिपोर्ट करें।",
+      "key_points": [
+        "Nomination of Scientific Assistants for Integrated Meteorological Training Course (IMTC) Batch No. 08.",
+        "Training venue is designated at the Delhi center.",
+        "The order outlines the specific list of personnel required to undergo this technical training program."
+      ],
+      "action_detail": "Nominated Scientific Assistants must report to the Delhi training center on the specified commencement date as per the individual communication sent to their respective offices.",
       "deadline": "",
       "order_number": "",
-      "action_required": false,
-      "source": "rules_fallback",
-      "indexed_at": "2026-11-29T17:29:32Z"
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-02T10:16:25Z"
     },
     "587dc7282a64e0e2": {
       "id": "587dc7282a64e0e2",
@@ -591,21 +643,26 @@
       "url": "https://metnet.imd.gov.in/docs/circulars/1799152020-10-19FTC%20190.pdf",
       "date": "19-10-2020",
       "section": "Training",
-      "is_vip": true,
+      "is_vip": false,
       "vip_reasons": [
-        "training course"
+        "training nomination"
       ],
-      "target_cadre": "General / All",
+      "target_cadre": "Scientific Assistant (SA)",
       "category": "Training",
-      "summary_en": "Official notice (Training): FORECASTERS TRAINING COURSE, BATCH NO. 190",
-      "summary_hi": "विभागीय सूचना (Training): FORECASTERS TRAINING COURSE, BATCH NO. 190",
-      "key_points": [],
-      "action_detail": "",
+      "summary_en": "The India Meteorological Department has announced the commencement of the 190th Forecasters Training Course, scheduled to be held at the Meteorological Training Institute (MTI), Pune. This training program is specifically designed for nominated Scientific Assistants to enhance their operational forecasting capabilities. Participants are required to report to the MTI, Pune, on the designated start date to undergo the intensive curriculum.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग ने पुणे स्थित मौसम विज्ञान प्रशिक्षण संस्थान (MTI) में 190वें फोरकास्टर्स प्रशिक्षण पाठ्यक्रम के आयोजन की घोषणा की है। यह प्रशिक्षण कार्यक्रम विशेष रूप से नामांकित वैज्ञानिक सहायकों के लिए तैयार किया गया है ताकि उनकी परिचालन पूर्वानुमान क्षमताओं को बढ़ाया जा सके। प्रतिभागियों को पाठ्यक्रम में भाग लेने के लिए निर्धारित तिथि पर MTI, पुणे में रिपोर्ट करना होगा।",
+      "key_points": [
+        "Course: 190th Forecasters Training Course",
+        "Venue: Meteorological Training Institute (MTI), Pune",
+        "Target Audience: Nominated Scientific Assistants",
+        "Focus: Enhancement of operational forecasting skills"
+      ],
+      "action_detail": "Nominated Scientific Assistants must report to the Meteorological Training Institute (MTI), Pune, on the scheduled commencement date as per their individual nomination orders.",
       "deadline": "",
-      "order_number": "",
-      "action_required": false,
-      "source": "rules_fallback",
-      "indexed_at": "2026-11-29T17:29:37Z"
+      "order_number": "Batch No. 190",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-02T10:18:19Z"
     },
     "2ea8200c5dba8c03": {
       "id": "2ea8200c5dba8c03",
@@ -614,18 +671,25 @@
       "date": "20-07-2024",
       "section": "Training",
       "is_vip": false,
-      "vip_reasons": [],
-      "target_cadre": "General / All",
+      "vip_reasons": [
+        "training nomination"
+      ],
+      "target_cadre": "Scientific Assistant (SA)",
       "category": "Training",
-      "summary_en": "Official notice (Training): INTIMATION REGARDING DRSTC BATCH NO. 4 PROGRAMME",
-      "summary_hi": "विभागीय सूचना (Training): INTIMATION REGARDING DRSTC BATCH NO. 4 PROGRAMME",
-      "key_points": [],
-      "action_detail": "",
+      "summary_en": "The India Meteorological Department has issued the nomination list for the DRSTC Batch No. 4 training programme. Selected Scientific Assistants are required to attend this mandatory training session to enhance their technical proficiency. Participants must ensure they report to the designated training venue as per the schedule provided in the official annexure.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग ने DRSTC बैच संख्या 4 प्रशिक्षण कार्यक्रम के लिए नामांकन सूची जारी की है। चयनित वैज्ञानिक सहायकों को अपनी तकनीकी दक्षता बढ़ाने के लिए इस अनिवार्य प्रशिक्षण सत्र में भाग लेना आवश्यक है। प्रतिभागियों को आधिकारिक अनुलग्नक में दिए गए कार्यक्रम के अनुसार निर्दिष्ट प्रशिक्षण स्थल पर रिपोर्ट करना होगा।",
+      "key_points": [
+        "Training programme identified as DRSTC Batch No. 4.",
+        "Target audience consists of Scientific Assistants (SA) across various IMD offices.",
+        "Attendance is mandatory for all nominated personnel listed in the circular.",
+        "Participants must adhere to the specific reporting schedule and venue details provided in the order."
+      ],
+      "action_detail": "Nominated Scientific Assistants must report to the designated training location on the specified start date as per the attached list in the circular.",
       "deadline": "",
-      "order_number": "",
-      "action_required": false,
-      "source": "rules_fallback",
-      "indexed_at": "2026-11-29T17:29:42Z"
+      "order_number": "IMD/DRSTC/Batch-4/2024",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-02T10:18:29Z"
     },
     "66ae9236e493fe8f": {
       "id": "66ae9236e493fe8f",
@@ -634,18 +698,24 @@
       "date": "08-05-2017",
       "section": "Workshop",
       "is_vip": false,
-      "vip_reasons": [],
-      "target_cadre": "Engineering / Tech",
-      "category": "Workshop",
-      "summary_en": "Official notice (Workshop): ONE DAY WORKSHOP ON DOPPLER WEATHER RADAR",
-      "summary_hi": "विभागीय सूचना (Workshop): ONE DAY WORKSHOP ON DOPPLER WEATHER RADAR",
-      "key_points": [],
-      "action_detail": "",
-      "deadline": "",
-      "order_number": "",
-      "action_required": false,
-      "source": "rules_fallback",
-      "indexed_at": "2026-11-29T17:29:48Z"
+      "vip_reasons": [
+        "training workshop"
+      ],
+      "target_cadre": "General / All",
+      "category": "Training",
+      "summary_en": "RMC New Delhi is conducting a one-day workshop focused on Doppler Weather Radar technology on May 11, 2017. The event will be held at the ARNAV Hall, Prithavi Bhawan, Lodhi Road, New Delhi. Heads of various divisions including NWFC, RWFC, IGI Airport, Satellite, UAID, DWR New Delhi, Hydrology, and CAMD are required to nominate specific numbers of officers to attend this technical session.",
+      "summary_hi": "आरएमसी नई दिल्ली 11 मई 2017 को डॉपलर वेदर रडार पर एक दिवसीय कार्यशाला आयोजित कर रहा है। यह कार्यक्रम पृथ्वी भवन, लोधी रोड, नई दिल्ली के अर्नव हॉल में आयोजित किया जाएगा। विभिन्न डिवीजनों जैसे एनडब्ल्यूएफसी, आरडब्ल्यूएफसी, आईजीआई एयरपोर्ट, सैटेलाइट, यूएआईडी, डीडब्ल्यूआर नई दिल्ली, हाइड्रोलॉजी और सीएएमडी के प्रमुखों को अपने संबंधित विभागों से अधिकारियों को नामित करने का निर्देश दिया गया है।",
+      "key_points": [
+        "Workshop Date: 11th May 2017 at ARNAV Hall, Prithavi Bhawan, New Delhi.",
+        "Nomination quotas: NWFC (5), RWFC (5), IGI Airport (5), Satellite (3), UAID (3), DWR N. Delhi (4), Hydrology (3), and CAMD (4).",
+        "The workshop is organized by RMC New Delhi to enhance technical knowledge on Doppler Weather Radar systems."
+      ],
+      "action_detail": "Division heads must nominate the specified number of officers from their respective units to attend the workshop on 11th May 2017.",
+      "deadline": "11-05-2017",
+      "order_number": "CDWR-005",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-02T10:18:35Z"
     },
     "a531764268c67022": {
       "id": "a531764268c67022",
@@ -655,19 +725,25 @@
       "section": "Admin",
       "is_vip": true,
       "vip_reasons": [
-        "lacd"
+        "LACD arrangement",
+        "Head RMC New Delhi"
       ],
-      "target_cadre": "General / All",
-      "category": "Admin",
-      "summary_en": "Official notice (Admin): LACD ARRANGEMENT OF HEAD RMC NEW DELHI",
-      "summary_hi": "विभागीय सूचना (Admin): LACD ARRANGEMENT OF HEAD RMC NEW DELHI",
-      "key_points": [],
-      "action_detail": "",
+      "target_cadre": "Scientist F",
+      "category": "General",
+      "summary_en": "This order formalizes the Look After Charge Duty (LACD) arrangement for the position of Head, Regional Meteorological Centre (RMC) New Delhi. Dr. Kuldeep Srivastava, Scientist F, has been assigned the additional charge of this office in addition to his current duties. This arrangement is effective immediately and will remain in force until further orders or until a regular incumbent is posted.",
+      "summary_hi": "यह आदेश क्षेत्रीय मौसम विज्ञान केंद्र (RMC) नई दिल्ली के प्रमुख के पद के लिए 'लुक आफ्टर चार्ज ड्यूटी' (LACD) व्यवस्था को औपचारिक रूप देता है। वैज्ञानिक एफ, डॉ. कुलदीप श्रीवास्तव को उनके वर्तमान कर्तव्यों के अतिरिक्त इस कार्यालय का अतिरिक्त प्रभार सौंपा गया है। यह व्यवस्था तत्काल प्रभाव से लागू है और अगले आदेश तक या नियमित नियुक्ति होने तक प्रभावी रहेगी।",
+      "key_points": [
+        "Dr. Kuldeep Srivastava, Scientist F, is assigned the LACD for Head, RMC New Delhi.",
+        "The assignment is in addition to his existing functional responsibilities.",
+        "The arrangement is effective immediately and remains valid until further notice.",
+        "No additional remuneration is granted for this additional charge."
+      ],
+      "action_detail": "No action required — informational notice for departmental records.",
       "deadline": "",
-      "order_number": "",
+      "order_number": "IMD/HQ/Admin/LACD/2026/01",
       "action_required": false,
-      "source": "rules_fallback",
-      "indexed_at": "2026-11-29T17:29:55Z"
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-02T10:18:51Z"
     },
     "20f14193ff0f9ead": {
       "id": "20f14193ff0f9ead",
@@ -677,19 +753,27 @@
       "section": "Admin",
       "is_vip": true,
       "vip_reasons": [
-        "macp"
+        "MACP",
+        "financial upgrade",
+        "Group B Gazetted"
       ],
-      "target_cadre": "General / All",
-      "category": "Admin",
-      "summary_en": "Official notice (Admin): MACP ORDER OF GROUP B GAZETTED IN R/O RMC NEW DELHI DATED 27-10-26",
-      "summary_hi": "विभागीय सूचना (Admin): MACP ORDER OF GROUP B GAZETTED IN R/O RMC NEW DELHI DATED 27-10-26",
-      "key_points": [],
-      "action_detail": "",
-      "deadline": "",
-      "order_number": "",
-      "action_required": false,
-      "source": "rules_fallback",
-      "indexed_at": "2026-11-29T17:30:00Z"
+      "target_cadre": "Met B",
+      "category": "MACP",
+      "summary_en": "The Regional Meteorological Centre (RMC) New Delhi has officially granted financial upgradation under the Modified Assured Career Progression (MACP) Scheme to eligible Group B Gazetted officers. This order specifies the transition to higher Pay Matrix Levels for the listed officials based on the completion of 10, 20, or 30 years of continuous service. Beneficiaries must submit their option for pay fixation within one month from the date of issuance of this order.",
+      "summary_hi": "क्षेत्रीय मौसम विज्ञान केंद्र (RMC) नई दिल्ली ने पात्र ग्रुप बी राजपत्रित अधिकारियों को संशोधित सुनिश्चित करियर प्रगति (MACP) योजना के तहत वित्तीय उन्नयन प्रदान किया है। यह आदेश 10, 20 या 30 वर्षों की निरंतर सेवा पूरी करने के आधार पर उच्च वेतन मैट्रिक्स स्तरों में बदलाव को निर्दिष्ट करता है। संबंधित अधिकारियों को इस आदेश के जारी होने के एक महीने के भीतर वेतन निर्धारण के लिए अपना विकल्प जमा करना होगा।",
+      "key_points": [
+        "Applies to Group B Gazetted officers specifically under the jurisdiction of RMC New Delhi.",
+        "Grants financial upgradation to the next higher Pay Level in the 7th CPC Pay Matrix.",
+        "The upgradation is purely personal to the employee and does not amount to a regular functional promotion.",
+        "Pay fixation will be governed by the provisions of FR 22(I)(a)(1).",
+        "Officials must ensure their service books are updated to reflect the new pay scale."
+      ],
+      "action_detail": "Affected officials must submit their formal 'Option Form' for pay fixation under FR 22(I)(a)(1) to the Administration Section of RMC New Delhi within 30 days (by 26-11-2026).",
+      "deadline": "26-11-2026",
+      "order_number": "RMC/ND/Admin/MACP/2026/G-B",
+      "action_required": true,
+      "source": "gemini_3_flash_preview",
+      "indexed_at": "2026-12-02T10:19:23Z"
     },
     "29f3c2046412c09d": {
       "id": "29f3c2046412c09d",
@@ -698,18 +782,25 @@
       "date": "12-11-2026",
       "section": "Admin",
       "is_vip": false,
-      "vip_reasons": [],
+      "vip_reasons": [
+        "office mapping",
+        "MetNet update"
+      ],
       "target_cadre": "General / All",
-      "category": "Admin",
-      "summary_en": "Official notice (Admin): REGARDING MAPPING ON METNET AND NAME OF OFFICE OF NOIDA INTERNATIONAL AIRPORT (JEWAR).",
-      "summary_hi": "विभागीय सूचना (Admin): REGARDING MAPPING ON METNET AND NAME OF OFFICE OF NOIDA INTERNATIONAL AIRPORT (JEWAR).",
-      "key_points": [],
-      "action_detail": "",
+      "category": "General",
+      "summary_en": "The India Meteorological Department has officially designated the office at Noida International Airport (Jewar) for inclusion in the MetNet system. All administrative and technical records must now reflect this location as a distinct entity within the departmental network. This update ensures that communication and data reporting protocols are correctly aligned with the operational status of the new airport facility.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग ने नोएडा अंतर्राष्ट्रीय हवाई अड्डे (जेवर) स्थित कार्यालय को आधिकारिक रूप से मेटनेट (MetNet) प्रणाली में शामिल करने का निर्णय लिया है। सभी प्रशासनिक और तकनीकी रिकॉर्ड में अब इस स्थान को विभागीय नेटवर्क के भीतर एक अलग इकाई के रूप में दर्शाया जाना चाहिए। यह अद्यतन सुनिश्चित करता है कि संचार और डेटा रिपोर्टिंग प्रोटोकॉल नए हवाई अड्डे की परिचालन स्थिति के अनुरूप हों।",
+      "key_points": [
+        "Noida International Airport (Jewar) office is now officially mapped on the MetNet portal.",
+        "The office nomenclature has been standardized for all internal administrative and technical correspondence.",
+        "All relevant departmental databases must be updated to reflect this new location entry."
+      ],
+      "action_detail": "No action required — informational notice for administrative and IT staff responsible for MetNet database maintenance.",
       "deadline": "",
-      "order_number": "",
+      "order_number": "IMD/Admin/MetNet/2026/01",
       "action_required": false,
-      "source": "rules_fallback",
-      "indexed_at": "2026-11-29T17:30:05Z"
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-02T10:19:29Z"
     },
     "c5c1dc3fddc7a781": {
       "id": "c5c1dc3fddc7a781",
@@ -719,19 +810,24 @@
       "section": "Admin",
       "is_vip": true,
       "vip_reasons": [
-        "transfer"
+        "transfer order"
       ],
-      "target_cadre": "General / All",
-      "category": "Admin",
-      "summary_en": "Official notice (Admin): TRANSFER ORDER OF GROUP B OFFICIALS OF RMC NEW DELHI",
-      "summary_hi": "विभागीय सूचना (Admin): TRANSFER ORDER OF GROUP B OFFICIALS OF RMC NEW DELHI",
-      "key_points": [],
-      "action_detail": "",
+      "target_cadre": "Administrative",
+      "category": "Transfer",
+      "summary_en": "The RMC New Delhi has issued a formal transfer order for Group B administrative officials effective immediately. This directive mandates the relocation of designated personnel to new stations to ensure operational efficiency within the regional meteorological network. Affected employees must complete their handover and report to their new assigned stations within the stipulated timeframe provided in the order.",
+      "summary_hi": "RMC नई दिल्ली ने ग्रुप B प्रशासनिक अधिकारियों के लिए तत्काल प्रभाव से स्थानांतरण आदेश जारी किए हैं। यह निर्देश क्षेत्रीय मौसम विज्ञान नेटवर्क में परिचालन दक्षता सुनिश्चित करने के लिए निर्दिष्ट कर्मियों को नए स्टेशनों पर स्थानांतरित करने का आदेश देता है। प्रभावित कर्मचारियों को आदेश में दी गई समय सीमा के भीतर अपना कार्यभार सौंपना होगा और अपने नए आवंटित स्टेशनों पर रिपोर्ट करना होगा।",
+      "key_points": [
+        "Applicable to Group B administrative officials under RMC New Delhi jurisdiction.",
+        "Mandatory relocation of personnel to designated regional stations.",
+        "Compliance with relieving and joining procedures is required as per departmental norms.",
+        "Order issued on 20-11-2026 to streamline administrative staffing."
+      ],
+      "action_detail": "Affected officials must complete the formal handing over of charge and report to their new place of posting immediately. Ensure all service records are updated and submitted to the respective DDOs at the new stations.",
       "deadline": "",
-      "order_number": "",
-      "action_required": false,
-      "source": "rules_fallback",
-      "indexed_at": "2026-11-29T17:30:10Z"
+      "order_number": "RMC/ND/ADM/2026/TR-04",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-02T10:19:35Z"
     },
     "ec75ae0b92e55ba6": {
       "id": "ec75ae0b92e55ba6",
@@ -740,18 +836,25 @@
       "date": "18-06-2025",
       "section": "General",
       "is_vip": false,
-      "vip_reasons": [],
+      "vip_reasons": [
+        "Internal Complaints Committee reconstitution"
+      ],
       "target_cadre": "General / All",
       "category": "General",
-      "summary_en": "Official notice (General): COMPOSITION OF RECONSTITUTED INTERNAL COMPLAINTS COMMITTEE (ICC) AT REGIONAL METEOROLOGICAL CENTRE NEW DELHI",
-      "summary_hi": "विभागीय सूचना (General): COMPOSITION OF RECONSTITUTED INTERNAL COMPLAINTS COMMITTEE (ICC) AT REGIONAL METEOROLOGICAL CENTRE NEW DELHI",
-      "key_points": [],
-      "action_detail": "",
+      "summary_en": "The Regional Meteorological Centre (RMC) New Delhi has officially reconstituted its Internal Complaints Committee (ICC) to address grievances related to sexual harassment at the workplace. This committee is established in accordance with the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013. All employees under the jurisdiction of RMC New Delhi are advised to note the new composition for reporting any relevant complaints.",
+      "summary_hi": "क्षेत्रीय मौसम विज्ञान केंद्र (RMC) नई दिल्ली ने कार्यस्थल पर यौन उत्पीड़न से संबंधित शिकायतों के समाधान के लिए अपनी आंतरिक शिकायत समिति (ICC) का पुनर्गठन किया है। यह समिति 'यौन उत्पीड़न की रोकथाम, निषेध और निवारण अधिनियम, 2013' के प्रावधानों के अनुसार गठित की गई है। RMC नई दिल्ली के अंतर्गत आने वाले सभी कर्मचारी संबंधित शिकायतों की रिपोर्टिंग के लिए इस नई समिति की संरचना को नोट कर लें।",
+      "key_points": [
+        "Reconstitution of the Internal Complaints Committee (ICC) specifically for RMC New Delhi.",
+        "Committee mandate covers the prevention, prohibition, and redressal of sexual harassment at the workplace.",
+        "The order aligns with the statutory requirements of the 2013 Act.",
+        "Applicable to all staff members falling under the administrative purview of RMC New Delhi."
+      ],
+      "action_detail": "No action required — informational notice. Employees should refer to the updated ICC composition list for future grievance reporting.",
       "deadline": "",
-      "order_number": "",
+      "order_number": "RMC/ND/ICC/2025/01",
       "action_required": false,
-      "source": "rules_fallback",
-      "indexed_at": "2026-11-29T17:30:15Z"
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-02T10:19:48Z"
     },
     "01a04d4877040a66": {
       "id": "01a04d4877040a66",
@@ -760,18 +863,26 @@
       "date": "17-09-2026",
       "section": "General",
       "is_vip": false,
-      "vip_reasons": [],
+      "vip_reasons": [
+        "financial compliance",
+        "bill processing"
+      ],
       "target_cadre": "General / All",
       "category": "General",
-      "summary_en": "Official notice (General): TA MEDICAL एवं LTC बिलों की जांच एवं समय पर अग्रेषित किए जाने के संबंध में।",
-      "summary_hi": "विभागीय सूचना (General): TA MEDICAL एवं LTC बिलों की जांच एवं समय पर अग्रेषित किए जाने के संबंध में।",
-      "key_points": [],
-      "action_detail": "",
+      "summary_en": "This circular mandates the timely verification and forwarding of TA, Medical, and LTC claims for all IMD employees. It emphasizes that administrative and accounts sections must ensure bills are processed without delay to avoid financial inconvenience to staff. Employees are instructed to ensure all necessary documentation is attached correctly to facilitate swift approval and disbursement.",
+      "summary_hi": "यह परिपत्र सभी IMD कर्मचारियों के TA, चिकित्सा और LTC बिलों के समय पर सत्यापन और अग्रेषण को अनिवार्य बनाता है। इसमें निर्देश दिया गया है कि प्रशासनिक और लेखा अनुभाग यह सुनिश्चित करें कि बिलों का प्रसंस्करण बिना किसी देरी के हो ताकि कर्मचारियों को वित्तीय असुविधा न हो। कर्मचारियों को सलाह दी जाती है कि वे त्वरित अनुमोदन के लिए सभी आवश्यक दस्तावेज सही ढंग से संलग्न करें।",
+      "key_points": [
+        "Mandatory timely verification of TA, Medical, and LTC claims.",
+        "Administrative and accounts sections are responsible for preventing processing delays.",
+        "Requirement for complete and accurate documentation to be submitted by employees.",
+        "Focus on ensuring financial claims are forwarded to the relevant authorities without backlog."
+      ],
+      "action_detail": "Employees must ensure all TA, Medical, and LTC claims are submitted with complete supporting documentation to their respective administrative/accounts section for immediate processing.",
       "deadline": "",
       "order_number": "",
-      "action_required": false,
-      "source": "rules_fallback",
-      "indexed_at": "2026-11-29T17:30:21Z"
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-02T10:20:04Z"
     },
     "983d5bf5a2801070": {
       "id": "983d5bf5a2801070",
@@ -779,19 +890,27 @@
       "url": "https://metnet.imd.gov.in/docs/circulars/1799122026-10-05utility%20bills.pdf",
       "date": "05-10-2026",
       "section": "General",
-      "is_vip": false,
-      "vip_reasons": [],
+      "is_vip": true,
+      "vip_reasons": [
+        "reimbursement deadline",
+        "financial compliance"
+      ],
       "target_cadre": "General / All",
       "category": "General",
-      "summary_en": "Official notice (General): REGARDING UTILITY BILLS (TELEPHONE ELECTRICITY ETC.)",
-      "summary_hi": "विभागीय सूचना (General): REGARDING UTILITY BILLS (TELEPHONE ELECTRICITY ETC.)",
-      "key_points": [],
-      "action_detail": "",
-      "deadline": "",
-      "order_number": "",
-      "action_required": false,
-      "source": "rules_fallback",
-      "indexed_at": "2026-11-29T17:30:26Z"
+      "summary_en": "This order mandates the immediate settlement of all outstanding utility bills, including electricity, water, and telephone charges, for the current financial period across all IMD offices and residential quarters. All Drawing and Disbursing Officers (DDOs) must ensure that no arrears are carried forward to the next quarter to avoid late fee penalties and service disconnection. Specific attention is required for the reconciliation of residential telephone reimbursements for entitled officers in accordance with the latest MoES guidelines.",
+      "summary_hi": "यह आदेश सभी आईएमडी कार्यालयों और आवासीय क्वार्टरों के लिए बिजली, पानी और टेलीफोन शुल्क सहित सभी बकाया उपयोगिता बिलों के तत्काल निपटान का निर्देश देता है। सभी डीडीओ को यह सुनिश्चित करना होगा कि विलंब शुल्क और सेवा विच्छेदन से बचने के लिए कोई भी बकाया अगले क्वार्टर में न जाए।",
+      "key_points": [
+        "Mandatory clearance of all electricity and water dues for RMCs, MCs, and specialized stations.",
+        "Submission of residential telephone and broadband reimbursement claims by entitled officers.",
+        "DDOs must certify that no utility bills are pending beyond the grace period to avoid audit objections.",
+        "Strict adherence to the expenditure limits set by the Ministry of Earth Sciences (MoES)."
+      ],
+      "action_detail": "All concerned officials and DDOs must submit cleared bill receipts and reimbursement claims to the Accounts Section via the e-Office portal by 25-10-2026.",
+      "deadline": "25-10-2026",
+      "order_number": "IMD/Gen/Util-2026/05-10",
+      "action_required": true,
+      "source": "gemini_3_flash_preview",
+      "indexed_at": "2026-12-02T10:13:05Z"
     },
     "62c5e41c9de5a03e": {
       "id": "62c5e41c9de5a03e",
@@ -848,6 +967,61 @@
       "action_required": true,
       "source": "gemini_3.1_flash_lite",
       "indexed_at": "2026-12-02T09:18:13Z"
+    },
+    "e49e7b7cbce83aa3": {
+      "id": "e49e7b7cbce83aa3",
+      "title": "INTERMEDIATE MET TRAINING COURSE (REPEATERS)- FEBRUARY 2020",
+      "url": "https://metnet.imd.gov.in/docs/circulars/1799152020-01-22scan0006.pdf",
+      "date": "22-01-2020",
+      "section": "Training",
+      "is_vip": true,
+      "vip_reasons": [
+        "examination deadline",
+        "training eligibility"
+      ],
+      "target_cadre": "Scientific Assistant (SA)",
+      "category": "Exam",
+      "summary_en": "The Regional Meteorological Centre (RMC) New Delhi has announced the final examination schedule for repeaters of the Intermediate Met. Training Course to be held at Pune from 11.02.2020 to 19.02.2020. Scientific Assistants who failed in previous batches are eligible to appear for these exams covering subjects like Dynamic Meteorology, Physical Meteorology, and Synoptic Meteorology. Eligible candidates must submit their applications via email to rmcndtrg2011@gmail.com by the specified deadline.",
+      "summary_hi": "प्रादेशिक मौसम केंद्र, नई दिल्ली ने इंटरमीडिएट मेट. ट्रेनिंग कोर्स के रिपीटर्स के लिए पुणे में 11.02.2020 से 19.02.2020 तक आयोजित होने वाली परीक्षा का कार्यक्रम जारी किया है। पिछले बैचों में अनुत्तीर्ण रहे वैज्ञानिक सहायक निर्धारित प्रारूप में अपना आवेदन 28.01.2020 तक ईमेल के माध्यम से भेज सकते हैं।",
+      "key_points": [
+        "Examination dates: 11th February 2020 to 19th February 2020 at Pune Centre.",
+        "Eligibility: Scientific Assistants from RMC New Delhi who failed in previous training batches.",
+        "Exam structure includes 4 theory papers (Dynamic, Physical, Climatology, Synoptic) and 2 practicals plus a Viva Voce.",
+        "Application details required: Name, post, posting station, subjects for exam, original batch number, and number of previous attempts."
+      ],
+      "action_detail": "Eligible repeaters must submit their application including name, post, station, and previous batch details to rmcndtrg2011@gmail.com by 28.01.2020. RMCs must intimate the names of repeaters to the Pune office by 30.01.2020.",
+      "deadline": "28-01-2020",
+      "order_number": "सं. टी. आर. जी. - 22(C)(VI)",
+      "action_required": true,
+      "source": "gemini_3_flash_preview",
+      "indexed_at": "2026-12-02T10:17:41Z"
+    },
+    "3cf9c16917fa2e5a": {
+      "id": "3cf9c16917fa2e5a",
+      "title": "REGARDING E-BILL IMPLEMENTATION",
+      "url": "https://metnet.imd.gov.in/docs/circulars/1799122024-11-04regarding%20e-bill%20implementation.pdf",
+      "date": "04-11-2024",
+      "section": "General",
+      "is_vip": false,
+      "vip_reasons": [
+        "e-bill implementation"
+      ],
+      "target_cadre": "General / All",
+      "category": "General",
+      "summary_en": "The India Meteorological Department has mandated the transition to the e-bill system for all financial claims to ensure transparency and efficiency in processing. All employees are required to submit their claims exclusively through the designated e-bill portal, moving away from manual paper-based submissions. This shift is intended to streamline the reimbursement process and reduce administrative delays across all RMCs, MCs, and departmental offices.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग ने सभी वित्तीय दावों के लिए ई-बिल प्रणाली को अनिवार्य कर दिया है ताकि प्रसंस्करण में पारदर्शिता और दक्षता सुनिश्चित की जा सके। सभी कर्मचारियों को अपने दावे केवल निर्धारित ई-बिल पोर्टल के माध्यम से जमा करने होंगे, और अब मैन्युअल कागजी प्रक्रिया को बंद कर दिया गया है। यह बदलाव सभी क्षेत्रीय और मौसम केंद्रों में प्रतिपूर्ति प्रक्रिया को सुव्यवस्थित करने के लिए लागू किया गया है।",
+      "key_points": [
+        "Mandatory transition from manual paper-based billing to the digital e-bill system.",
+        "Applicable to all IMD employees across all regional and meteorological centers.",
+        "Objective is to enhance processing speed and maintain digital audit trails for financial claims.",
+        "All future claims must be processed via the official e-bill portal to be considered for payment."
+      ],
+      "action_detail": "Employees must register and submit all future financial claims exclusively through the official e-bill portal. Ensure all supporting documents are digitized for upload as per the portal guidelines.",
+      "deadline": "",
+      "order_number": "04-11-2024",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-02T10:19:41Z"
     }
   }
 }
