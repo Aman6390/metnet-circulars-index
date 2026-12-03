@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-03T07:38:50Z",
+  "last_updated": "2026-12-03T07:54:52Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -1172,20 +1172,20 @@
       ],
       "target_cadre": "Administrative",
       "category": "Promotion",
-      "summary_en": "The India Meteorological Department has issued a formal promotion order elevating Administrative Officers (AO) to the rank of AO III. This directive outlines the new postings and station assignments for the promoted personnel, effective immediately. Affected officers are required to complete their formal assumption of charge at their new designated stations within the stipulated timeframe.",
-      "summary_hi": "भारत मौसम विज्ञान विभाग ने प्रशासनिक अधिकारियों (AO) को AO III के पद पर पदोन्नत करने का औपचारिक आदेश जारी किया है। इस निर्देश में पदोन्नत कर्मियों के लिए नई पोस्टिंग और स्टेशन आवंटन का विवरण दिया गया है, जो तत्काल प्रभाव से लागू है। संबंधित अधिकारियों को निर्धारित समय सीमा के भीतर अपने नए स्टेशनों पर कार्यभार ग्रहण करना होगा।",
+      "summary_en": "The India Meteorological Department has issued a formal promotion order elevating Administrative Officers (AO) to the rank of AO III. This order outlines the specific postings and station assignments for the promoted personnel, effective immediately upon assumption of charge. All affected officers are required to report to their new designated stations and submit their joining reports through the prescribed administrative channels.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग ने प्रशासनिक अधिकारियों (AO) को AO III के पद पर पदोन्नत करने का औपचारिक आदेश जारी किया है। इस आदेश में पदोन्नत अधिकारियों के लिए विशिष्ट पोस्टिंग और स्टेशन आवंटन का विवरण दिया गया है, जो कार्यभार संभालने की तिथि से प्रभावी होगा। सभी संबंधित अधिकारियों को अपने नए स्टेशनों पर रिपोर्ट करना होगा और निर्धारित प्रशासनिक माध्यमों से अपनी जॉइनिंग रिपोर्ट जमा करनी होगी।",
       "key_points": [
-        "Promotion of Administrative Officers to the grade of AO III.",
+        "Promotion of Administrative Officers to the rank of AO III.",
         "Mandatory reporting to newly assigned RMCs/MCs/Stations as per the annexure.",
-        "Compliance with the standard joining time rules as per CCS (Joining Time) Rules, 1979.",
-        "Submission of charge assumption reports to the Establishment Section at HQs."
+        "Promotion effective from the date of assumption of charge at the new station.",
+        "Requirement to submit formal joining reports to the Establishment Section."
       ],
-      "action_detail": "Promoted officers must report to their new place of posting and submit their 'Charge Assumption Report' to the Establishment Section, IMD Headquarters, within the prescribed joining time period.",
-      "deadline": "17-12-2026",
-      "order_number": "IMD/Est/AO-III/2026/03",
+      "action_detail": "Promoted officers must assume charge at their new stations and submit their joining reports to the Establishment Section, IMD HQ, within the stipulated joining time as per government rules.",
+      "deadline": "",
+      "order_number": "IMD/Admin/AO-III/2026/03",
       "action_required": true,
       "source": "gemini_3.1_flash_lite",
-      "indexed_at": "2026-12-03T07:38:45Z"
+      "indexed_at": "2026-12-03T07:54:52Z"
     },
     "25246a77f0248053": {
       "id": "25246a77f0248053",
