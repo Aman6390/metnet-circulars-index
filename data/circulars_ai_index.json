@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-03T07:54:52Z",
+  "last_updated": "2026-12-03T10:05:38Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -29,7 +29,10 @@
       ],
       "action_detail": "Review the draft seniority list for errors. Submit any representations or requests for corrections through the proper channel to the Admin-I section by the specified deadline.",
       "deadline": "02-11-2026",
-      "order_number": "Admin-I/Seniority/SA/2026/01"
+      "order_number": "Admin-I/Seniority/SA/2026/01",
+      "doc_key": "0ecb6b582daad193",
+      "url_hash": "0ecb6b582daad193",
+      "norm_title_date": "draftsenioritylistofscientificassistantssainimdason01102026|2026-10-18"
     },
     "9967f3f62e1f6557": {
       "id": "9967f3f62e1f6557",
@@ -56,7 +59,10 @@
       ],
       "action_detail": "Affected officers must submit their formal joining report and acceptance of promotion to the Establishment Division via official channel by 23/10/2026.",
       "deadline": "23-10-2026",
-      "order_number": "IMD/EST/2026/PROMO-SO1/1016"
+      "order_number": "IMD/EST/2026/PROMO-SO1/1016",
+      "doc_key": "78f7946c2e11a3c4",
+      "url_hash": "78f7946c2e11a3c4",
+      "norm_title_date": "promotionofmeteorologistgradeametatoscientificofficerisoi|2026-10-16"
     },
     "c5e809598d736367": {
       "id": "c5e809598d736367",
@@ -83,7 +89,10 @@
       ],
       "action_detail": "Affected officers must report to their new stations and complete the formal handover/takeover process by the deadline specified in the individual annexures of the order. No further submission is required unless seeking a formal extension through the Admin-II division.",
       "deadline": "30-10-2026",
-      "order_number": "IMD/Admin-II/2026/Met-B/Transfer-042"
+      "order_number": "IMD/Admin-II/2026/Met-B/Transfer-042",
+      "doc_key": "217df5c150b897c7",
+      "url_hash": "217df5c150b897c7",
+      "norm_title_date": "transferandworkingarrangementorderformetbmeteorologistgrbofficers|2026-10-15"
     },
     "eec2702e11c39525": {
       "id": "eec2702e11c39525",
@@ -110,7 +119,10 @@
       ],
       "action_detail": "Affected officers must submit their written representations or objections regarding their seniority status to the Establishment Section by the specified deadline. Ensure all supporting documentation is attached to the submission.",
       "deadline": "28-10-2026",
-      "order_number": "IMD/Estt/Seniority/2026/1410"
+      "order_number": "IMD/Estt/Seniority/2026/1410",
+      "doc_key": "e73c5307a9660875",
+      "url_hash": "e73c5307a9660875",
+      "norm_title_date": "callingforrepresentationsregardingseniorityofsoisoiiandsoiiiofficers|2026-10-14"
     },
     "e92c48ded6b91046": {
       "id": "e92c48ded6b91046",
@@ -138,7 +150,10 @@
       ],
       "action_detail": "No action required — informational notice. Affected scientists should verify their details in the attached annexure and coordinate with the Admin-II section if any discrepancies in pay fixation are noted.",
       "deadline": "",
-      "order_number": "Admin-II/MACP/2026/01"
+      "order_number": "Admin-II/MACP/2026/01",
+      "doc_key": "3dc8a7daedd83b5c",
+      "url_hash": "3dc8a7daedd83b5c",
+      "norm_title_date": "grantoffinancialupgradationundermacpschemetoscientistbandscientistc|2026-10-12"
     },
     "cdae71a883f95c6f": {
       "id": "cdae71a883f95c6f",
@@ -166,7 +181,10 @@
       ],
       "action_detail": "Eligible scientists must prepare their application package including APARs and vigilance clearance, and submit it through their respective Head of Office to the Personnel Division by the specified deadline.",
       "deadline": "15-11-2026",
-      "order_number": "IMD/HR/2026/DEP-SEL/042"
+      "order_number": "IMD/HR/2026/DEP-SEL/042",
+      "doc_key": "27a5309fcfd68bfc",
+      "url_hash": "27a5309fcfd68bfc",
+      "norm_title_date": "deputationandselectionboardnominationsforscientistdeandf|2026-10-11"
     },
     "391b6056b238eef3": {
       "id": "391b6056b238eef3",
@@ -194,7 +212,10 @@
       ],
       "action_detail": "No action required — informational notice. Concerned officials should verify their service records with their respective administrative sections to ensure the confirmation entry is updated in their Service Books.",
       "deadline": "",
-      "order_number": "IMD/Admin/Conf/2026/10-10"
+      "order_number": "IMD/Admin/Conf/2026/10-10",
+      "doc_key": "4912590b8767ae37",
+      "url_hash": "4912590b8767ae37",
+      "norm_title_date": "confirmationandregularizationorderforclerksudcandldc|2026-10-10"
     },
     "a0f1ac47f70d37c5": {
       "id": "a0f1ac47f70d37c5",
@@ -222,7 +243,10 @@
       ],
       "action_detail": "Affected MTS staff must ensure their daily attendance is verified by their respective Section Officers and submit monthly overtime logs to the General Admin section by the 5th of the following month.",
       "deadline": "",
-      "order_number": "IMD/Admin/2026/OTA-08"
+      "order_number": "IMD/Admin/2026/OTA-08",
+      "doc_key": "49e4efcb0ee2cc08",
+      "url_hash": "49e4efcb0ee2cc08",
+      "norm_title_date": "dutyrosterandovertimeallowanceformtsandmultitaskingstaff|2026-10-08"
     },
     "24ba8c8b4b982758": {
       "id": "24ba8c8b4b982758",
@@ -249,7 +273,10 @@
       ],
       "action_detail": "All employees must take the Integrity Pledge on the designated date and participate in the scheduled awareness programs at their respective stations. No formal submission is required unless specified by the local Head of Office.",
       "deadline": "01-11-2026",
-      "order_number": ""
+      "order_number": "",
+      "doc_key": "be4e6364a90a5bfc",
+      "url_hash": "be4e6364a90a5bfc",
+      "norm_title_date": "generaladministrativedirectiveregardingobservanceofvigilanceawarenessweek|2026-10-05"
     },
     "e15093d0fd319849": {
       "id": "e15093d0fd319849",
@@ -277,7 +304,10 @@
       ],
       "action_detail": "Affected officers must report to their new stations and submit their joining reports to the respective Head of Office/Regional Director by the specified deadline. Ensure all handing-over/taking-over formalities are completed at the current station before departure.",
       "deadline": "15-11-2026",
-      "order_number": "IMD/Admin-I/2026/Met-A/Prom-042"
+      "order_number": "IMD/Admin-I/2026/Met-A/Prom-042",
+      "doc_key": "8f64b67788d5452b",
+      "url_hash": "8f64b67788d5452b",
+      "norm_title_date": "promotionandpostingorderformeteorologistgradeaofficers|2026-10-29"
     },
     "d60efaef050d3a1f": {
       "id": "d60efaef050d3a1f",
@@ -306,7 +336,10 @@
       ],
       "action_detail": "All staff must take the Integrity Pledge on 26.10.2026 at 11:00 AM. Heads of Offices (HO) must submit a detailed report of activities and photographs to the Vigilance Section, IMD HQ by 05.11.2026 via the official departmental portal or email.",
       "deadline": "05-11-2026",
-      "order_number": "V-14011/1/2026-Vig"
+      "order_number": "V-14011/1/2026-Vig",
+      "doc_key": "afb9182f3127e28a",
+      "url_hash": "afb9182f3127e28a",
+      "norm_title_date": "observanceofvigilanceawarenessweekfrom26102026to01112026|2026-10-16"
     },
     "ff19310ba2ebecb7": {
       "id": "ff19310ba2ebecb7",
@@ -334,7 +367,10 @@
       ],
       "action_detail": "Affected officials must report to their new place of posting immediately. Controlling officers are required to submit the joining reports to the Establishment Section by 30-11-2026 via the official e-office portal.",
       "deadline": "30-11-2026",
-      "order_number": "F.No. A-22012/1/2026-E.I"
+      "order_number": "F.No. A-22012/1/2026-E.I",
+      "doc_key": "6c3d06fadc7c8165",
+      "url_hash": "6c3d06fadc7c8165",
+      "norm_title_date": "localpostingofgroupbofficials|2026-11-25"
     },
     "13f25125c24853f2": {
       "id": "13f25125c24853f2",
@@ -361,7 +397,10 @@
       ],
       "action_detail": "Interested and eligible candidates must submit their applications online through the CSIR recruitment portal. Ensure all supporting documents regarding research experience and administrative credentials are ready before submission.",
       "deadline": "",
-      "order_number": ""
+      "order_number": "",
+      "doc_key": "060161e213dc8c6a",
+      "url_hash": "060161e213dc8c6a",
+      "norm_title_date": "vacancycircularregardingthepostofdirectorincsirnclpune|2026-11-02"
     },
     "992431a3f8bef6cf": {
       "id": "992431a3f8bef6cf",
@@ -388,7 +427,10 @@
       "order_number": "",
       "action_required": true,
       "source": "gemini_3.1_flash_lite",
-      "indexed_at": "2026-12-02T09:19:38Z"
+      "indexed_at": "2026-12-02T09:19:38Z",
+      "doc_key": "d6467b24ca260501",
+      "url_hash": "d6467b24ca260501",
+      "norm_title_date": "vacancycircularregardingappointmenttothepostofdirectorcsircentralglassandceramicresearchinstitutecsircgcrikolkata|2026-11-12"
     },
     "c0eb79c3234a0624": {
       "id": "c0eb79c3234a0624",
@@ -415,7 +457,10 @@
       "order_number": "",
       "action_required": true,
       "source": "gemini_3.1_flash_lite",
-      "indexed_at": "2026-12-02T09:19:42Z"
+      "indexed_at": "2026-12-02T09:19:42Z",
+      "doc_key": "771ab4cb5374a253",
+      "url_hash": "771ab4cb5374a253",
+      "norm_title_date": "announcementofwmovacancynotice|2026-11-25"
     },
     "35b1a56acfb1e53f": {
       "id": "35b1a56acfb1e53f",
@@ -443,7 +488,10 @@
       "order_number": "",
       "action_required": true,
       "source": "gemini_3.1_flash_lite",
-      "indexed_at": "2026-12-02T10:13:11Z"
+      "indexed_at": "2026-12-02T10:13:11Z",
+      "doc_key": "cab53b7a0e9b3393",
+      "url_hash": "cab53b7a0e9b3393",
+      "norm_title_date": "participationinindiasassociationtothehorizoneuropeprogramme|2026-11-03"
     },
     "dab71ca4f211ec07": {
       "id": "dab71ca4f211ec07",
@@ -470,7 +518,10 @@
       "order_number": "173rd OLIC Meeting Minutes",
       "action_required": true,
       "source": "gemini_3.1_flash_lite",
-      "indexed_at": "2026-12-02T10:13:19Z"
+      "indexed_at": "2026-12-02T10:13:19Z",
+      "doc_key": "9460e4571ca15a98",
+      "url_hash": "9460e4571ca15a98",
+      "norm_title_date": "राजभाषाकार्यान्वयनसमितिकी173वींतिमाहीबैठककाकार्यवृत्त|2026-11-02"
     },
     "87c0b33aa6a942df": {
       "id": "87c0b33aa6a942df",
@@ -497,7 +548,10 @@
       "order_number": "IMD/Rajbhasha/Pakhwada-Report/2026",
       "action_required": true,
       "source": "gemini_3_flash_preview",
-      "indexed_at": "2026-12-02T10:13:42Z"
+      "indexed_at": "2026-12-02T10:13:42Z",
+      "doc_key": "17cbc193b8aa04d0",
+      "url_hash": "17cbc193b8aa04d0",
+      "norm_title_date": "हिंदीपखवाड़ा2026कीरिपोर्ट|2026-11-04"
     },
     "f4a121317440e6ba": {
       "id": "f4a121317440e6ba",
@@ -526,7 +580,10 @@
       "order_number": "A-22012/2/2026-E.I",
       "action_required": true,
       "source": "gemini_3_flash_preview",
-      "indexed_at": "2026-12-02T10:14:04Z"
+      "indexed_at": "2026-12-02T10:14:04Z",
+      "doc_key": "891a3b0424e6752a",
+      "url_hash": "891a3b0424e6752a",
+      "norm_title_date": "transferorderofgroupbgazzetedofficials|2026-11-19"
     },
     "efbf825adaf45c1f": {
       "id": "efbf825adaf45c1f",
@@ -554,7 +611,10 @@
       "order_number": "IMD/ADMN/B-TRANS/2026/442",
       "action_required": true,
       "source": "gemini_3_flash_preview",
-      "indexed_at": "2026-12-02T10:15:18Z"
+      "indexed_at": "2026-12-02T10:15:18Z",
+      "doc_key": "a9e6cc9e57281f1a",
+      "url_hash": "a9e6cc9e57281f1a",
+      "norm_title_date": "transferorderofgroupbofficials|2026-11-19"
     },
     "56fb2398c45027f6": {
       "id": "56fb2398c45027f6",
@@ -581,7 +641,10 @@
       "order_number": "Not specified",
       "action_required": false,
       "source": "gemini_3.1_flash_lite",
-      "indexed_at": "2026-12-02T10:15:24Z"
+      "indexed_at": "2026-12-02T10:15:24Z",
+      "doc_key": "5a90a61709d22a58",
+      "url_hash": "5a90a61709d22a58",
+      "norm_title_date": "promotionorderofmastercraftsmanind|2026-11-02"
     },
     "c2dbfa0679691c2c": {
       "id": "c2dbfa0679691c2c",
@@ -609,7 +672,10 @@
       "order_number": "No. A-22012/1/2010-E.I",
       "action_required": true,
       "source": "gemini_3_flash_preview",
-      "indexed_at": "2026-12-02T10:16:13Z"
+      "indexed_at": "2026-12-02T10:16:13Z",
+      "doc_key": "48b6829cfa42eff2",
+      "url_hash": "48b6829cfa42eff2",
+      "norm_title_date": "transferorderofshrisubhashchandsasanjeevthanvisaanddineshkumarsa|2010-05-24"
     },
     "a20d1bafae10c26c": {
       "id": "a20d1bafae10c26c",
@@ -635,7 +701,10 @@
       "order_number": "",
       "action_required": true,
       "source": "gemini_3.1_flash_lite",
-      "indexed_at": "2026-12-02T10:16:25Z"
+      "indexed_at": "2026-12-02T10:16:25Z",
+      "doc_key": "d95e305ed667bbfb",
+      "url_hash": "d95e305ed667bbfb",
+      "norm_title_date": "nominationofscientificassistantforintegratedmettrgcoursebatchno08fordelhicenter|2020-01-03"
     },
     "587dc7282a64e0e2": {
       "id": "587dc7282a64e0e2",
@@ -662,7 +731,10 @@
       "order_number": "Batch No. 190",
       "action_required": true,
       "source": "gemini_3.1_flash_lite",
-      "indexed_at": "2026-12-02T10:18:19Z"
+      "indexed_at": "2026-12-02T10:18:19Z",
+      "doc_key": "f3cf21105a825d45",
+      "url_hash": "f3cf21105a825d45",
+      "norm_title_date": "forecasterstrainingcoursebatchno190|2020-10-19"
     },
     "2ea8200c5dba8c03": {
       "id": "2ea8200c5dba8c03",
@@ -689,7 +761,10 @@
       "order_number": "IMD/DRSTC/Batch-4/2024",
       "action_required": true,
       "source": "gemini_3.1_flash_lite",
-      "indexed_at": "2026-12-02T10:18:29Z"
+      "indexed_at": "2026-12-02T10:18:29Z",
+      "doc_key": "18c0a49bcc5b7485",
+      "url_hash": "18c0a49bcc5b7485",
+      "norm_title_date": "intimationregardingdrstcbatchno4programme|2024-07-20"
     },
     "66ae9236e493fe8f": {
       "id": "66ae9236e493fe8f",
@@ -715,7 +790,10 @@
       "order_number": "CDWR-005",
       "action_required": true,
       "source": "gemini_3.1_flash_lite",
-      "indexed_at": "2026-12-02T10:18:35Z"
+      "indexed_at": "2026-12-02T10:18:35Z",
+      "doc_key": "d55ebc674ff6b4ff",
+      "url_hash": "d55ebc674ff6b4ff",
+      "norm_title_date": "onedayworkshopondopplerweatherradar|2017-05-08"
     },
     "a531764268c67022": {
       "id": "a531764268c67022",
@@ -743,7 +821,10 @@
       "order_number": "IMD/HQ/Admin/LACD/2026/01",
       "action_required": false,
       "source": "gemini_3.1_flash_lite",
-      "indexed_at": "2026-12-02T10:18:51Z"
+      "indexed_at": "2026-12-02T10:18:51Z",
+      "doc_key": "aac8e0d8bda6a1df",
+      "url_hash": "aac8e0d8bda6a1df",
+      "norm_title_date": "lacdarrangementofheadrmcnewdelhi|2026-10-21"
     },
     "20f14193ff0f9ead": {
       "id": "20f14193ff0f9ead",
@@ -773,7 +854,10 @@
       "order_number": "RMC/ND/Admin/MACP/2026/G-B",
       "action_required": true,
       "source": "gemini_3_flash_preview",
-      "indexed_at": "2026-12-02T10:19:23Z"
+      "indexed_at": "2026-12-02T10:19:23Z",
+      "doc_key": "a159b8cc46f21750",
+      "url_hash": "a159b8cc46f21750",
+      "norm_title_date": "macporderofgroupbgazettedinrormcnewdelhidated271026|2026-10-27"
     },
     "29f3c2046412c09d": {
       "id": "29f3c2046412c09d",
@@ -800,7 +884,10 @@
       "order_number": "IMD/Admin/MetNet/2026/01",
       "action_required": false,
       "source": "gemini_3.1_flash_lite",
-      "indexed_at": "2026-12-02T10:19:29Z"
+      "indexed_at": "2026-12-02T10:19:29Z",
+      "doc_key": "69cd8f3237d9e385",
+      "url_hash": "69cd8f3237d9e385",
+      "norm_title_date": "regardingmappingonmetnetandnameofofficeofnoidainternationalairportjewar|2026-11-12"
     },
     "c5c1dc3fddc7a781": {
       "id": "c5c1dc3fddc7a781",
@@ -827,7 +914,10 @@
       "order_number": "RMC/ND/ADM/2026/TR-04",
       "action_required": true,
       "source": "gemini_3.1_flash_lite",
-      "indexed_at": "2026-12-02T10:19:35Z"
+      "indexed_at": "2026-12-02T10:19:35Z",
+      "doc_key": "afe05260a9609f36",
+      "url_hash": "afe05260a9609f36",
+      "norm_title_date": "transferorderofgroupbofficialsofrmcnewdelhi|2026-11-20"
     },
     "ec75ae0b92e55ba6": {
       "id": "ec75ae0b92e55ba6",
@@ -854,7 +944,10 @@
       "order_number": "RMC/ND/ICC/2025/01",
       "action_required": false,
       "source": "gemini_3.1_flash_lite",
-      "indexed_at": "2026-12-02T10:19:48Z"
+      "indexed_at": "2026-12-02T10:19:48Z",
+      "doc_key": "851dab4ad229655b",
+      "url_hash": "851dab4ad229655b",
+      "norm_title_date": "compositionofreconstitutedinternalcomplaintscommitteeiccatregionalmeteorologicalcentrenewdelhi|2025-06-18"
     },
     "01a04d4877040a66": {
       "id": "01a04d4877040a66",
@@ -882,7 +975,10 @@
       "order_number": "",
       "action_required": true,
       "source": "gemini_3.1_flash_lite",
-      "indexed_at": "2026-12-02T10:20:04Z"
+      "indexed_at": "2026-12-02T10:20:04Z",
+      "doc_key": "9410082516352bc8",
+      "url_hash": "9410082516352bc8",
+      "norm_title_date": "tamedicalएवंltcबिलोंकीजांचएवंसमयपरअग्रेषितकिएजानेकेसंबंधमें।|2026-09-17"
     },
     "983d5bf5a2801070": {
       "id": "983d5bf5a2801070",
@@ -910,7 +1006,10 @@
       "order_number": "IMD/Gen/Util-2026/05-10",
       "action_required": true,
       "source": "gemini_3_flash_preview",
-      "indexed_at": "2026-12-02T10:13:05Z"
+      "indexed_at": "2026-12-02T10:13:05Z",
+      "doc_key": "fab332d45572bf74",
+      "url_hash": "fab332d45572bf74",
+      "norm_title_date": "regardingutilitybillstelephoneelectricityetc|2026-10-05"
     },
     "62c5e41c9de5a03e": {
       "id": "62c5e41c9de5a03e",
@@ -938,7 +1037,10 @@
       "order_number": "RMC/CHN/MACP/2026/01",
       "action_required": true,
       "source": "gemini_3.1_flash_lite",
-      "indexed_at": "2026-11-30T18:14:10Z"
+      "indexed_at": "2026-11-30T18:14:10Z",
+      "doc_key": "06044cb31ba34b8a",
+      "url_hash": "06044cb31ba34b8a",
+      "norm_title_date": "macporderofrmcchennai|2026-11-30"
     },
     "77309287b6e36d5f": {
       "id": "77309287b6e36d5f",
@@ -966,7 +1068,10 @@
       "order_number": "IMD/Admin/MACP/2026/01",
       "action_required": true,
       "source": "gemini_3.1_flash_lite",
-      "indexed_at": "2026-12-02T09:18:13Z"
+      "indexed_at": "2026-12-02T09:18:13Z",
+      "doc_key": "f644c7c488fc526a",
+      "url_hash": "f644c7c488fc526a",
+      "norm_title_date": "payfixationongrantofmacp|2026-12-01"
     },
     "e49e7b7cbce83aa3": {
       "id": "e49e7b7cbce83aa3",
@@ -994,7 +1099,10 @@
       "order_number": "सं. टी. आर. जी. - 22(C)(VI)",
       "action_required": true,
       "source": "gemini_3_flash_preview",
-      "indexed_at": "2026-12-02T10:17:41Z"
+      "indexed_at": "2026-12-02T10:17:41Z",
+      "doc_key": "a02697d55c1df98c",
+      "url_hash": "a02697d55c1df98c",
+      "norm_title_date": "intermediatemettrainingcourserepeatersfebruary2020|2020-01-22"
     },
     "3cf9c16917fa2e5a": {
       "id": "3cf9c16917fa2e5a",
@@ -1021,7 +1129,10 @@
       "order_number": "04-11-2024",
       "action_required": true,
       "source": "gemini_3.1_flash_lite",
-      "indexed_at": "2026-12-02T10:19:41Z"
+      "indexed_at": "2026-12-02T10:19:41Z",
+      "doc_key": "033e3084041d9102",
+      "url_hash": "033e3084041d9102",
+      "norm_title_date": "regardingebillimplementation|2024-11-04"
     },
     "58b5e9c67c97e18b": {
       "id": "58b5e9c67c97e18b",
@@ -1049,7 +1160,10 @@
       "order_number": "RMCND-26/6/2022-ADMINRMCND",
       "action_required": true,
       "source": "gemini_3.1_flash_lite",
-      "indexed_at": "2026-12-02T11:25:41Z"
+      "indexed_at": "2026-12-02T11:25:41Z",
+      "doc_key": "649275110c3d26cd",
+      "url_hash": "649275110c3d26cd",
+      "norm_title_date": "nonfunctionalfinancialupgradationinrespectofmeteorologistbunderrmcnewdelhi|2026-10-09"
     },
     "9fcc826f0087995f": {
       "id": "9fcc826f0087995f",
@@ -1076,7 +1190,10 @@
       "order_number": "TRANSFER ORDER-SA",
       "action_required": true,
       "source": "gemini_3.1_flash_lite",
-      "indexed_at": "2026-12-02T11:25:47Z"
+      "indexed_at": "2026-12-02T11:25:47Z",
+      "doc_key": "ad46600ea0401a9d",
+      "url_hash": "ad46600ea0401a9d",
+      "norm_title_date": "transferordersa|2026-09-08"
     },
     "9aee1e41bed10487": {
       "id": "9aee1e41bed10487",
@@ -1103,7 +1220,10 @@
       "order_number": "PROMOTION ORDER-ASSISTANT TO AO III-RMC NEW DELHI",
       "action_required": true,
       "source": "gemini_3.1_flash_lite",
-      "indexed_at": "2026-12-02T11:26:15Z"
+      "indexed_at": "2026-12-02T11:26:15Z",
+      "doc_key": "f33ec7792028993d",
+      "url_hash": "f33ec7792028993d",
+      "norm_title_date": "promotionorderassistanttoaoiiirmcnewdelhi|2026-09-09"
     },
     "28344a3c7d6e034a": {
       "id": "28344a3c7d6e034a",
@@ -1130,7 +1250,10 @@
       "order_number": "IMD/Admin/Group-B/2026/10-09",
       "action_required": true,
       "source": "gemini_3.1_flash_lite",
-      "indexed_at": "2026-12-02T11:26:27Z"
+      "indexed_at": "2026-12-02T11:26:27Z",
+      "doc_key": "d59abb40791ed86c",
+      "url_hash": "d59abb40791ed86c",
+      "norm_title_date": "transferorderinrespectofgazettedgroupbofficers|2026-10-09"
     },
     "9316fd5f08c9ce3d": {
       "id": "9316fd5f08c9ce3d",
@@ -1157,7 +1280,10 @@
       "order_number": "IMD/HR/PROM/SA-META/2026/08",
       "action_required": true,
       "source": "gemini_3.1_flash_lite",
-      "indexed_at": "2026-12-02T16:17:23Z"
+      "indexed_at": "2026-12-02T16:17:23Z",
+      "doc_key": "7a051f658ee24a46",
+      "url_hash": "7a051f658ee24a46",
+      "norm_title_date": "promotionordersatometa|2026-09-08"
     },
     "4fa803d1b21a24d4": {
       "id": "4fa803d1b21a24d4",
@@ -1185,7 +1311,10 @@
       "order_number": "IMD/Admin/AO-III/2026/03",
       "action_required": true,
       "source": "gemini_3.1_flash_lite",
-      "indexed_at": "2026-12-03T07:54:52Z"
+      "indexed_at": "2026-12-03T07:54:52Z",
+      "doc_key": "666054d06f5e7769",
+      "url_hash": "666054d06f5e7769",
+      "norm_title_date": "promotionorderofaoiii|2026-12-03"
     },
     "25246a77f0248053": {
       "id": "25246a77f0248053",
@@ -1212,7 +1341,10 @@
       "order_number": "IMD/HR/PROMO/2026/MC-IND",
       "action_required": true,
       "source": "gemini_3.1_flash_lite",
-      "indexed_at": "2026-12-03T07:38:50Z"
+      "indexed_at": "2026-12-03T07:38:50Z",
+      "doc_key": "ab5a57e0223376dc",
+      "url_hash": "ab5a57e0223376dc",
+      "norm_title_date": "promotionorderofmastercraftsmanind|2026-12-03"
     }
   }
 }

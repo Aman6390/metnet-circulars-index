@@ -1,8 +1,12 @@
 name: Git AI Semantic Indexer
 
 on:
+  repository_dispatch:
+    types: [new-circular-staged]
   issues:
     types: [opened]
+  schedule:
+    - cron: '*/30 * * * *'
   workflow_dispatch:
 
 concurrency:
@@ -15,8 +19,9 @@ permissions:
 
 jobs:
   process-new-circular:
-    # Only run on circular submission tickets
-    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.issue.title, '[NEW CIRCULAR]')
+    if: >-
+      github.event_name != 'issues' ||
+      startsWith(github.event.issue.title, '[NEW CIRCULAR]')
     runs-on: ubuntu-latest
     timeout-minutes: 15
 
@@ -37,66 +42,84 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Dump Issue Payload
-        if: github.event_name == 'issues'
+      - name: Dump Event Payload
         env:
-          ISSUE_BODY: ${{ github.event.issue.body }}
+          EVENT_ISSUE: ${{ toJson(github.event.issue) }}
+          STAGING_ISSUE_NUM: ${{ github.event.client_payload.issue_number || '0' }}
         run: |
-          printf '%s' "$ISSUE_BODY" > issue_body.txt
+          printf '%s' "$EVENT_ISSUE" > /tmp/event_issue.json
+          echo "STAGING_ISSUE_NUM=$STAGING_ISSUE_NUM" >> $GITHUB_ENV
 
-      - name: Run Git AI Circular Processor (Single Issue)
-        if: github.event_name == 'issues'
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          python scripts/process_circular.py issue_body.txt
-          rm -f issue_body.txt
-
-      - name: Close Issue Ticket
-        if: github.event_name == 'issues'
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          ISSUE_NUM: ${{ github.event.issue.number }}
-        run: |
-          gh issue close "$ISSUE_NUM" --comment "✓ Processed and published to circulars_ai_index.json (temporary inbox PDF cleaned up)." || true
-
-      - name: Process Any Remaining Open Circular Tickets
+      - name: Run Off-Tree Batch Gemini Extraction
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SCOUT_STAGING_TOKEN: ${{ secrets.SCOUT_STAGING_TOKEN }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh issue list --state open --limit 30 --json number,title,body > open_issues.json
-          python - << 'PY'
-          import json, subprocess, time, os
-          with open('open_issues.json', 'r', encoding='utf-8') as f:
-              issues = json.load(f)
-          for iss in issues:
-              title = iss.get('title', '')
-              if not title.startswith('[NEW CIRCULAR]'):
-                  continue
-              num = str(iss['number'])
-              with open('batch_issue.txt', 'w', encoding='utf-8') as bf:
-                  bf.write(iss.get('body') or '')
-              print(f'=== Batch processing issue #{num}: {title} ===')
-              subprocess.run(['python', 'scripts/process_circular.py', 'batch_issue.txt'], check=False)
-              subprocess.run(['gh', 'issue', 'close', num, '--comment', '✓ Processed by Gemini 2.5 Flash and published to circulars_ai_index.json.'], check=False)
-              time.sleep(2)
-          for p in ('open_issues.json', 'batch_issue.txt'):
-              if os.path.exists(p):
-                  os.remove(p)
-          PY
-          python -u scripts/process_circular.py --reprocess-fallback
+          python -u scripts/process_circular.py \
+            --run-batch \
+            --out-updates /tmp/batch_updates.json \
+            --out-acks /tmp/ack_actions.json \
+            --event-issue-file /tmp/event_issue.json \
+            --staging-issue-num "${STAGING_ISSUE_NUM:-0}"
 
-      - name: Commit and Push Updated Index
+      - name: Atomic Fetch-Merge-Push Retry Loop
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add -A circulars_ai_index.json data/circulars_ai_index.json inbox/ || git add -A circulars_ai_index.json data/circulars_ai_index.json
-          if git diff --staged --quiet; then
-            echo "Index unchanged."
-          else
-            git commit -m "chore(ai): index new circular via Gemini 2.5 Flash [skip ci]"
-            git pull --rebase origin main || true
-            git push origin main
+
+          HAS_UPDATES=$(python -c "import json; d=json.load(open('/tmp/batch_updates.json')); print(len(d))")
+          HAS_PRUNES=$(python -c "import json; d=json.load(open('/tmp/ack_actions.json')); print(len(d.get('remove_repo_paths', [])))")
+
+          if [ "$HAS_UPDATES" = "0" ] && [ "$HAS_PRUNES" = "0" ]; then
+            echo "No index updates or repo prunes needed."
+            echo "PUSH_OK=1" >> $GITHUB_ENV
+            exit 0
           fi
+
+          PUSH_OK=0
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+
+            if [ "$HAS_UPDATES" != "0" ]; then
+              python scripts/merge_index.py /tmp/batch_updates.json
+            fi
+
+            python - << 'PY'
+          import json, os, subprocess
+          acks = json.load(open('/tmp/ack_actions.json'))
+          for rel in acks.get('remove_repo_paths', []):
+              if os.path.exists(rel):
+                  subprocess.run(['git', 'rm', '-f', '--ignore-unmatch', rel], check=False)
+          PY
+
+            git add circulars_ai_index.json data/circulars_ai_index.json
+            if git diff --cached --quiet; then
+              echo "Nothing changed after merge; considering synced."
+              PUSH_OK=1
+              break
+            fi
+
+            git commit -m "chore(index): atomic upsert ($HAS_UPDATES updates, $HAS_PRUNES pruned) [skip ci]"
+            if git push origin main; then
+              PUSH_OK=1
+              break
+            fi
+            echo "Push attempt $attempt conflicted; retrying..."
+            sleep $((attempt * 2))
+          done
+
+          echo "PUSH_OK=$PUSH_OK" >> $GITHUB_ENV
+          if [ "$PUSH_OK" != "1" ]; then
+            echo "::error::Failed to push atomically after 5 attempts; holding staging assets and issues open."
+            exit 1
+          fi
+
+      - name: ACK Issues and Delete Private Staging Assets Strictly After Push
+        if: env.PUSH_OK == '1'
+        env:
+          SCOUT_STAGING_TOKEN: ${{ secrets.SCOUT_STAGING_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python -u scripts/process_circular.py --apply-acks --out-acks /tmp/ack_actions.json
