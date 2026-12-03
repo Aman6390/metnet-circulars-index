@@ -101,7 +101,7 @@ jobs:
               break
             fi
 
-            git commit -m "chore(index): atomic upsert ($HAS_UPDATES updates, $HAS_PRUNES pruned) [skip ci]"
+            git commit -m "chore(index): atomic upsert ($HAS_UPDATES updates, $HAS_PRUNES pruned)"
             if git push origin main; then
               PUSH_OK=1
               break
