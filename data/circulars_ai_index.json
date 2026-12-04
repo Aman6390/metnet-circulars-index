@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-03T10:06:06Z",
+  "last_updated": "2026-12-04T10:41:42Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -1375,6 +1375,37 @@
       "indexed_at": "2026-12-03T10:06:05Z",
       "url_hash": "94a48b80f0ada99c",
       "norm_title_date": "announcementofwmovacancynoticeassociatescientificofficerp2fixedterm1year|2026-12-02"
+    },
+    "872d5c96e3d08cb4": {
+      "id": "872d5c96e3d08cb4",
+      "doc_key": "872d5c96e3d08cb4",
+      "title": "IMTC FINAL EXAMINATION BATCH NO.-07",
+      "url": "https://metnet.imd.gov.in/docs/circulars/1799152019-12-23scan0003.pdf",
+      "date": "23-12-2019",
+      "section": "Training",
+      "is_vip": true,
+      "vip_reasons": [
+        "exam registration",
+        "repeaters eligibility"
+      ],
+      "target_cadre": "Scientific Assistant (SA)",
+      "category": "Exam",
+      "summary_en": "The India Meteorological Department has announced the final examination schedule for the Integrated Met Training Course (IMTC) Batch No.-07, which will be held from February 6 to February 19, 2020. Scientific Assistants from the Regional Meteorological Centre, New Delhi, who were unsuccessful in previous attempts, are eligible to appear for this exam as repeaters. Interested candidates must submit their application details via email to rmcndtrg2011@gmail.com by January 9, 2020.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग ने एकीकृत मौसम प्रशिक्षण पाठ्यक्रम (IMTC) बैच संख्या-07 की अंतिम परीक्षा की घोषणा की है, जो 06.02.2020 से 19.02.2020 तक आयोजित की जाएगी। प्रादेशिक मौसम केंद्र, नई दिल्ली के वे वैज्ञानिक सहायक जो पिछली परीक्षाओं में अनुत्तीर्ण रहे थे, वे इस बार 'रिपीटर' के रूप में परीक्षा में शामिल हो सकते हैं। पात्र उम्मीदवारों को अपना विवरण 09.01.2020 तक rmcndtrg2011@gmail.com पर ईमेल करना होगा।",
+      "key_points": [
+        "Examination period for IMTC Batch No.-07 is scheduled from 06/02/2020 to 19/02/2020.",
+        "Eligibility is restricted to Scientific Assistants at RMC New Delhi who failed in previous attempts.",
+        "Required application details include Name & Designation, Place of Posting, Subject of Exam, Main Batch Number, and Repeater Batch Number.",
+        "The final examination includes theory papers from 06/02/2020 to 14/02/2020, practicals from 17/02/2020 to 18/02/2020, and Viva-Voce on 19/02/2020."
+      ],
+      "action_detail": "Eligible repeaters must email their Name, Designation, Place of Posting, Subject, Main Batch Number, and Repeater Batch Number to rmcndtrg2011@gmail.com by 09-01-2020.",
+      "deadline": "09-01-2020",
+      "order_number": "सं. टी. आर. जी. - 044(R)",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-04T10:41:40Z",
+      "url_hash": "872d5c96e3d08cb4",
+      "norm_title_date": "imtcfinalexaminationbatchno07|2019-12-23"
     }
   }
 }
