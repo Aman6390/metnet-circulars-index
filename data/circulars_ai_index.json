@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-07T08:32:13Z",
+  "last_updated": "2026-12-07T12:28:01Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -1437,6 +1437,38 @@
       "indexed_at": "2026-12-07T08:32:10Z",
       "url_hash": "183b522230308a23",
       "norm_title_date": "promotionorderofpwbdofficials|2026-12-07"
+    },
+    "1d123ae80b8b9492": {
+      "id": "1d123ae80b8b9492",
+      "doc_key": "1d123ae80b8b9492",
+      "title": "MACP ORDER OF CRS PUNE",
+      "url": "https://metnet.imd.gov.in/docs/orders_macp/1199582026-12-07New%20Doc%2012-07-2026%2016.25.pdf",
+      "date": "07-12-2026",
+      "section": "MACP",
+      "is_vip": true,
+      "vip_reasons": [
+        "MACP",
+        "financial upgradation"
+      ],
+      "target_cadre": "Administrative",
+      "category": "MACP",
+      "summary_en": "The Director General of Meteorology has granted the 3rd financial upgradation under the MACP Scheme to Smt. H. R. Paunikar, Assistant at CRS Pune. This upgradation places her in Level-7 of the pay matrix effective from 17.07.2026. The order clarifies that this is a personal financial benefit and does not constitute a functional promotion or affect seniority positions within the cadre.",
+      "summary_hi": "मौसम विज्ञान के महानिदेशक ने सीआरएस पुणे में कार्यरत सहायक श्रीमती एच. आर. पौनीकर को एमएसीपी योजना के तहत तीसरी वित्तीय पदोन्नति प्रदान की है। यह पदोन्नति 17.07.2026 से पे-मैट्रिक्स के लेवल-7 में प्रभावी होगी। यह आदेश स्पष्ट करता है कि यह केवल व्यक्तिगत वित्तीय लाभ है और इसे वास्तविक कार्यात्मक पदोन्नति नहीं माना जाएगा।",
+      "key_points": [
+        "Beneficiary: Smt. H. R. Paunikar, Assistant (Asstt.) at CRS Pune.",
+        "Benefit: 3rd financial upgradation under MACP Scheme to Pay Level-7.",
+        "Effective Date: The financial benefit is applicable from 17.07.2026.",
+        "Pay Fixation: Option for pay fixation under FR-22(I)(a)(i) must be exercised within one month of the order date.",
+        "Nature of Order: Placement is on a personal basis and does not impact seniority or functional rank."
+      ],
+      "action_detail": "The official must exercise an option for pay fixation under FR-22(I)(a)(i) within one month from the date of issue of this office order (by 07-01-2027) and submit it to the administrative head.",
+      "deadline": "07-01-2027",
+      "order_number": "A-32051/5/2023-Estt.(MACP)",
+      "action_required": true,
+      "source": "gemini_3_flash_preview",
+      "indexed_at": "2026-12-07T12:27:58Z",
+      "url_hash": "1d123ae80b8b9492",
+      "norm_title_date": "macporderofcrspune|2026-12-07"
     }
   }
 }
