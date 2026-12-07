@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-04T10:41:42Z",
+  "last_updated": "2026-12-07T08:32:13Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -1406,6 +1406,37 @@
       "indexed_at": "2026-12-04T10:41:40Z",
       "url_hash": "872d5c96e3d08cb4",
       "norm_title_date": "imtcfinalexaminationbatchno07|2019-12-23"
+    },
+    "183b522230308a23": {
+      "id": "183b522230308a23",
+      "doc_key": "183b522230308a23",
+      "title": "PROMOTION ORDER OF PWBD OFFICIALS",
+      "url": "https://metnet.imd.gov.in/docs/orders_pt/1199142026-12-07Promotion%20Order%20of%20PwBD%20officials.pdf",
+      "date": "07-12-2026",
+      "section": "Promotion",
+      "is_vip": true,
+      "vip_reasons": [
+        "promotion order",
+        "PwBD officials"
+      ],
+      "target_cadre": "Met A, Met B, MO-III",
+      "category": "Promotion",
+      "summary_en": "The India Meteorological Department has issued a promotion order for 14 officials under the Persons with Benchmark Disability (PwBD) category. The promotions are effective on a notional basis, with specific dates ranging from 22.11.2016 to 27.06.2024, depending on the post and grade level. This order is subject to ongoing legal proceedings in the Supreme Court regarding seniority and recruitment rules.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग ने बेंचमार्क विकलांगता (PwBD) श्रेणी के तहत 14 अधिकारियों के लिए पदोन्नति आदेश जारी किया है। ये पदोन्नतियां काल्पनिक आधार पर प्रभावी हैं, जिनकी तिथियां पद और ग्रेड स्तर के अनुसार 22.11.2016 से 27.06.2024 के बीच हैं। यह आदेश वरिष्ठता और भर्ती नियमों के संबंध में सर्वोच्च न्यायालय में चल रही कानूनी कार्यवाही के अधीन है।",
+      "key_points": [
+        "14 PwBD officials promoted to Met B (Level-8), Met A (Level-7), and MO-III (Level-3) posts.",
+        "Notional promotion dates vary by individual, starting from 22.11.2016 for Sankar Karmakar up to 27.06.2024 for others.",
+        "Promotions are subject to the outcome of the Supreme Court case SLP (C) No.30621/2011 (Jarnail Singh & Ors vs Lachmi Narain Gupta & Ors).",
+        "Order issued under DOPT OM No. 36012/1/2020-Est. (Res-II) dated 28.12.2023."
+      ],
+      "action_detail": "No action required — informational notice regarding notional promotion status.",
+      "deadline": "",
+      "order_number": "DGM-HQ-13/82/2024-E-III/SFS",
+      "action_required": false,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-07T08:32:10Z",
+      "url_hash": "183b522230308a23",
+      "norm_title_date": "promotionorderofpwbdofficials|2026-12-07"
     }
   }
 }
