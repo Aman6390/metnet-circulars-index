@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-09T07:56:22Z",
+  "last_updated": "2026-12-09T17:56:48Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -1499,6 +1499,36 @@
       "indexed_at": "2026-12-09T07:56:19Z",
       "url_hash": "9f66569526c6552e",
       "norm_title_date": "transferorderofgroupbgazzetedofficials|2026-12-09"
+    },
+    "56dcbeba076feb7d": {
+      "id": "56dcbeba076feb7d",
+      "doc_key": "56dcbeba076feb7d",
+      "title": "TRANSFER ORDER OF GROUP B GAZETTED OFFICIALS I.R.O. RMC NEW DELHI",
+      "url": "https://metnet.imd.gov.in/docs/circulars/1799112026-12-09Transfer%20Order.pdf",
+      "date": "09-12-2026",
+      "section": "Admin",
+      "is_vip": true,
+      "vip_reasons": [
+        "transfer order"
+      ],
+      "target_cadre": "Met A",
+      "category": "Transfer",
+      "summary_en": "This order mandates the immediate transfer of two Met A officials, Ashutosh Trivedi and Garsajan Singh, in the public interest. Both personnel are directed to be relieved from their current stations at AMS Fursatganj and MO Qazigund respectively, to report for duty at AMO Amritsar. Concerned office heads must ensure immediate compliance and submission of the joining reports to the RMC New Delhi office.",
+      "summary_hi": "यह आदेश जनहित में दो मेट ए अधिकारियों, आशुतोष त्रिवेदी और गुरसाजन सिंह के तत्काल स्थानांतरण का निर्देश देता है। दोनों कर्मियों को क्रमशः एएमएस फुरसतगंज और एमओ काजीगुंड से कार्यमुक्त होकर एएमओ अमृतसर में कार्यभार ग्रहण करने का निर्देश दिया गया है। संबंधित कार्यालय प्रमुखों को तत्काल अनुपालन सुनिश्चित करने और कार्यभार ग्रहण करने की रिपोर्ट आरएमसी नई दिल्ली कार्यालय को भेजने का निर्देश दिया गया है।",
+      "key_points": [
+        "Ashutosh Trivedi (Met A) transferred from AMS Fursatganj to AMO Amritsar.",
+        "Garsajan Singh (Met A) transferred from MO Qazigund to AMO Amritsar.",
+        "Transfers are effective immediately in the public interest.",
+        "Office heads must ensure immediate relief and submission of joining reports to RMC New Delhi."
+      ],
+      "action_detail": "Affected officials must be relieved immediately by their current office heads to report to AMO Amritsar. Office heads are required to submit the joining/relieving reports to the RMC New Delhi office without delay.",
+      "deadline": "",
+      "order_number": "RMCND-12026/3/2021 (E-1955)",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-09T17:56:45Z",
+      "url_hash": "56dcbeba076feb7d",
+      "norm_title_date": "transferorderofgroupbgazettedofficialsirormcnewdelhi|2026-12-09"
     }
   }
 }
