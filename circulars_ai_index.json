@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-07T12:28:01Z",
+  "last_updated": "2026-12-09T07:56:22Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -1469,6 +1469,36 @@
       "indexed_at": "2026-12-07T12:27:58Z",
       "url_hash": "1d123ae80b8b9492",
       "norm_title_date": "macporderofcrspune|2026-12-07"
+    },
+    "9f66569526c6552e": {
+      "id": "9f66569526c6552e",
+      "doc_key": "9f66569526c6552e",
+      "title": "TRANSFER ORDER OF GROUP B GAZZETED OFFICIALS",
+      "url": "https://metnet.imd.gov.in/docs/orders_ot/1199122026-12-09Transfer%20order%20RMC%20ND%20dated%2009.12.2026.pdf",
+      "date": "09-12-2026",
+      "section": "Transfer",
+      "is_vip": true,
+      "vip_reasons": [
+        "transfer order"
+      ],
+      "target_cadre": "Met A",
+      "category": "Transfer",
+      "summary_en": "The India Meteorological Department has issued an immediate transfer order for two Met-A officials. Ashutosh Trivedi is being transferred from AMS Fursatganj to AMO Amritsar, and Gursajan Singh is being transferred from MO Qazigund to AMO Amritsar. Both officials are required to surrender any office articles in their possession and submit their charge assumption or relinquishment reports to the New Delhi office.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग ने दो मेट-ए अधिकारियों के तत्काल स्थानांतरण का आदेश जारी किया है। आशुतोष त्रिवेदी को एएमएस फुरसतगंज से एएमओ अमृतसर और गुरसाजन सिंह को एमओ काजीगुंड से एएमओ अमृतसर स्थानांतरित किया गया है। दोनों अधिकारियों को अपने कार्यालय के सामान को जमा करने और नई दिल्ली कार्यालय को कार्यभार ग्रहण या कार्यमुक्ति रिपोर्ट भेजने का निर्देश दिया गया है।",
+      "key_points": [
+        "Ashutosh Trivedi (Met-A) transferred from AMS Fursatganj to AMO Amritsar.",
+        "Gursajan Singh (Met-A) transferred from MO Qazigund to AMO Amritsar.",
+        "Transfers are effective immediately with a requirement to surrender all office articles.",
+        "Charge assumption/relinquishment reports must be submitted to the New Delhi office."
+      ],
+      "action_detail": "Affected employees must immediately surrender all office articles in their possession and submit their charge assumption/relinquishment reports to the Office of the Director General of Meteorology, New Delhi.",
+      "deadline": "",
+      "order_number": "No.A-22013/Tr.Gr.B/26/RAC New Delhi /2026-E.I(Comp No.14624)",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-09T07:56:19Z",
+      "url_hash": "9f66569526c6552e",
+      "norm_title_date": "transferorderofgroupbgazzetedofficials|2026-12-09"
     }
   }
 }
