@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-14T06:37:27Z",
+  "last_updated": "2026-12-14T07:55:58Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -1559,6 +1559,66 @@
       "indexed_at": "2026-12-14T06:37:24Z",
       "url_hash": "50c699b578376a01",
       "norm_title_date": "intersectiontransferorder|2026-12-14"
+    },
+    "7448d13b39b56a80": {
+      "id": "7448d13b39b56a80",
+      "doc_key": "7448d13b39b56a80",
+      "title": "CHANGE IN COMPOSITION OF RECONSTITUTED INTERNAL COMPLAINTS COMMITTEE (ICC) AT REGIONAL METEOROLOGICAL CENTRE NEW DELHI",
+      "url": "https://metnet.imd.gov.in/docs/circulars/1799322026-12-14SHWW%20order.pdf",
+      "date": "14-12-2026",
+      "section": "VIP",
+      "is_vip": true,
+      "vip_reasons": [
+        "Internal Complaints Committee reconstitution"
+      ],
+      "target_cadre": "General / All",
+      "category": "General",
+      "summary_en": "The Regional Meteorological Centre, New Delhi, has officially reconstituted its Internal Complaints Committee (ICC) to address workplace sexual harassment, following the technical resignation of Ms. Harneet Kaur. The committee is now led by Dr. (Smt.) Shalini Saxena as the Presiding Officer, with representation from MoES and various RMC departments. This update ensures compliance with the SHWW (PPR) Act of 2013, the CCS (Conduct) Rules of 1964, and current DoP&T guidelines.",
+      "summary_hi": "क्षेत्रीय मौसम विज्ञान केंद्र, नई दिल्ली ने कार्यस्थल पर यौन उत्पीड़न की शिकायतों के निवारण के लिए अपनी आंतरिक शिकायत समिति (ICC) का पुनर्गठन किया है। डॉ. (श्रीमती) शालिनी सक्सेना को पीठासीन अधिकारी नियुक्त किया गया है। यह पुनर्गठन SHWW (PPR) अधिनियम 2013 और CCS (आचरण) नियम 1964 के अनुपालन में किया गया है।",
+      "key_points": [
+        "Committee reconstituted due to the technical resignation of Ms. Harneet Kaur (SA).",
+        "Dr. (Smt.) Shalini Saxena (Scientist 'D') appointed as the Presiding Officer.",
+        "Committee includes members from RMC New Delhi, AMO Safdarjung, and an external member from MoES.",
+        "Meetings are to be conducted in accordance with Rule 3C of CCS (Conduct) Rules, 1964."
+      ],
+      "action_detail": "No action required — informational notice regarding the updated composition of the Internal Complaints Committee.",
+      "deadline": "",
+      "order_number": "RV-SHWW/2015",
+      "action_required": false,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-14T07:55:51Z",
+      "url_hash": "7448d13b39b56a80",
+      "norm_title_date": "changeincompositionofreconstitutedinternalcomplaintscommitteeiccatregionalmeteorologicalcentrenewdelhi|2026-12-14"
+    },
+    "a3f75abfa3389ccb": {
+      "id": "a3f75abfa3389ccb",
+      "doc_key": "a3f75abfa3389ccb",
+      "title": "TRANSFER ORDER OF GROUP B OFFICIALS.",
+      "url": "https://metnet.imd.gov.in/docs/orders_ot/1199132026-12-14Order%20dated%2014.12.2026.pdf",
+      "date": "14-12-2026",
+      "section": "Transfer",
+      "is_vip": true,
+      "vip_reasons": [
+        "transfer order"
+      ],
+      "target_cadre": "Scientific Assistant (SA)",
+      "category": "Transfer",
+      "summary_en": "The India Meteorological Department has issued a transfer order for 21 Scientific Assistants (SA) across various stations, including DGM HQ, MC Leh, MC Srinagar, and others, based on RAC New Delhi recommendations dated 16.10.2026. Affected officials are required to surrender their identity cards and office articles upon relief. Additionally, the transfer request for Ms. Anjali Singh Chaudhary to RMC Guwahati has been approved by the Competent Authority.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग ने 16.10.2026 की आरएसी नई दिल्ली की सिफारिशों के आधार पर 21 वैज्ञानिक सहायकों (SA) के स्थानांतरण का आदेश जारी किया है। प्रभावित अधिकारियों को कार्यमुक्त होने से पहले अपने पहचान पत्र और कार्यालय की वस्तुएं जमा करनी होंगी। इसके अतिरिक्त, सुश्री अंजलि सिंह चौधरी के आरएमसी गुवाहाटी में स्थानांतरण के अनुरोध को सक्षम प्राधिकारी द्वारा स्वीकार कर लिया गया है।",
+      "key_points": [
+        "Transfer of 21 Scientific Assistants (SA) across various IMD stations effective from 14th December 2026.",
+        "Transfers are based on the recommendations of RAC New Delhi dated 16.10.2026.",
+        "Affected officials must surrender their Identity Cards and other office articles upon relief.",
+        "Transfer request of Ms. Anjali Singh Chaudhary to RMC Guwahati has been approved."
+      ],
+      "action_detail": "Affected officials must surrender their Identity Card and other office articles to their respective offices before being relieved. No specific deadline date is provided for the surrender, implying it must be done at the time of relief.",
+      "deadline": "",
+      "order_number": "NO.A-22041/01/26-E(2)/ (E-54276)",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-14T07:55:56Z",
+      "url_hash": "a3f75abfa3389ccb",
+      "norm_title_date": "transferorderofgroupbofficials|2026-12-14"
     }
   }
 }
