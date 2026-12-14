@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-14T13:24:48Z",
+  "last_updated": "2026-12-14T13:25:45Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -1709,6 +1709,36 @@
       "indexed_at": "2026-12-14T13:24:46Z",
       "url_hash": "b2d89abbd40c01a5",
       "norm_title_date": "केंद्रीयहिंदीप्रशिक्षणसंस्थानहिंदीप्रशिक्षण|2026-12-14"
+    },
+    "afa64ab23b2ea5a6": {
+      "id": "afa64ab23b2ea5a6",
+      "doc_key": "afa64ab23b2ea5a6",
+      "title": "राजभाषा कार्यान्वयन समिति की 174वीं बैठक की कार्यसूची",
+      "url": "https://metnet.imd.gov.in/docs/circulars/1199282026-12-14%E0%A4%AC%E0%A5%88%E0%A4%A0%E0%A4%95.pdf",
+      "date": "14-12-2026",
+      "section": "Rajbhasha",
+      "is_vip": false,
+      "vip_reasons": [
+        "meeting notification"
+      ],
+      "target_cadre": "General / All",
+      "category": "General",
+      "summary_en": "The India Meteorological Department (IMD) Headquarters has scheduled the 174th meeting of the Official Language Implementation Committee for December 23, 2026, at 11:30 AM. The meeting will be held in a hybrid format, with members at the Headquarters attending physically in the Conference Hall on the 6th floor, while representatives from sub-offices will join via virtual mode. The agenda includes reviewing the minutes of the previous meeting, discussing quarterly reports, and evaluating annual targets.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग (मुख्यालय) ने राजभाषा कार्यान्वयन समिति की 174वीं बैठक 23 दिसंबर 2026 को सुबह 11:30 बजे आयोजित करने का निर्णय लिया है। यह बैठक हाइब्रिड मोड में होगी, जिसमें मुख्यालय के सदस्य भौतिक रूप से और उप-कार्यालयों के प्रमुख वर्चुअल माध्यम से शामिल होंगे। बैठक में पिछली तिमाही की रिपोर्ट और वार्षिक लक्ष्यों की समीक्षा की जाएगी।",
+      "key_points": [
+        "Meeting Date and Time: 23.12.2026 at 11:30 AM.",
+        "Format: Physical attendance for HQ members (6th floor Conference Hall) and virtual for sub-offices.",
+        "Agenda: Confirmation of previous minutes, review of quarterly reports, and annual target assessment.",
+        "Committee composition includes 25 members ranging from the Director General to various Scientists and Administrative staff."
+      ],
+      "action_detail": "Committee members are requested to attend the meeting at the scheduled time. Sub-office heads will receive the virtual meeting link in due course.",
+      "deadline": "23-12-2026",
+      "order_number": "DGM-HQ-28011(12)/2/2021-OL Section DGM",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-14T13:25:43Z",
+      "url_hash": "afa64ab23b2ea5a6",
+      "norm_title_date": "राजभाषाकार्यान्वयनसमितिकी174वींबैठककीकार्यसूची|2026-12-14"
     }
   }
 }
