@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-09T17:56:48Z",
+  "last_updated": "2026-12-14T06:37:27Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -1529,6 +1529,36 @@
       "indexed_at": "2026-12-09T17:56:45Z",
       "url_hash": "56dcbeba076feb7d",
       "norm_title_date": "transferorderofgroupbgazettedofficialsirormcnewdelhi|2026-12-09"
+    },
+    "50c699b578376a01": {
+      "id": "50c699b578376a01",
+      "doc_key": "50c699b578376a01",
+      "title": "INTER-SECTION TRANSFER ORDER",
+      "url": "https://metnet.imd.gov.in/docs/orders_st/1199132026-12-141.pdf",
+      "date": "14-12-2026",
+      "section": "Transfer",
+      "is_vip": true,
+      "vip_reasons": [
+        "transfer order"
+      ],
+      "target_cadre": "Administrative",
+      "category": "Transfer",
+      "summary_en": "The competent authority has issued an immediate transfer order for three administrative staff members at H.Q. Ms. Usha Bhardwaj (Assistant) is moving from E(2) Section to the Official Language Section, Ms. Gayatri Jamwal (LDC) is moving from the Official Language Section to MTS (Estt.), and Shri Jai Kishan (UDC) is moving from MTS (Estt.) to E(2) Section. All affected officials are required to submit their joining reports to the E(2) Section immediately.",
+      "summary_hi": "सक्षम प्राधिकारी ने मुख्यालय में तीन प्रशासनिक कर्मचारियों के तत्काल स्थानांतरण का आदेश दिया है। सुश्री उषा भारद्वाज (सहायक) को E(2) अनुभाग से राजभाषा अनुभाग में, सुश्री गायत्री जमवाल (LDC) को राजभाषा अनुभाग से MTS (स्थापना) में, और श्री जय किशन (UDC) को MTS (स्थापना) से E(2) अनुभाग में स्थानांतरित किया गया है। सभी संबंधित अधिकारियों को अपना कार्यभार ग्रहण रिपोर्ट तुरंत E(2) अनुभाग में जमा करनी होगी।",
+      "key_points": [
+        "Ms. Usha Bhardwaj (Assistant) transferred from E(2) Section to Official Language Section.",
+        "Ms. Gayatri Jamwal (LDC) transferred from Official Language Section to MTS (Estt.).",
+        "Shri Jai Kishan (UDC) transferred from MTS (Estt.) to E(2) Section.",
+        "Order effective immediately as of December 11, 2026."
+      ],
+      "action_detail": "Affected officials must submit their joining reports to the E(2) Section immediately.",
+      "deadline": "",
+      "order_number": "A-22020/01/26-E(2)/(E-54326)",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-14T06:37:24Z",
+      "url_hash": "50c699b578376a01",
+      "norm_title_date": "intersectiontransferorder|2026-12-14"
     }
   }
 }
