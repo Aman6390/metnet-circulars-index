@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-14T13:25:45Z",
+  "last_updated": "2026-12-15T12:53:50Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -1739,6 +1739,36 @@
       "indexed_at": "2026-12-14T13:25:43Z",
       "url_hash": "afa64ab23b2ea5a6",
       "norm_title_date": "राजभाषाकार्यान्वयनसमितिकी174वींबैठककीकार्यसूची|2026-12-14"
+    },
+    "faab6f2c352ed95e": {
+      "id": "faab6f2c352ed95e",
+      "doc_key": "faab6f2c352ed95e",
+      "title": "TRANSFER ORDER OF GR B OFFICIALS.",
+      "url": "https://metnet.imd.gov.in/docs/orders_ot/1199132026-12-15Order%20dated%2015.12.2026.pdf",
+      "date": "15-12-2026",
+      "section": "Transfer",
+      "is_vip": true,
+      "vip_reasons": [
+        "transfer order"
+      ],
+      "target_cadre": "Scientific Assistant (SA)",
+      "category": "Transfer",
+      "summary_en": "This order modifies the previous transfer directive dated 20.01.2026 for Smt. Laxmi Pathak, a Scientific Assistant. Her posting has been changed from MC Bhubneshwar to MC Srinagar. The official is directed to be relieved immediately to join her new station at MC Srinagar.",
+      "summary_hi": "यह आदेश श्रीमती लक्ष्मी पाठक, वैज्ञानिक सहायक के लिए 20.01.2026 के पिछले स्थानांतरण निर्देश में संशोधन करता है। उनका पदस्थापन एमसी भुवनेश्वर से बदलकर एमसी श्रीनगर कर दिया गया है। संबंधित अधिकारी को तत्काल कार्यमुक्त होकर एमसी श्रीनगर में कार्यभार संभालने का निर्देश दिया गया है।",
+      "key_points": [
+        "Official affected: Smt. Laxmi Pathak, Scientific Assistant (SA).",
+        "Modification of transfer order dated 20.01.2026.",
+        "New place of posting: MC Srinagar (previously MC Bhubneshwar).",
+        "Immediate relief and joining required."
+      ],
+      "action_detail": "The official is to be relieved immediately to join the new station at MC Srinagar. No further submission is required by the employee.",
+      "deadline": "",
+      "order_number": "No.A-22041/01/26-E(2)/61073",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-15T12:53:47Z",
+      "url_hash": "faab6f2c352ed95e",
+      "norm_title_date": "transferorderofgrbofficials|2026-12-15"
     }
   }
 }
