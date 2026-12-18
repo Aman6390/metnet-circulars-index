@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-18T07:01:13Z",
+  "last_updated": "2026-12-18T11:30:04Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -1799,6 +1799,36 @@
       "indexed_at": "2026-12-18T07:01:11Z",
       "url_hash": "35747204779e2bb0",
       "norm_title_date": "metnetmappingandofficialnomenclatureofnoidainternationalairportjewar|2026-12-17"
+    },
+    "d44b291943627b17": {
+      "id": "d44b291943627b17",
+      "doc_key": "d44b291943627b17",
+      "title": "PROMOTION ORDER OF MASTER CRAFTSMAN (CARP.) (IND.)",
+      "url": "https://metnet.imd.gov.in/docs/orders_pt/1199142026-12-18PromotionOrder%20MCM(Carp.)(Ind.)_26.pdf",
+      "date": "18-12-2026",
+      "section": "Promotion",
+      "is_vip": false,
+      "vip_reasons": [
+        "promotion order"
+      ],
+      "target_cadre": "Engineering / Tech",
+      "category": "Promotion",
+      "summary_en": "The India Meteorological Department has promoted Narender Singh from Highly Skilled Worker Grade-I (Carp.)(Ind.) to Master Craftsman (Carp.)(Ind.). The promotion is effective immediately, with the official's posting transferred from DGM HQ New Delhi to CRS Pune. The official is required to submit an option for pay fixation within one month from the date of this order.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग ने नरेंद्र सिंह को हाईली स्किल्ड वर्कर ग्रेड-I (कारपेंटर) से मास्टर क्राफ्ट्समैन (कारपेंटर) के पद पर पदोन्नत किया है। यह पदोन्नति तत्काल प्रभाव से लागू है और उनका स्थानांतरण डीजीएम मुख्यालय नई दिल्ली से सीआरएस पुणे कर दिया गया है। संबंधित कर्मचारी को इस आदेश की तिथि से एक महीने के भीतर वेतन निर्धारण के लिए अपना विकल्प जमा करना होगा।",
+      "key_points": [
+        "Promotion from Highly Skilled Worker Grade-I (Pay Level 5) to Master Craftsman (Pay Level 6).",
+        "Transfer of posting from DGM HQ New Delhi to CRS Pune.",
+        "Promotion is subject to the outcome of Supreme Court SLP (C) No.30621/2011.",
+        "Pay fixation option must be submitted within one month of the order date."
+      ],
+      "action_detail": "The promoted official must submit an option for pay fixation within one month from 18-12-2026. Additionally, the joining report must be forwarded to the establishment office at the earliest.",
+      "deadline": "18-01-2027",
+      "order_number": "DGM-HQ-13/24/2022-E-III DGM",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-18T11:30:01Z",
+      "url_hash": "d44b291943627b17",
+      "norm_title_date": "promotionorderofmastercraftsmancarpind|2026-12-18"
     }
   }
 }
