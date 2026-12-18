@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-15T12:53:50Z",
+  "last_updated": "2026-12-18T07:01:13Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -1769,6 +1769,36 @@
       "indexed_at": "2026-12-15T12:53:47Z",
       "url_hash": "faab6f2c352ed95e",
       "norm_title_date": "transferorderofgrbofficials|2026-12-15"
+    },
+    "35747204779e2bb0": {
+      "id": "35747204779e2bb0",
+      "doc_key": "35747204779e2bb0",
+      "title": "METNET MAPPING AND OFFICIAL NOMENCLATURE OF NOIDA INTERNATIONAL AIRPORT (JEWAR)",
+      "url": "https://metnet.imd.gov.in/docs/circulars/1799112026-12-17JEWAR%20AIRPORT%20ORDER%20CORRECTED.pdf",
+      "date": "17-12-2026",
+      "section": "Admin",
+      "is_vip": false,
+      "vip_reasons": [
+        "administrative nomenclature update"
+      ],
+      "target_cadre": "General / All",
+      "category": "General",
+      "summary_en": "The India Meteorological Department has officially designated the Noida International Airport (Jewar) under the administrative jurisdiction of the Regional Meteorological Centre (RMC), Lucknow. Furthermore, the station will be mapped under the METNET system accordingly. All relevant personnel and offices are directed to update their records and documentation to reflect the official name 'Noida International Airport (Noida International Airport)' as per the approval of the Director General of Meteorology.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग ने नोएडा अंतरराष्ट्रीय हवाई अड्डे (जेवर) को क्षेत्रीय मौसम विज्ञान केंद्र, लखनऊ के प्रशासनिक अधिकार क्षेत्र में रखने का निर्णय लिया है। अब से इस स्टेशन को METNET प्रणाली के तहत मैप किया जाएगा और इसका आधिकारिक नाम 'नोएडा अंतरराष्ट्रीय हवाई अड्डा (Noida International Airport)' होगा। सभी संबंधित कार्यालयों और कर्मचारियों को अपने रिकॉर्ड में इस नाम को अपडेट करने का निर्देश दिया गया है।",
+      "key_points": [
+        "Noida International Airport (Jewar) is now under the jurisdiction of RMC Lucknow.",
+        "The station will be integrated into the METNET system under RMC Lucknow.",
+        "The official nomenclature for the station is 'Noida International Airport'.",
+        "The order is issued under the approval of the Director General of Meteorology."
+      ],
+      "action_detail": "All concerned offices and personnel stationed at or working for Noida International Airport must update their official records and documentation to reflect the new administrative mapping and nomenclature.",
+      "deadline": "",
+      "order_number": "DGM-HQ-13010/96/2026-E-I (Comp. No. 59824)",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-18T07:01:11Z",
+      "url_hash": "35747204779e2bb0",
+      "norm_title_date": "metnetmappingandofficialnomenclatureofnoidainternationalairportjewar|2026-12-17"
     }
   }
 }
