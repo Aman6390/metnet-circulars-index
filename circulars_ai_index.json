@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-22T09:51:16Z",
+  "last_updated": "2026-12-22T09:52:02Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -1920,6 +1920,99 @@
       "indexed_at": "2026-12-22T09:51:14Z",
       "url_hash": "d94ee1a444f805c8",
       "norm_title_date": "workingarrangemetnodalofficertodischargethecurrentdutiesofdgm|2026-09-30"
+    },
+    "149c3d1fedc916c2": {
+      "id": "149c3d1fedc916c2",
+      "doc_key": "149c3d1fedc916c2",
+      "title": "ANNOUNCEMENT OF WMO VACANCY NOTICE",
+      "url": "https://metnet.imd.gov.in/docs/circulars/1199312026-10-16ilovepdf_merged-23.pdf",
+      "date": "16-10-2026",
+      "section": "Vacancy",
+      "is_vip": false,
+      "vip_reasons": [
+        "vacancy"
+      ],
+      "target_cadre": "General / All",
+      "category": "Vacancy",
+      "summary_en": "The India Meteorological Department has announced a vacancy for a Legal Officer (P.4) position with the IPCC in Geneva, Switzerland, on a one-year fixed-term contract. Interested and eligible IMD officials are invited to apply following the established general guidelines for WMO/UN vacancies as circulated in notice No. O-Int./Circular/2025(E-46272) dated 22.07.2025. Applicants must also intimate their application to the Organisation Division via email.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग ने जिनेवा, स्विट्जरलैंड में IPCC के साथ एक वर्ष के फिक्स्ड-टर्म अनुबंध पर 'लीगल ऑफिसर (P.4)' पद के लिए रिक्ति की घोषणा की है। इच्छुक और पात्र अधिकारी 22.07.2025 के परिपत्र संख्या O-Int./Circular/2025(E-46272) में दिए गए दिशा-निर्देशों के अनुसार आवेदन कर सकते हैं। आवेदकों को अपने आवेदन की सूचना संगठन प्रभाग (Organisation Division) को ईमेल के माध्यम से देनी होगी।",
+      "key_points": [
+        "Position: Legal Officer, P.4 (Fixed-term - 1 year) with IPCC in Geneva, Switzerland.",
+        "Application deadline: 11/08/2026, 04:29 AM.",
+        "Annual compensation: US$ 86,027 (net base salary) plus US$ 72,005 (annual post adjustment).",
+        "Eligibility: Master's degree in international law or related field with at least seven years of progressively responsible experience.",
+        "Submission: Apply online via the WMO e-recruitment system and notify the Organisation Division at organisation.imdhq@imd.gov.in."
+      ],
+      "action_detail": "Eligible officials must apply online through the WMO e-recruitment system by 11/08/2026, 04:29 AM, and simultaneously intimate their application to the Organisation Division at organisation.imdhq@imd.gov.in.",
+      "deadline": "11-08-2026",
+      "order_number": "O-Int./Circular/2026",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-22T09:51:49Z",
+      "url_hash": "149c3d1fedc916c2",
+      "norm_title_date": "announcementofwmovacancynotice|2026-10-16"
+    },
+    "c495dbc0c0eff64e": {
+      "id": "c495dbc0c0eff64e",
+      "doc_key": "c495dbc0c0eff64e",
+      "title": "NON-FUNCTIONAL FINANCIAL UPGRADATION IN RESPECT OF METEOROLOGIST-B",
+      "url": "https://metnet.imd.gov.in/docs/circulars/1199122026-10-08NFU%20MetB.pdf",
+      "date": "08-10-2026",
+      "section": "Admin",
+      "is_vip": true,
+      "vip_reasons": [
+        "MACP",
+        "financial upgradation"
+      ],
+      "target_cadre": "Met B",
+      "category": "MACP",
+      "summary_en": "The Director General of Meteorology has approved the non-functional financial upgradation for 25 Meteorologist-B officers. The pay scale is upgraded from PB-2 (9300-34800) with Grade Pay 4800 (Level-8) to Grade Pay 5400 (Level-9). Affected officials must exercise their pay fixation option under Ministry of Finance OM No. 1-5/2016-IC within one month of the order's issuance.",
+      "summary_hi": "मौसम विज्ञान महानिदेशक ने 25 मौसम विज्ञानी-बी (Meteorologist-B) अधिकारियों के लिए गैर-कार्यात्मक वित्तीय उन्नयन को मंजूरी दी है। वेतनमान को पीबी-2 (9300-34800) ग्रेड पे 4800 (लेवल-8) से बढ़ाकर ग्रेड पे 5400 (लेवल-9) कर दिया गया है। संबंधित अधिकारियों को इस आदेश के जारी होने की तिथि से एक महीने के भीतर वित्त मंत्रालय के ओएम संख्या 1-5/2016-IC के तहत अपना वेतन निर्धारण विकल्प प्रस्तुत करना होगा।",
+      "key_points": [
+        "Financial upgradation granted to 25 Meteorologist-B officers effective from specific dates in 2026.",
+        "Pay scale upgraded from PB-2 (GP 4800, Level-8) to PB-2 (GP 5400, Level-9).",
+        "Eligible officials must submit their pay fixation option per Ministry of Finance OM No. 1-5/2016-IC.",
+        "The order covers officials listed from serial number 1 to 25."
+      ],
+      "action_detail": "Affected officials must submit their pay fixation option in accordance with Ministry of Finance OM No. 1-5/2016-IC within one month from the date of issuance (08.10.2026).",
+      "deadline": "08-11-2026",
+      "order_number": "DGM-HQ-13010/29/2026-E-I (Comp No.53938)",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-22T09:51:54Z",
+      "url_hash": "c495dbc0c0eff64e",
+      "norm_title_date": "nonfunctionalfinancialupgradationinrespectofmeteorologistb|2026-10-08"
+    },
+    "5663a54fcff75ae5": {
+      "id": "5663a54fcff75ae5",
+      "doc_key": "5663a54fcff75ae5",
+      "title": "ADVANCED TRAINING COURSE IN MI & IS BATCH NO XVIII",
+      "url": "https://metnet.imd.gov.in/docs/circulars/1199182026-10-15Metnet%20Order%20Batch%2018.pdf",
+      "date": "15-10-2026",
+      "section": "Training",
+      "is_vip": false,
+      "vip_reasons": [
+        "training nomination"
+      ],
+      "target_cadre": "Met A",
+      "category": "Training",
+      "summary_en": "The India Meteorological Department has scheduled the 18th Advanced Training Course in Meteorological Instrumentation and Information System from 19.10.2026 to 23.04.2027. The program consists of a six-week self-learning phase followed by classroom contact, project work, and final examinations. Nominated Meteorologists-A must report to the Information Communication & Instrumentation Training Centre (ICITC), New Delhi, for the orientation program starting on 07.12.2026.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग ने 19.10.2026 से 23.04.2027 तक 'मौसम विज्ञान उपकरण और सूचना प्रणाली' में 18वां उन्नत प्रशिक्षण पाठ्यक्रम आयोजित किया है। नामित मौसम विज्ञानी-ए (Meteorologist-A) को 07.12.2026 से नई दिल्ली स्थित ICITC में ओरिएंटेशन कार्यक्रम के लिए उपस्थित होना अनिवार्य है। सभी प्रतिभागियों को अपना बायो-डेटा संलग्न प्रारूप में तुरंत icitc.centre@imd.gov.in पर ईमेल करना होगा।",
+      "key_points": [
+        "Training duration: 19.10.2026 to 23.04.2027 for Batch XVIII.",
+        "Orientation program commences physically at ICITC, New Delhi on 07.12.2026.",
+        "Course structure includes a self-learning phase, classroom contact, project reports, and final examinations.",
+        "20 primary trainees and 1 reserve trainee (Mr. A. K. Panwar) have been nominated.",
+        "Trainees must submit their Bio-data (Annexure IV) via email to icitc.centre@imd.gov.in."
+      ],
+      "action_detail": "Nominated trainees must immediately submit their Bio-data in the prescribed format (Annexure IV) to icitc.centre@imd.gov.in and ensure physical presence at ICITC, New Delhi, by 07.12.2026 for the orientation program.",
+      "deadline": "07-12-2026",
+      "order_number": "DGM-HQ-16035/4/2026-ISSD-HQ",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-22T09:52:00Z",
+      "url_hash": "5663a54fcff75ae5",
+      "norm_title_date": "advancedtrainingcourseinmiisbatchnoxviii|2026-10-15"
     }
   }
 }
