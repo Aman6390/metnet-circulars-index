@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-22T09:52:02Z",
+  "last_updated": "2026-12-22T09:52:34Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -2013,6 +2013,37 @@
       "indexed_at": "2026-12-22T09:52:00Z",
       "url_hash": "5663a54fcff75ae5",
       "norm_title_date": "advancedtrainingcourseinmiisbatchnoxviii|2026-10-15"
+    },
+    "d5c1f6200a00e1d3": {
+      "id": "d5c1f6200a00e1d3",
+      "doc_key": "d5c1f6200a00e1d3",
+      "title": "MACP ORDER OF RMC MUMBAI",
+      "url": "https://metnet.imd.gov.in/docs/orders_macp/1199582026-10-22mumbai%20(3).pdf",
+      "date": "22-10-2026",
+      "section": "MACP",
+      "is_vip": true,
+      "vip_reasons": [
+        "MACP",
+        "financial upgradation"
+      ],
+      "target_cadre": "Met A, Met B",
+      "category": "MACP",
+      "summary_en": "The Director General of Meteorology has approved the 3rd financial upgradation under the MACP scheme for three officials posted at RMC Mumbai. D.G. Zadrao (Met A), S.P. Ransure (Met A), and P.R. Leuva (Met B) are granted Level-9 pay matrix benefits effective from 30.10.2026, 18.11.2026, and 13.11.2026 respectively. Affected employees must exercise their option for pay fixation within one month from the date of this order.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग के महानिदेशक ने आरएमसी मुंबई में तैनात तीन अधिकारियों के लिए एमएसीपी योजना के तहत तीसरे वित्तीय उन्नयन को मंजूरी दी है। डी.जी. ज़द्राओ, एस.पी. रंसुरे और पी.आर. लेउवा को लेवल-9 में वित्तीय लाभ प्रदान किया गया है। संबंधित कर्मचारियों को इस आदेश की तारीख से एक महीने के भीतर वेतन निर्धारण के लिए अपना विकल्प प्रस्तुत करना होगा।",
+      "key_points": [
+        "Three officials at RMC Mumbai granted 3rd financial upgradation under MACP.",
+        "Effective dates: D.G. Zadrao (30.10.2026), S.P. Ransure (18.11.2026), and P.R. Leuva (13.11.2026).",
+        "Upgradation to Level-9 in the pay matrix.",
+        "Pay fixation must be verified by the PAO, IMD, Pune."
+      ],
+      "action_detail": "Affected officials must submit their option for pay fixation within one month from the date of the order (22.10.2026) to the relevant administrative authority.",
+      "deadline": "22-11-2026",
+      "order_number": "A-32051/8/2023-Estt.(MACP)",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-22T09:52:31Z",
+      "url_hash": "d5c1f6200a00e1d3",
+      "norm_title_date": "macporderofrmcmumbai|2026-10-22"
     }
   }
 }
