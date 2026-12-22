@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-18T11:30:04Z",
+  "last_updated": "2026-12-22T09:51:16Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -1829,6 +1829,97 @@
       "indexed_at": "2026-12-18T11:30:01Z",
       "url_hash": "d44b291943627b17",
       "norm_title_date": "promotionorderofmastercraftsmancarpind|2026-12-18"
+    },
+    "32d351f6c19cf93d": {
+      "id": "32d351f6c19cf93d",
+      "doc_key": "32d351f6c19cf93d",
+      "title": "WORKING ARRANGEMET-NODAL OFFICER TO DISCHARGE THE CURRENT DUTIES OF DGM",
+      "url": "https://metnet.imd.gov.in/docs/circulars/1199122026-10-15LACD%20DGM%20161026.pdf",
+      "date": "15-10-2026",
+      "section": "Admin",
+      "is_vip": true,
+      "vip_reasons": [
+        "DGM tour",
+        "Nodal Officer appointment"
+      ],
+      "target_cadre": "Scientist G",
+      "category": "General",
+      "summary_en": "Dr. M. Mohapatra, Director General of Meteorology, will be on tour from 16.10.2026 to 17.10.2026 to attend the National Conference on e-Governance Reforms in Dharamshala. During this period, Dr. D. R. Pattanaik, Scientist-G, has been designated as the Nodal Officer to discharge the current duties of the DGM. This arrangement is effective for the duration of the tour without any additional remuneration.",
+      "summary_hi": "मौसम विज्ञान के महानिदेशक डॉ. एम. महापात्र 16.10.2026 से 17.10.2026 तक धर्मशाला में ई-गवर्नेंस सुधारों पर राष्ट्रीय सम्मेलन में भाग लेने के लिए दौरे पर रहेंगे। इस अवधि के दौरान, वैज्ञानिक-जी डॉ. डी. आर. पटनायक को महानिदेशक के वर्तमान कर्तव्यों का निर्वहन करने के लिए नोडल अधिकारी के रूप में नियुक्त किया गया है। यह व्यवस्था बिना किसी अतिरिक्त पारिश्रमिक के दौरे की अवधि के लिए प्रभावी है।",
+      "key_points": [
+        "DGM tour dates: 16.10.2026 (F/N) to 17.10.2026 (A/N).",
+        "Dr. D. R. Pattanaik (Scientist-G) appointed as Nodal Officer for the tour duration.",
+        "The appointment is for discharging current DGM duties without extra remuneration.",
+        "The tour is for the National Conference on e-Governance Reforms at Dharamshala, Himachal Pradesh."
+      ],
+      "action_detail": "No action required — informational notice.",
+      "deadline": "",
+      "order_number": "DGM-HQ-13010/381/2024-E-I DGM",
+      "action_required": false,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-22T09:51:01Z",
+      "url_hash": "32d351f6c19cf93d",
+      "norm_title_date": "workingarrangemetnodalofficertodischargethecurrentdutiesofdgm|2026-10-15"
+    },
+    "54c8d0a2580e47fc": {
+      "id": "54c8d0a2580e47fc",
+      "doc_key": "54c8d0a2580e47fc",
+      "title": "CONFIRMATION ORDER DATED 08.10.2026 - DGM (HQ)/RMC NEW DELHI",
+      "url": "https://metnet.imd.gov.in/docs/circulars/1199142026-10-08Confirmation%20order%20-%2008.10.2026.pdf",
+      "date": "08-10-2026",
+      "section": "Admin",
+      "is_vip": false,
+      "vip_reasons": [
+        "confirmation order"
+      ],
+      "target_cadre": "Scientific Assistant (SA), Assistant, UDC, LDC, MTS",
+      "category": "General",
+      "summary_en": "The Director General of Meteorology has issued a formal confirmation order for 102 officials serving at DGM (HQ) and RMC New Delhi. This order confirms their substantive capacity in their respective roles, effective from the specific dates listed for each individual. Additionally, the notice clarifies that the previous office order of even number dated 7th October 2026 is cancelled.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग के महानिदेशक ने डीजीएम (मुख्यालय) और आरएमसी नई दिल्ली में कार्यरत 102 अधिकारियों के लिए पुष्टि आदेश जारी किया है। यह आदेश प्रत्येक कर्मचारी के लिए निर्दिष्ट तिथियों से उनके संबंधित पदों पर उनकी पुष्टि की पुष्टि करता है। इसके अतिरिक्त, यह स्पष्ट किया गया है कि 7 अक्टूबर 2026 का पिछला कार्यालय आदेश रद्द माना जाए।",
+      "key_points": [
+        "Confirmation of 102 officials across DGM (HQ) and RMC New Delhi.",
+        "Affected cadres include Scientific Assistants (SA), Assistants, UDCs, LDCs, and MTS.",
+        "The office order of even number dated 7th October 2026 is officially cancelled.",
+        "Confirmation dates for the officials range from November 2022 to March 2026."
+      ],
+      "action_detail": "No action required — informational notice regarding the confirmation of service status.",
+      "deadline": "",
+      "order_number": "A-31011/1/24/E-III/Confirmation",
+      "action_required": false,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-22T09:51:10Z",
+      "url_hash": "54c8d0a2580e47fc",
+      "norm_title_date": "confirmationorderdated08102026dgmhqrmcnewdelhi|2026-10-08"
+    },
+    "d94ee1a444f805c8": {
+      "id": "d94ee1a444f805c8",
+      "doc_key": "d94ee1a444f805c8",
+      "title": "WORKING ARRANGEMET-NODAL OFFICER TO DISCHARGE THE CURRENT DUTIES OF DGM",
+      "url": "https://metnet.imd.gov.in/docs/circulars/1199122026-09-30DGM%20Tour%2001.10.2026.pdf",
+      "date": "30-09-2026",
+      "section": "Admin",
+      "is_vip": false,
+      "vip_reasons": [
+        "administrative arrangement"
+      ],
+      "target_cadre": "Scientist G",
+      "category": "General",
+      "summary_en": "Dr. M. Mohapatra, Director General of Meteorology, will be on official tour to Chennai from 30.09.2026 (A/N) to 01.10.2026 to attend the 2026 Northeast Monsoon meeting. During this period, Dr. (Ms.) Soma Sen Roy, Scientist-G, has been designated as the Nodal Officer to discharge the current duties of the DGM. This arrangement is effective immediately for the duration of the tour and involves no extra remuneration.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग के महानिदेशक डॉ. एम. महापात्र 30.09.2026 से 01.10.2026 तक चेन्नई में पूर्वोत्तर मानसून बैठक में भाग लेने के लिए दौरे पर रहेंगे। इस अवधि के दौरान, वैज्ञानिक-जी डॉ. (सुश्री) सोमा सेन रॉय को महानिदेशक के वर्तमान कर्तव्यों का निर्वहन करने के लिए नोडल अधिकारी के रूप में नियुक्त किया गया है। यह व्यवस्था बिना किसी अतिरिक्त पारिश्रमिक के प्रभावी रहेगी।",
+      "key_points": [
+        "Dr. M. Mohapatra is on tour to Chennai from 30.09.2026 (A/N) to 01.10.2026.",
+        "Purpose of tour is to attend the 2026 Northeast Monsoon meeting over South peninsula.",
+        "Dr. (Ms.) Soma Sen Roy, Scientist-G, is appointed as Nodal Officer for DGM duties during the tour period.",
+        "No extra remuneration is provided for this additional responsibility."
+      ],
+      "action_detail": "No action required — informational notice.",
+      "deadline": "",
+      "order_number": "DGM-HQ-13010/381/2024-E-I DGM",
+      "action_required": false,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-22T09:51:14Z",
+      "url_hash": "d94ee1a444f805c8",
+      "norm_title_date": "workingarrangemetnodalofficertodischargethecurrentdutiesofdgm|2026-09-30"
     }
   }
 }
