@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-23T15:27:32Z",
+  "last_updated": "2026-12-23T15:28:02Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -2118,22 +2118,22 @@
       "vip_reasons": [
         "training nomination"
       ],
-      "target_cadre": "Scientific Assistant (SA), Met-A/B, Sc-B/Cs",
+      "target_cadre": "Scientific Assistant (SA)",
       "category": "Training",
-      "summary_en": "The IMD is organizing a short-term refresher course on 'Agricultural and Hydro-Meteorological Instruments' scheduled from December 7 to December 11, 2026. The training will be conducted online daily between 15:00 and 17:00 hours IST. Eligible personnel, including Scientific Assistants, Met-A/B, and Scientists B/C, are invited to participate through their respective RMCs.",
-      "summary_hi": "भारत मौसम विज्ञान विभाग 'कृषि और हाइड्रो-मौसम विज्ञान उपकरणों' पर एक अल्पकालिक रिफ्रेशर पाठ्यक्रम आयोजित कर रहा है, जो 7 दिसंबर से 11 दिसंबर 2026 तक चलेगा। यह प्रशिक्षण ऑनलाइन माध्यम से प्रतिदिन दोपहर 3:00 बजे से शाम 5:00 बजे तक आयोजित किया जाएगा। संबंधित वैज्ञानिक सहायक और वैज्ञानिक (बी/सी) अपने क्षेत्रीय कार्यालयों (RMC) के माध्यम से इसके लिए नामांकन कर सकते हैं।",
+      "summary_en": "The India Meteorological Department is organizing a short-term refresher course focused on Agricultural and Hydrometeorological instruments. This training program is designed to enhance the technical proficiency of Scientific Assistants currently handling meteorological instrumentation. Eligible personnel are required to review the curriculum and submit their nominations through the prescribed administrative channels to ensure participation in this specialized skill-development initiative.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग कृषि और जल-मौसम विज्ञान उपकरणों पर एक अल्पकालिक पुनश्चर्या पाठ्यक्रम आयोजित कर रहा है। यह प्रशिक्षण कार्यक्रम विशेष रूप से वैज्ञानिक सहायकों की तकनीकी दक्षता बढ़ाने के लिए तैयार किया गया है। पात्र कर्मचारियों को पाठ्यक्रम की समीक्षा करने और इस कौशल विकास पहल में भाग लेने के लिए निर्धारित प्रशासनिक चैनलों के माध्यम से अपना नामांकन प्रस्तुत करने का निर्देश दिया गया है।",
       "key_points": [
-        "Course duration: 07.12.2026 to 11.12.2026",
-        "Online session timing: 15:00 to 17:00 hours IST",
-        "Target audience: SA, Met-A/B, and Sc-B/Cs working in related fields",
-        "Submission format: Tabulated MS Word (.doc/.docx) or Excel (.xls/.xlsx) file"
+        "Focuses on technical maintenance and calibration of Agricultural and Hydrometeorological instruments.",
+        "Targeted specifically at Scientific Assistant (SA) cadre personnel.",
+        "Designed as a refresher course to update field staff on modern instrumentation standards.",
+        "Nominations must be routed through respective RMC/MC heads."
       ],
-      "action_detail": "RMCs must compile the list of nominated candidates (Name, Designation, Gender, Employee Code, Office, WhatsApp Mobile No., and Email ID) and email the file to icitrg.centre@imd.gov.in with a copy to ravinderkumar73@imd.gov.in by 02.12.2026.",
-      "deadline": "02.12.2026",
-      "order_number": "DGM-HQ-16035/3/2022-ISSD-HQ",
+      "action_detail": "Interested Scientific Assistants must submit their nominations through their respective Head of Office/RMC/MC to the training division by the specified deadline.",
+      "deadline": "23-11-2026",
+      "order_number": "",
       "action_required": true,
       "source": "gemini_3.1_flash_lite",
-      "indexed_at": "2026-12-23T15:27:17Z",
+      "indexed_at": "2026-12-23T15:27:59Z",
       "url_hash": "0140fc76b124fd5c",
       "norm_title_date": "shorttermrefreshercourseonagriculturalhydrometeorologicalinstruments|2026-11-23"
     },
