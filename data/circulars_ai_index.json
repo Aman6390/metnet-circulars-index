@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-22T09:52:34Z",
+  "last_updated": "2026-12-23T08:53:39Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -2044,6 +2044,37 @@
       "indexed_at": "2026-12-22T09:52:31Z",
       "url_hash": "d5c1f6200a00e1d3",
       "norm_title_date": "macporderofrmcmumbai|2026-10-22"
+    },
+    "7698ace4b732ca2e": {
+      "id": "7698ace4b732ca2e",
+      "doc_key": "7698ace4b732ca2e",
+      "title": "ANNOUNCEMENT OF WMO VACANCY NOTICE -ASSOCIATE PROGRAMME OFFICER P-2 (FIXED TERM-1 YEAR)",
+      "url": "https://metnet.imd.gov.in/docs/circulars/1199312026-12-22Announcement%20of%20WMO%20Vacancy%20Notice%20-Associate%20Programme%20Officer,%20P-2%20(Fixed%20Term-1%20year).pdf",
+      "date": "22-12-2026",
+      "section": "Vacancy",
+      "is_vip": false,
+      "vip_reasons": [
+        "vacancy"
+      ],
+      "target_cadre": "General / All",
+      "category": "Vacancy",
+      "summary_en": "The World Meteorological Organization (WMO) has announced a vacancy for an Associate Programme Officer (P-2 level) in the Climate Research and Information Section (SSCD) based in Geneva, Switzerland. This is a fixed-term, one-year appointment. Interested and eligible IMD officials are invited to apply through the WMO e-recruitment portal while simultaneously informing the IMD Organisation Division via email.",
+      "summary_hi": "विश्व मौसम विज्ञान संगठन (WMO) ने जिनेवा, स्विट्जरलैंड में जलवायु अनुसंधान और सूचना अनुभाग में एसोसिएट प्रोग्राम ऑफिसर (P-2) के पद के लिए रिक्ति की घोषणा की है। यह एक वर्ष का फिक्स्ड-टर्म पद है। इच्छुक और पात्र IMD अधिकारी WMO के ई-रिक्रूटमेंट पोर्टल के माध्यम से आवेदन कर सकते हैं और साथ ही IMD के संगठन प्रभाग को ईमेल के माध्यम से सूचित करें।",
+      "key_points": [
+        "Position: Associate Programme Officer (P-2), Fixed-term (1 year) in Geneva, Switzerland.",
+        "Eligibility: Master’s degree in international relations, environment, climate science, management, or economics; minimum two years of relevant experience.",
+        "Salary: Annual net base salary of US$ 56,046 plus an annual post adjustment of US$ 41,922.",
+        "Application Deadline: 18 January 2027, 04:29 AM.",
+        "Submission: Apply online via WMO e-recruitment system and notify IMD Organisation Division at organisation.imdhq@imd.gov.in."
+      ],
+      "action_detail": "Eligible officials must apply online via the WMO e-recruitment portal by 18 January 2027 (04:29 AM) and simultaneously intimate the IMD Organisation Division via email at organisation.imdhq@imd.gov.in.",
+      "deadline": "18-01-2027",
+      "order_number": "O-Int/Circular/2026",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-23T08:53:37Z",
+      "url_hash": "7698ace4b732ca2e",
+      "norm_title_date": "announcementofwmovacancynoticeassociateprogrammeofficerp2fixedterm1year|2026-12-22"
     }
   }
 }
