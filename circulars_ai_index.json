@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-23T08:53:39Z",
+  "last_updated": "2026-12-23T15:27:32Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -2075,6 +2075,128 @@
       "indexed_at": "2026-12-23T08:53:37Z",
       "url_hash": "7698ace4b732ca2e",
       "norm_title_date": "announcementofwmovacancynoticeassociateprogrammeofficerp2fixedterm1year|2026-12-22"
+    },
+    "6542d9fc7f7a1cba": {
+      "id": "6542d9fc7f7a1cba",
+      "doc_key": "6542d9fc7f7a1cba",
+      "title": "SUBMISSION OF REQUESTS/ APPLICATIONS FOR ACCEPTANCE OF INTIMATION AND ISSUANCE OF PERMISSION NOC SERVICE CERTIFICATE ETC.-REG.",
+      "url": "https://metnet.imd.gov.in/docs/circulars/1199132026-11-30Circular%20NOC.pdf",
+      "date": "30-11-2026",
+      "section": "VIP",
+      "is_vip": true,
+      "vip_reasons": [
+        "administrative compliance",
+        "application submission protocol"
+      ],
+      "target_cadre": "General / All",
+      "category": "General",
+      "summary_en": "The India Meteorological Department has issued a directive requiring all employees to submit requests for NOCs, service certificates, and permissions for higher education or new assignments at least 15 days before the relevant application deadline. This measure addresses recurring delays caused by last-minute submissions. Requests submitted after the prescribed timeframe or at short notice will not be entertained by the Establishment Division.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग ने सभी कर्मचारियों को निर्देश दिया है कि वे उच्च शिक्षा या नई नियुक्तियों के लिए अनापत्ति प्रमाण पत्र (NOC) और अन्य अनुमति संबंधी आवेदन संबंधित अंतिम तिथि से कम से कम 15 दिन पहले जमा करें। अंतिम समय पर प्राप्त होने वाले आवेदनों में हो रही देरी के कारण यह निर्णय लिया गया है। समय सीमा के बाद प्राप्त आवेदनों पर विचार नहीं किया जाएगा।",
+      "key_points": [
+        "All requests for NOC, service certificates, or permissions must be submitted at least 15 days in advance of the official application deadline.",
+        "For UPSC, SSC, or State Government recruitment exams, intimation must be furnished to the Establishment Division on or before the application form submission date.",
+        "Applications submitted at short notice or after the deadline will be summarily rejected.",
+        "This circular applies to all IMD offices, including CRS Pune, all RMCs, and PAC Kolkata/CSO Shillong."
+      ],
+      "action_detail": "Submit all requests for NOCs, service certificates, or permissions to the Establishment Division at least 15 days prior to the external application deadline. For UPSC/SSC/State exams, ensure intimation is provided to the Establishment Division on or before the application form submission date.",
+      "deadline": "",
+      "order_number": "DGM-HQ-13010/102/2026-E-II DGM (E-60330)",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-23T15:27:10Z",
+      "url_hash": "6542d9fc7f7a1cba",
+      "norm_title_date": "submissionofrequestsapplicationsforacceptanceofintimationandissuanceofpermissionnocservicecertificateetcreg|2026-11-30"
+    },
+    "0140fc76b124fd5c": {
+      "id": "0140fc76b124fd5c",
+      "doc_key": "0140fc76b124fd5c",
+      "title": "SHORT TERM REFRESHER COURSE ON AGRICULTURAL & HYDROMETEOROLOGICAL INSTRUMENTS",
+      "url": "https://metnet.imd.gov.in/docs/circulars/1199182026-11-23Metnet%20Circular.pdf",
+      "date": "23-11-2026",
+      "section": "Training",
+      "is_vip": false,
+      "vip_reasons": [
+        "training nomination"
+      ],
+      "target_cadre": "Scientific Assistant (SA), Met-A/B, Sc-B/Cs",
+      "category": "Training",
+      "summary_en": "The IMD is organizing a short-term refresher course on 'Agricultural and Hydro-Meteorological Instruments' scheduled from December 7 to December 11, 2026. The training will be conducted online daily between 15:00 and 17:00 hours IST. Eligible personnel, including Scientific Assistants, Met-A/B, and Scientists B/C, are invited to participate through their respective RMCs.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग 'कृषि और हाइड्रो-मौसम विज्ञान उपकरणों' पर एक अल्पकालिक रिफ्रेशर पाठ्यक्रम आयोजित कर रहा है, जो 7 दिसंबर से 11 दिसंबर 2026 तक चलेगा। यह प्रशिक्षण ऑनलाइन माध्यम से प्रतिदिन दोपहर 3:00 बजे से शाम 5:00 बजे तक आयोजित किया जाएगा। संबंधित वैज्ञानिक सहायक और वैज्ञानिक (बी/सी) अपने क्षेत्रीय कार्यालयों (RMC) के माध्यम से इसके लिए नामांकन कर सकते हैं।",
+      "key_points": [
+        "Course duration: 07.12.2026 to 11.12.2026",
+        "Online session timing: 15:00 to 17:00 hours IST",
+        "Target audience: SA, Met-A/B, and Sc-B/Cs working in related fields",
+        "Submission format: Tabulated MS Word (.doc/.docx) or Excel (.xls/.xlsx) file"
+      ],
+      "action_detail": "RMCs must compile the list of nominated candidates (Name, Designation, Gender, Employee Code, Office, WhatsApp Mobile No., and Email ID) and email the file to icitrg.centre@imd.gov.in with a copy to ravinderkumar73@imd.gov.in by 02.12.2026.",
+      "deadline": "02.12.2026",
+      "order_number": "DGM-HQ-16035/3/2022-ISSD-HQ",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-23T15:27:17Z",
+      "url_hash": "0140fc76b124fd5c",
+      "norm_title_date": "shorttermrefreshercourseonagriculturalhydrometeorologicalinstruments|2026-11-23"
+    },
+    "bc7d304ae60c5d73": {
+      "id": "bc7d304ae60c5d73",
+      "doc_key": "bc7d304ae60c5d73",
+      "title": "LAUNCH OF WMO ARTIFICIAL INTELLIGENCE WEBINAR SERIES AND INVITATION FOR TOPIC SUBMISSIONS",
+      "url": "https://metnet.imd.gov.in/docs/circulars/1199312026-01-20WMO%20AI%20Webinar%20Series%20Circular.pdf",
+      "date": "20-01-2026",
+      "section": "Workshop",
+      "is_vip": false,
+      "vip_reasons": [
+        "webinar invitation"
+      ],
+      "target_cadre": "General / All",
+      "category": "Training",
+      "summary_en": "The World Meteorological Organization (WMO) has launched a new monthly Artificial Intelligence Webinar Series to facilitate knowledge exchange on AI applications in meteorology and Earth system sciences. The first session is scheduled for January 22, 2026, from 1300UTC to 1400UTC. IMD staff interested in presenting topics for future sessions are invited to submit proposals to the Organisation Division for approval.",
+      "summary_hi": "विश्व मौसम विज्ञान संगठन (WMO) ने मौसम विज्ञान और पृथ्वी प्रणाली विज्ञान में AI अनुप्रयोगों पर ज्ञान साझा करने के लिए एक मासिक वेबिनार श्रृंखला शुरू की है। पहला सत्र 22 जनवरी 2026 को 1300UTC से 1400UTC तक आयोजित किया जाएगा। जो कर्मचारी भविष्य के सत्रों के लिए विषय प्रस्तावित करना चाहते हैं, वे अनुमोदन के लिए संगठन प्रभाग (Organisation Division) को अपने प्रस्ताव भेज सकते हैं।",
+      "key_points": [
+        "First AI webinar session is scheduled for 22nd January 2026, 1300UTC to 1400UTC.",
+        "Webinars will be held virtually on a monthly basis, lasting approximately 60 minutes each.",
+        "Staff may submit presentation topics for future webinars to the Organisation Division via email at organisation.imdhq@imd.gov.in.",
+        "Proposals for future webinars should include a brief description of the topic and speaker details."
+      ],
+      "action_detail": "Interested staff should join the first webinar on 22nd January 2026 under intimation to the Organisation Division. For future topic submissions, email a brief description and speaker details to organisation.imdhq@imd.gov.in.",
+      "deadline": "",
+      "order_number": "No. O-Int./Circular/2026",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-23T15:27:24Z",
+      "url_hash": "bc7d304ae60c5d73",
+      "norm_title_date": "launchofwmoartificialintelligencewebinarseriesandinvitationfortopicsubmissions|2026-01-20"
+    },
+    "eba60db5e2fac07d": {
+      "id": "eba60db5e2fac07d",
+      "doc_key": "eba60db5e2fac07d",
+      "title": "DECENTRALIZATION OF MONTHLY SALARY PROCESSING OF JRF/SRF/RA/PS ENGAGED IN VARIOUS SECTIONS AT HQ - REG.",
+      "url": "https://metnet.imd.gov.in/docs/circulars/1199122026-10-26OO%20PSSRFRAPS.pdf",
+      "date": "26-10-2026",
+      "section": "Admin",
+      "is_vip": false,
+      "vip_reasons": [
+        "administrative procedure change"
+      ],
+      "target_cadre": "Junior Research Fellows (JRFs), Senior Research Fellows (SRFs), Research Associates (RAs), and Project Scientists (PS)",
+      "category": "General",
+      "summary_en": "The IMD has decentralized the monthly salary processing for JRFs, SRFs, RAs, and Project Scientists at HQs to their respective Sections/Units. These units are now responsible for managing the entire salary claim process, including biometric attendance verification, performance assessment, and PFMS e-Sanction generation. This change aims to streamline administrative workflows, reduce paperwork, and minimize salary disbursement delays by moving the responsibility from a centralized office to the specific departments exercising operational control.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग ने मुख्यालय में कार्यरत जेआरएफ, एसआरएफ, आरए और प्रोजेक्ट वैज्ञानिकों के मासिक वेतन प्रसंस्करण को विकेंद्रीकृत कर दिया है। अब संबंधित अनुभाग/इकाइयां बायोमेट्रिक उपस्थिति, प्रदर्शन मूल्यांकन और पीएफएमएस ई-स्वीकृति सहित वेतन दावों की पूरी प्रक्रिया के लिए सीधे जिम्मेदार होंगी। यह निर्णय प्रशासनिक कार्यों को सुव्यवस्थित करने और वेतन भुगतान में देरी को कम करने के उद्देश्य से लिया गया है।",
+      "key_points": [
+        "Decentralization applies to JRFs, SRFs, RAs, and Project Scientists engaged at IMD HQs.",
+        "Sections/Units must now manage salary claims via a single dedicated e-file.",
+        "Process requires financial/administrative approval from FO and DDG (A) before PFMS e-Sanction generation.",
+        "Final PFMS e-Sanction and supporting documents must be forwarded to the DDO for disbursement.",
+        "The order is effective immediately from the date of issue, October 26, 2026."
+      ],
+      "action_detail": "Concerned Section/Unit Heads must initiate the new salary processing workflow immediately using the designated e-file system, ensuring all biometric and performance records are verified before submitting PFMS e-Sanctions to the DDO.",
+      "deadline": "",
+      "order_number": "DGM-HQ-13010/106/2026-E-I DGM",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-23T15:27:29Z",
+      "url_hash": "eba60db5e2fac07d",
+      "norm_title_date": "decentralizationofmonthlysalaryprocessingofjrfsrfrapsengagedinvarioussectionsathqreg|2026-10-26"
     }
   }
 }
