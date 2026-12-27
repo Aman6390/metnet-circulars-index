@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-23T15:28:02Z",
+  "last_updated": "2026-12-27T23:55:43Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -2197,6 +2197,131 @@
       "indexed_at": "2026-12-23T15:27:29Z",
       "url_hash": "eba60db5e2fac07d",
       "norm_title_date": "decentralizationofmonthlysalaryprocessingofjrfsrfrapsengagedinvarioussectionsathqreg|2026-10-26"
+    },
+    "cd9016950739b41a": {
+      "id": "cd9016950739b41a",
+      "doc_key": "cd9016950739b41a",
+      "title": "ASSESSMENT SCHEDULE OF SCIENTIST-F TO SCIENTIST-G UNDER RFCS W.E.F 01.01.2027.",
+      "url": "https://metnet.imd.gov.in/docs/circulars/1199122026-12-17Assesement%20Schedule%20for%20Sc-F%20to%20Sc-G%20under%20RFCS%20w.e.f%2001.01.2027.pdf",
+      "date": "17-12-2026",
+      "section": "Admin",
+      "is_vip": true,
+      "vip_reasons": [
+        "promotion assessment",
+        "scientist grade promotion"
+      ],
+      "target_cadre": "Scientist F",
+      "category": "Promotion",
+      "summary_en": "The India Meteorological Department has scheduled the Departmental Peer Review Committee meeting for the up-gradation of three Scientist 'F' officers to Scientist 'G' under the Flexible Complementing Scheme (RFCS), effective from 01.01.2027. The assessment will be conducted in a hybrid mode on 19.12.2026 at the Ministry of Earth Sciences, Prithvi Bhawan, New Delhi. Candidates based at IMD Headquarters must attend in person, while those at outstation offices will participate via video conferencing.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग ने 01.01.2027 से प्रभावी RFCS के तहत तीन वैज्ञानिक 'F' अधिकारियों की वैज्ञानिक 'G' के पद पर पदोन्नति के लिए विभागीय समीक्षा समिति की बैठक निर्धारित की है। यह मूल्यांकन 19.12.2026 को पृथ्वी भवन, नई दिल्ली में हाइब्रिड मोड में आयोजित किया जाएगा। मुख्यालय स्थित उम्मीदवार व्यक्तिगत रूप से उपस्थित होंगे, जबकि आउटस्टेशन उम्मीदवार वीडियो कॉन्फ्रेंसिंग के माध्यम से भाग लेंगे।",
+      "key_points": [
+        "Assessment for promotion from Scientist 'F' to 'G' under RFCS effective 01.01.2027.",
+        "Meeting scheduled for 19.12.2026 at Ministry of Earth Sciences, Prithvi Bhawan, New Delhi.",
+        "Affected candidates: Dr.(Ms.) Geeta Agnihotri (MC Bangalore), Shri. Ram Kumar Giri (DGM's Office New Delhi), and Shri. A. D Tathe (CRS Pune).",
+        "Hybrid mode: New Delhi candidates to attend in person; outstation candidates to attend via video conferencing."
+      ],
+      "action_detail": "The three named candidates must attend the assessment board meeting on 19.12.2026 at their respective scheduled times (12:15hrs, 12:30hrs, or 12:45hrs). Heads of Offices are responsible for facilitating the necessary video conferencing arrangements for outstation candidates.",
+      "deadline": "19.12.2026",
+      "order_number": "DGM-HQ-13032(15)/6/2024-E-I DGM-Part(1) Comp No. 46062",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-27T23:55:26Z",
+      "url_hash": "cd9016950739b41a",
+      "norm_title_date": "assessmentscheduleofscientistftoscientistgunderrfcswef01012027|2026-12-17"
+    },
+    "f232fe630b2b78fe": {
+      "id": "f232fe630b2b78fe",
+      "doc_key": "f232fe630b2b78fe",
+      "title": "NODAL OFFICER TO DISCHARGE THE CURRENT DUTIES OF DGM IMD FOR 26.12.2026",
+      "url": "https://metnet.imd.gov.in/docs/circulars/1199122026-12-25LACD%20DGM%2025%20dec.pdf",
+      "date": "25-12-2026",
+      "section": "VIP",
+      "is_vip": true,
+      "vip_reasons": [
+        "DGM charge delegation"
+      ],
+      "target_cadre": "Scientist G",
+      "category": "General",
+      "summary_en": "Dr. M. Mohapatra, Director General of Meteorology, will be on leave on December 26, 2026. To ensure continuity of operations, the competent authority has designated Dr. D. R. Pattanaik, Scientist-G, to serve as the Nodal Officer. He will discharge the current duties of the DGM in addition to his existing responsibilities during this period without any additional remuneration.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग के महानिदेशक डॉ. एम. महापात्रा 26 दिसंबर 2026 को अवकाश पर रहेंगे। इस अवधि के दौरान, डॉ. डी. आर. पटनायक, वैज्ञानिक-जी, नोडल अधिकारी के रूप में महानिदेशक के वर्तमान कर्तव्यों का निर्वहन करेंगे। यह अतिरिक्त कार्यभार बिना किसी अतिरिक्त पारिश्रमिक के सौंपा गया है।",
+      "key_points": [
+        "Dr. M. Mohapatra (DGM) is on leave specifically for 26.12.2026.",
+        "Dr. D. R. Pattanaik (Scientist-G) is appointed as Nodal Officer for the DGM's duties.",
+        "The assignment of additional duties carries no extra remuneration.",
+        "The order is issued under file reference DGM-HQ-13010/381/2024-E-I DGM."
+      ],
+      "action_detail": "No action required — informational notice for concerned departments and staff.",
+      "deadline": "",
+      "order_number": "DGM-HQ-13010/381/2024-E-I DGM",
+      "action_required": false,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-27T23:55:30Z",
+      "url_hash": "f232fe630b2b78fe",
+      "norm_title_date": "nodalofficertodischargethecurrentdutiesofdgmimdfor26122026|2026-12-25"
+    },
+    "c76819536f53fa7a": {
+      "id": "c76819536f53fa7a",
+      "doc_key": "c76819536f53fa7a",
+      "title": "DETAILS REQUIRED OF CANDIDATES ELIGIBLE FOR PROMOTION UNDER RFCS W.E.F 01.01.2027",
+      "url": "https://metnet.imd.gov.in/docs/circulars/1199122026-10-07RFCS%20w.e.f%2001.01.2027.pdf",
+      "date": "07-10-2026",
+      "section": "Admin",
+      "is_vip": true,
+      "vip_reasons": [
+        "promotion",
+        "RFCS assessment",
+        "submission deadline"
+      ],
+      "target_cadre": "Scientist C, Scientist D, Scientist E, Scientist F",
+      "category": "Promotion",
+      "summary_en": "The India Meteorological Department has initiated the assessment process for promotions under the Revised Flexible Complementing Scheme (RFCS) effective from 01.01.2027. Eligible scientists from grades C through F are required to submit their bio-data, scientific achievements for the past 4-5 years, and ensure all APARs up to 30.09.2026 are finalized on the SPARROW portal. Submissions must be sent via email to the specified IMD sections by the deadline of 10.10.2026.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग ने 01.01.2027 से प्रभावी RFCS के तहत पदोन्नति के लिए मूल्यांकन प्रक्रिया शुरू कर दी है। वैज्ञानिक C से F तक के पात्र अधिकारियों को अपना बायो-डेटा, पिछले 4-5 वर्षों की वैज्ञानिक उपलब्धियां जमा करनी होंगी और यह सुनिश्चित करना होगा कि 30.09.2026 तक की सभी APAR रिपोर्ट SPARROW पोर्टल पर पूरी हो गई हैं। सभी दस्तावेज 10.10.2026 तक ईमेल के माध्यम से IMD को भेजे जाने चाहिए।",
+      "key_points": [
+        "Promotion assessment under RFCS effective from 01.01.2027 for Scientists C, D, E, and F.",
+        "Mandatory submission of bio-data and scientific achievements (4 years for Scientist C/D, 5 years for Scientist E/F).",
+        "All APARs up to 30.09.2026 must be completed and closed on the SPARROW portal.",
+        "Documents must be emailed to imde1section@gmail.com and aparcellhq@gmail.com.",
+        "List of eligible candidates includes personnel from MC Bangalore, DGM New Delhi, CRS Pune, RMC Chennai, and MC Ahmedabad."
+      ],
+      "action_detail": "Eligible scientists must submit their scanned bio-data and scientific achievements via email to imde1section@gmail.com and aparcellhq@gmail.com by 10.10.2026. Additionally, ensure all APARs up to 30.09.2026 are uploaded and closed on the SPARROW portal, with Part-A and Part-B forwarded to the APAR Cell at HQ via aparcellhq@gmail.com.",
+      "deadline": "10.10.2026",
+      "order_number": "DGM-HQ-13032(15)/3/2025-E-I Comp. No. (46062)",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-27T23:55:36Z",
+      "url_hash": "c76819536f53fa7a",
+      "norm_title_date": "detailsrequiredofcandidateseligibleforpromotionunderrfcswef01012027|2026-10-07"
+    },
+    "82936198f74a272f": {
+      "id": "82936198f74a272f",
+      "doc_key": "82936198f74a272f",
+      "title": "MACP ORDER OF DGM (HQ) NEW DELHI",
+      "url": "https://metnet.imd.gov.in/docs/orders_macp/1199582026-10-22dgm%20(4).pdf",
+      "date": "22-10-2026",
+      "section": "MACP",
+      "is_vip": true,
+      "vip_reasons": [
+        "MACP",
+        "financial upgradation"
+      ],
+      "target_cadre": "Met A, Met B, Steno Gr-II, HSW-I, MTS",
+      "category": "MACP",
+      "summary_en": "The Director General of Meteorology has approved the financial upgradation under the Modified Assured Career Progression (MACP) scheme for 17 officials stationed at DGM (HQ) New Delhi. This order grants specific pay level advancements ranging from Level-4 to Level-9, effective on various dates between December 2026 and March 2027. Affected employees must exercise their option for pay fixation within one month from the date of this order.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग के महानिदेशक ने DGM (मुख्यालय) नई दिल्ली के 17 कर्मचारियों के लिए MACP योजना के तहत वित्तीय उन्नयन को मंजूरी दी है। यह आदेश दिसंबर 2026 से मार्च 2027 के बीच प्रभावी विभिन्न वेतन स्तरों (लेवल 4 से 9) में वृद्धि प्रदान करता है। संबंधित कर्मचारियों को इस आदेश की तिथि से एक महीने के भीतर वेतन निर्धारण के लिए अपना विकल्प प्रस्तुत करना होगा।",
+      "key_points": [
+        "Financial upgradation granted to 17 officials including Met A, Met B, Steno Gr-II, HSW-I, and MTS cadres.",
+        "Upgradations range from Level-4 to Level-9 in the pay matrix.",
+        "Effective dates for the granted MACP benefits span from 20.12.2026 to 31.03.2027.",
+        "Pay fixation is subject to audit verification and does not confer rights to seniority or functional promotion."
+      ],
+      "action_detail": "Affected officials must submit an option for pay fixation under FR-22(I)(a)(i) to the administration within one month from the date of the order (22-10-2026).",
+      "deadline": "22-11-2026",
+      "order_number": "A-32051/2/2023-Estt.(MACP)",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-27T23:55:40Z",
+      "url_hash": "82936198f74a272f",
+      "norm_title_date": "macporderofdgmhqnewdelhi|2026-10-22"
     }
   }
 }
