@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-27T23:55:43Z",
+  "last_updated": "2026-12-27T23:56:18Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -2238,24 +2238,25 @@
       "section": "VIP",
       "is_vip": true,
       "vip_reasons": [
-        "DGM charge delegation"
+        "DGM charge",
+        "Administrative delegation"
       ],
-      "target_cadre": "Scientist G",
+      "target_cadre": "General / All",
       "category": "General",
-      "summary_en": "Dr. M. Mohapatra, Director General of Meteorology, will be on leave on December 26, 2026. To ensure continuity of operations, the competent authority has designated Dr. D. R. Pattanaik, Scientist-G, to serve as the Nodal Officer. He will discharge the current duties of the DGM in addition to his existing responsibilities during this period without any additional remuneration.",
-      "summary_hi": "भारत मौसम विज्ञान विभाग के महानिदेशक डॉ. एम. महापात्रा 26 दिसंबर 2026 को अवकाश पर रहेंगे। इस अवधि के दौरान, डॉ. डी. आर. पटनायक, वैज्ञानिक-जी, नोडल अधिकारी के रूप में महानिदेशक के वर्तमान कर्तव्यों का निर्वहन करेंगे। यह अतिरिक्त कार्यभार बिना किसी अतिरिक्त पारिश्रमिक के सौंपा गया है।",
+      "summary_en": "Dr. M. Mohapatra, Director General of Meteorology, will be on leave on December 26, 2026. To ensure continuity of operations, the competent authority has designated Dr. D. R. Pattanaik, Scientist-G, to serve as the Nodal Officer for discharging the current duties of the DGM during this period. This additional responsibility is assigned without any entitlement to extra remuneration.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग के महानिदेशक डॉ. एम. महापात्र 26 दिसंबर 2026 को अवकाश पर रहेंगे। सक्षम प्राधिकारी ने निर्णय लिया है कि इस अवधि के दौरान वैज्ञानिक-जी, डॉ. डी. आर. पटनायक, महानिदेशक के वर्तमान कर्तव्यों का निर्वहन करने के लिए नोडल अधिकारी के रूप में कार्य करेंगे। यह अतिरिक्त कार्यभार बिना किसी अतिरिक्त पारिश्रमिक के सौंपा गया है।",
       "key_points": [
-        "Dr. M. Mohapatra (DGM) is on leave specifically for 26.12.2026.",
-        "Dr. D. R. Pattanaik (Scientist-G) is appointed as Nodal Officer for the DGM's duties.",
-        "The assignment of additional duties carries no extra remuneration.",
-        "The order is issued under file reference DGM-HQ-13010/381/2024-E-I DGM."
+        "Dr. M. Mohapatra (DGM) is on leave for December 26, 2026.",
+        "Dr. D. R. Pattanaik (Scientist-G) is appointed as Nodal Officer for DGM duties.",
+        "The appointment is for the specific date of 26.12.2026 only.",
+        "No extra remuneration is applicable for this additional charge."
       ],
-      "action_detail": "No action required — informational notice for concerned departments and staff.",
+      "action_detail": "No action required — informational notice.",
       "deadline": "",
-      "order_number": "DGM-HQ-13010/381/2024-E-I DGM",
+      "order_number": "DGM-HO-13010/381/2024-E-I DGM",
       "action_required": false,
       "source": "gemini_3.1_flash_lite",
-      "indexed_at": "2026-12-27T23:55:30Z",
+      "indexed_at": "2026-12-27T23:56:15Z",
       "url_hash": "f232fe630b2b78fe",
       "norm_title_date": "nodalofficertodischargethecurrentdutiesofdgmimdfor26122026|2026-12-25"
     },
