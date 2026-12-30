@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-27T23:56:18Z",
+  "last_updated": "2026-12-30T13:01:12Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -2323,6 +2323,37 @@
       "indexed_at": "2026-12-27T23:55:40Z",
       "url_hash": "82936198f74a272f",
       "norm_title_date": "macporderofdgmhqnewdelhi|2026-10-22"
+    },
+    "2ceb201affb1e5cd": {
+      "id": "2ceb201affb1e5cd",
+      "doc_key": "2ceb201affb1e5cd",
+      "title": "PROMOTION ORDER OF ASSISTANT TO ADMIN OFFICER-III",
+      "url": "https://metnet.imd.gov.in/docs/orders_pt/1199122026-12-30OFFICE%20ORDER.pdf",
+      "date": "30-12-2026",
+      "section": "Promotion",
+      "is_vip": true,
+      "vip_reasons": [
+        "promotion order",
+        "transfer order"
+      ],
+      "target_cadre": "Administrative",
+      "category": "Promotion",
+      "summary_en": "The India Meteorological Department has promoted three Assistants from Pay Matrix Level-6 to Administrative Officer-III (Pay Matrix Level-7) with immediate effect. The promoted officials, Sh. P A Gade, Sh. Sambhu Nath Ghosh, and Sh. Deepak Kumar, are assigned to new postings at RMC Nagpur, M C Raipur, and M C Agartala, respectively. They will be automatically relieved from their current stations on 18.01.2027 if not relieved earlier.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग ने तीन सहायकों को वेतन मैट्रिक्स स्तर-6 से प्रशासनिक अधिकारी-III (वेतन मैट्रिक्स स्तर-7) के पद पर तत्काल प्रभाव से पदोन्नत किया है। पदोन्नत अधिकारियों को क्रमशः आरएमसी नागपुर, एमसी रायपुर और एमसी अगरतला में नई तैनाती दी गई है। यदि उन्हें पहले कार्यमुक्त नहीं किया जाता है, तो वे 18.01.2027 को स्वतः अपने वर्तमान स्टेशनों से कार्यमुक्त हो जाएंगे।",
+      "key_points": [
+        "Promotion from Assistant (Level-6) to Administrative Officer-III (Level-7).",
+        "Affected officials: Sh. P A Gade (to RMC Nagpur), Sh. Sambhu Nath Ghosh (to M C Raipur), and Sh. Deepak Kumar (to M C Agartala).",
+        "Automatic relief date for all promoted officials is 18.01.2027.",
+        "Promoted employees must submit an option for pay fixation within one month of assuming charge."
+      ],
+      "action_detail": "Promoted employees must submit their option for pay fixation in terms of Ministry of Finance OM No. 1-5/2016-IC dated 29.07.2016 within one month of assuming charge as Administrative Officer-III.",
+      "deadline": "18.01.2027",
+      "order_number": "DGM-HQ-13032(12)/2/2026-E-I",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-30T13:01:10Z",
+      "url_hash": "2ceb201affb1e5cd",
+      "norm_title_date": "promotionorderofassistanttoadminofficeriii|2026-12-30"
     }
   }
 }
