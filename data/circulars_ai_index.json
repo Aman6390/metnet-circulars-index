@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-30T13:01:12Z",
+  "last_updated": "2026-12-30T15:00:48Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -2354,6 +2354,37 @@
       "indexed_at": "2026-12-30T13:01:10Z",
       "url_hash": "2ceb201affb1e5cd",
       "norm_title_date": "promotionorderofassistanttoadminofficeriii|2026-12-30"
+    },
+    "30e6a704fb863937": {
+      "id": "30e6a704fb863937",
+      "doc_key": "30e6a704fb863937",
+      "title": "PROMOTION ORDER OF METEOROLOGIST A TO METEOROLOGIST B.",
+      "url": "https://metnet.imd.gov.in/docs/orders_pt/1199122026-12-30Promotion%20Order%20Met%20A%20to%20Met%20B..pdf",
+      "date": "30-12-2026",
+      "section": "Promotion",
+      "is_vip": true,
+      "vip_reasons": [
+        "promotion order",
+        "pay matrix upgrade"
+      ],
+      "target_cadre": "Met A",
+      "category": "Promotion",
+      "summary_en": "The Director General of Meteorology has promoted 64 Meteorologist-A officials to the rank of Meteorologist-B, transitioning them from Pay Matrix Level-7 to Level-8. These promotions are effective immediately, with officials currently permitted to continue at their present places of posting. The promotion is subject to the outcome of several ongoing court cases and specific DoPT guidelines regarding seniority.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग के महानिदेशक ने 64 मौसम विज्ञानी-ए (Meteorologist-A) अधिकारियों को मौसम विज्ञानी-बी (Meteorologist-B) के पद पर पदोन्नत किया है, जिससे उनका वेतन मैट्रिक्स लेवल-7 से लेवल-8 हो गया है। यह पदोन्नति तत्काल प्रभाव से लागू है और अधिकारी फिलहाल अपने वर्तमान तैनाती स्थल पर ही कार्य जारी रख सकते हैं। यह पदोन्नति विभिन्न न्यायालयों में लंबित मामलों और डीओपीटी (DoPT) के दिशा-निर्देशों के अधीन है।",
+      "key_points": [
+        "Promotion of 64 Meteorologist-A officials to Meteorologist-B (Level-7 to Level-8).",
+        "Promotion is subject to the outcome of multiple ongoing court cases (e.g., OA No 2601/2026, WP (C) No. 6598/2025).",
+        "Officials must exercise their pay fixation option within one month of assuming charge as per Ministry of Finance OM dated 29.07.2016.",
+        "Promotion issued in accordance with DoPT OM No. 36012/16/2019-Estt. dated 12.04.2022."
+      ],
+      "action_detail": "Promoted employees must submit their option for pay fixation in terms of Ministry of Finance OM dated 29.07.2016 within one month of assuming charge as Meteorologist-B.",
+      "deadline": "30-01-2027",
+      "order_number": "DGM-HQ-13032(16)/1/2026-E-I",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2026-12-30T15:00:45Z",
+      "url_hash": "30e6a704fb863937",
+      "norm_title_date": "promotionorderofmeteorologistatometeorologistb|2026-12-30"
     }
   }
 }
