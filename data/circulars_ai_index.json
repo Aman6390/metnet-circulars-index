@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2027-01-01T08:55:07Z",
+  "last_updated": "2027-01-01T08:55:30Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -2446,6 +2446,37 @@
       "indexed_at": "2027-01-01T08:55:04Z",
       "url_hash": "100bf430c0549cc6",
       "norm_title_date": "promotionorderofscientistdtoscientisteunderrfcs|2026-12-31"
+    },
+    "ffd868f5d18de2bf": {
+      "id": "ffd868f5d18de2bf",
+      "doc_key": "ffd868f5d18de2bf",
+      "title": "PROMOTION ORDER OF SCIENTIST-E TO SCIENTIST-F UNDER RFCS.",
+      "url": "https://metnet.imd.gov.in/docs/orders_pt/1199122026-12-31promotion%20order%20Sc-E%20to%20Sc-F.pdf",
+      "date": "31-12-2026",
+      "section": "Promotion",
+      "is_vip": true,
+      "vip_reasons": [
+        "promotion order"
+      ],
+      "target_cadre": "Scientist E",
+      "category": "Promotion",
+      "summary_en": "The Ministry of Earth Sciences has approved the in-situ promotion of Dr. P L N Murty from Scientist 'E' (Pay Matrix Level 13) to Scientist 'F' (Pay Matrix Level 13A) under the Revised Flexible Complementing Scheme. The promotion is effective from 01.01.2027 or the date of assumption of charge, whichever is later. This promotion remains subject to the final outcome of O.A. No. 265/2020 pending at the Hon'ble CAT, Ernakulam Bench.",
+      "summary_hi": "पृथ्वी विज्ञान मंत्रालय ने डॉ. पी एल एन मूर्ति को वैज्ञानिक 'ई' से वैज्ञानिक 'एफ' के पद पर पदोन्नति को मंजूरी दी है। यह पदोन्नति 01.01.2027 या कार्यभार संभालने की तिथि, जो भी बाद में हो, से प्रभावी होगी। यह पदोन्नति माननीय कैट, एर्नाकुलम बेंच में लंबित ओ.ए. संख्या 265/2020 के अंतिम निर्णय के अधीन है।",
+      "key_points": [
+        "Promotion of Dr. P L N Murty from Scientist 'E' to Scientist 'F'.",
+        "Effective date is 01.01.2027 or date of assumption of charge, whichever is later.",
+        "Pay scale upgraded from Pay Matrix Level 13 to Level 13A.",
+        "Promotion is subject to the outcome of O.A. No. 265/2020 at CAT, Ernakulam Bench.",
+        "Option for pay fixation must be exercised within one month of assuming charge."
+      ],
+      "action_detail": "The promoted scientist must submit an option for pay fixation under Ministry of Finance OM No. 1-5/2016-IC dated 29.07.2016 within one month of assuming charge. Additionally, the charge assumption report must be sent to the DGM HQ office.",
+      "deadline": "31-01-2027",
+      "order_number": "NO.-13032(15)/3/2024-E-I DGM (Comp No. 36115)",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2027-01-01T08:55:28Z",
+      "url_hash": "ffd868f5d18de2bf",
+      "norm_title_date": "promotionorderofscientistetoscientistfunderrfcs|2026-12-31"
     }
   }
 }
