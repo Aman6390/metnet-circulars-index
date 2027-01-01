@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-30T15:00:48Z",
+  "last_updated": "2027-01-01T08:55:07Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -2385,6 +2385,67 @@
       "indexed_at": "2026-12-30T15:00:45Z",
       "url_hash": "30e6a704fb863937",
       "norm_title_date": "promotionorderofmeteorologistatometeorologistb|2026-12-30"
+    },
+    "b9f58aa10d301fd3": {
+      "id": "b9f58aa10d301fd3",
+      "doc_key": "b9f58aa10d301fd3",
+      "title": "PROMOTION ORDER FOR METEOROLOGIST-A TO METEOROLOGIST-B IN RESPECT OF OFFICIALS UNDER RMC NEW DELHI",
+      "url": "https://metnet.imd.gov.in/docs/circulars/1799112026-12-31Promotion%20order%20MET%20A-%20MET-%20B.pdf",
+      "date": "31-12-2026",
+      "section": "Admin",
+      "is_vip": true,
+      "vip_reasons": [
+        "promotion order",
+        "pay fixation"
+      ],
+      "target_cadre": "Met A",
+      "category": "Promotion",
+      "summary_en": "Six Meteorologist-A officials have been promoted to the post of Meteorologist-B (Pay Matrix Level-8) under RMC New Delhi, effective immediately or upon assuming charge. The promoted employees are required to submit their pay fixation options within one month of assuming the new role, in accordance with the Ministry of Finance OM dated 29-07-2016. This promotion is subject to the outcome of several ongoing court cases, including SLP (C) No. 30621/2011 and various OA/WP filings before the CAT and High Court.",
+      "summary_hi": "छह मौसम विज्ञानी-ए अधिकारियों को आरएमसी नई दिल्ली के तहत मौसम विज्ञानी-बी (वेतन मैट्रिक्स स्तर-8) के पद पर पदोन्नत किया गया है। पदोन्नत अधिकारियों को कार्यभार ग्रहण करने की तिथि से एक महीने के भीतर वित्त मंत्रालय के 29-07-2016 के कार्यालय ज्ञापन के अनुसार वेतन निर्धारण का विकल्प प्रस्तुत करना होगा। यह पदोन्नति माननीय सर्वोच्च न्यायालय और विभिन्न न्यायाधिकरणों में लंबित अदालती मामलों के अंतिम परिणाम के अधीन है।",
+      "key_points": [
+        "Promotion of 6 officials from Meteorologist-A (Level-7) to Meteorologist-B (Level-8).",
+        "Affected stations: MC Srinagar, AMS Amritsar, PBO Kota, MO Ajmer, MC Jaipur, and RMC New Delhi.",
+        "Promotion is subject to the outcome of SLP (C) No. 30621/2011 and other specific court cases (OA No. 2601/2026, WP(C) No. 6598/2025, etc.).",
+        "Pay fixation option must be submitted within one month of assuming charge as Meteorologist-B."
+      ],
+      "action_detail": "Promoted employees must submit their option for pay fixation as per Ministry of Finance OM No. 1-5/2016-IC dated 29-07-2016 within one month of assuming charge as Meteorologist-B. If no option is received, it will be assumed the official has elected to have their pay fixed as per rules from the date of promotion.",
+      "deadline": "30-01-2027",
+      "order_number": "RMCND-26/5/2024 (E-38404)",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2027-01-01T08:55:00Z",
+      "url_hash": "b9f58aa10d301fd3",
+      "norm_title_date": "promotionorderformeteorologistatometeorologistbinrespectofofficialsunderrmcnewdelhi|2026-12-31"
+    },
+    "100bf430c0549cc6": {
+      "id": "100bf430c0549cc6",
+      "doc_key": "100bf430c0549cc6",
+      "title": "PROMOTION ORDER OF SCIENTIST D TO SCIENTIST E UNDER RFCS",
+      "url": "https://metnet.imd.gov.in/docs/orders_pt/1199122026-12-31promotion%20order%20Sc-D%20to%20Sc-E.pdf",
+      "date": "31-12-2026",
+      "section": "Promotion",
+      "is_vip": true,
+      "vip_reasons": [
+        "promotion order"
+      ],
+      "target_cadre": "Scientist D",
+      "category": "Promotion",
+      "summary_en": "Dr. (Ms.) Shalini Saxena, currently a Scientist 'D', has been granted an in-situ promotion to Scientist 'E' under the Revised Flexible Complementing Scheme (RFCS). This promotion is effective from 01.01.2027 or the date of assumption of charge, whichever is later. The official posting remains at RMC New Delhi, subject to the outcome of O.A. No. 265/2020 pending at the Hon'ble CAT, Ernakulam Bench.",
+      "summary_hi": "डॉ. (सुश्री) शालिनी सक्सेना, जो वर्तमान में वैज्ञानिक 'डी' हैं, को संशोधित लचीली पूरक योजना (RFCS) के तहत वैज्ञानिक 'ई' के पद पर पदोन्नत किया गया है। यह पदोन्नति 01.01.2027 या कार्यभार संभालने की तिथि, जो भी बाद में हो, से प्रभावी होगी। उनका पदस्थापन RMC नई दिल्ली में ही रहेगा और यह पदोन्नति CAT एर्नाकुलम बेंच में लंबित O.A. संख्या 265/2020 के निर्णय के अधीन है।",
+      "key_points": [
+        "Promotion of Dr. (Ms.) Shalini Saxena from Scientist 'D' (Pay Level-12) to Scientist 'E' (Pay Level-13).",
+        "Promotion effective from 01.01.2027 or date of assumption of charge, whichever is later.",
+        "Promotion is subject to the final outcome of O.A. No. 265/2020 at the Hon'ble CAT, Ernakulam Bench.",
+        "Pay fixation option must be exercised under Ministry of Finance OM No. 1-5/2016-IC dated 29.07.2016."
+      ],
+      "action_detail": "The promoted scientist must submit the option for pay fixation within one month of assuming charge. Additionally, the Charge Assumption Report must be submitted to the DGM HQ office for further processing.",
+      "deadline": "31-01-2027",
+      "order_number": "NO.-13032(15)/3/2024-E-I DGM (Comp No. 36115)",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2027-01-01T08:55:04Z",
+      "url_hash": "100bf430c0549cc6",
+      "norm_title_date": "promotionorderofscientistdtoscientisteunderrfcs|2026-12-31"
     }
   }
 }
