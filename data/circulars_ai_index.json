@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2027-01-01T08:55:30Z",
+  "last_updated": "2027-01-01T18:21:09Z",
   "enable_ai_index": true,
   "circulars": {
     "75f5c13e32e4d588": {
@@ -2477,6 +2477,37 @@
       "indexed_at": "2027-01-01T08:55:28Z",
       "url_hash": "ffd868f5d18de2bf",
       "norm_title_date": "promotionorderofscientistetoscientistfunderrfcs|2026-12-31"
+    },
+    "9cccb55fc6e9d5fd": {
+      "id": "9cccb55fc6e9d5fd",
+      "doc_key": "9cccb55fc6e9d5fd",
+      "title": "PROMOTION ORDER OF METEOROLOGIST A.",
+      "url": "https://metnet.imd.gov.in/docs/orders_pt/1199122027-01-01Promotion%20List-SA.pdf",
+      "date": "01-01-2027",
+      "section": "Promotion",
+      "is_vip": true,
+      "vip_reasons": [
+        "promotion order",
+        "pay fixation"
+      ],
+      "target_cadre": "Scientific Assistant (SA)",
+      "category": "Promotion",
+      "summary_en": "The Director General of Meteorology has promoted 113 Scientific Assistants from Pay Matrix Level-6 to the post of Meteorologist-A (Pay Matrix Level-7) with immediate effect. Officials are permitted to assume charge at their current place of posting. Promoted staff must exercise their option for pay fixation under Ministry of Finance OM No. 1-5/2016-IC dated 29.07.2016 within one month of assuming charge.",
+      "summary_hi": "भारत मौसम विज्ञान विभाग के महानिदेशक ने 113 वैज्ञानिक सहायकों को पे मैट्रिक्स लेवल-6 से मौसम विज्ञानी-ए (पे मैट्रिक्स लेवल-7) के पद पर तत्काल प्रभाव से पदोन्नत किया है। सभी अधिकारियों को अपने वर्तमान तैनाती स्थल पर ही कार्यभार संभालने की अनुमति दी गई है। पदोन्नत कर्मचारियों को कार्यभार संभालने की तिथि से एक माह के भीतर वित्त मंत्रालय के ओएम दिनांक 29.07.2016 के तहत वेतन निर्धारण का विकल्प प्रस्तुत करना होगा।",
+      "key_points": [
+        "Promotion of 113 Scientific Assistants to Meteorologist-A (Pay Matrix Level-7).",
+        "Promotion is effective immediately with officials retaining their current place of posting.",
+        "Pay fixation options must be submitted in accordance with Ministry of Finance OM No. 1-5/2016-IC dated 29.07.2016.",
+        "Promotion issued in accordance with DoPT OM No. 36012/16/2019-Estt. (Res.) dated 12.04.2022."
+      ],
+      "action_detail": "Promoted officials must submit their option for pay fixation under the Ministry of Finance OM No. 1-5/2016-IC dated 29.07.2016 to the establishment section within one month of assuming charge as Meteorologist-A.",
+      "deadline": "Within one month of assuming charge",
+      "order_number": "No. DGM-HQ-13032(10)/2/2026-E-I",
+      "action_required": true,
+      "source": "gemini_3.1_flash_lite",
+      "indexed_at": "2027-01-01T18:21:06Z",
+      "url_hash": "9cccb55fc6e9d5fd",
+      "norm_title_date": "promotionorderofmeteorologista|2027-01-01"
     }
   }
 }
